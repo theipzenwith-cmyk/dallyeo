@@ -354,7 +354,7 @@ cv.addEventListener("pointerup",e=>{TAPT=performance.now();if(!down||Math.hypot(
  ray.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:-(e.clientY-r.top)/r.height*2+1},cam);{const hc=ray.intersectObjects(ACT.map(a=>a.g),true)[0];if(hc){let o=hc.object;while(o&&!o.__a)o=o.parent;if(o){tapCat(o.__a);return}}}const hit=ray.intersectObject(PLANET)[0];if(!hit)return;const P=WG.worldToLocal(hit.point.clone()).normalize();if(!walkableP(P)){tapCount(ACT.find(a=>a.me));return}
  const m=ACT.find(a=>a.me);if(m){m.F=tanTo(m.P,P);m.cruise=1;m.T=P;m.goal=null;m.doing=null;m.wait=4;
   tapCount(m)}});
-/* 터치 1번 = 1걸음 (하루 150) · 노란 테두리 반짝 + 「+1」 — 걷는 길이든 장소든 누르면 (2026-11-29 Ray) */
+/* 터치 1번 = 1걸음 (무제한) · 노란 테두리 반짝 + 「+1」 — 걷는 길이든 장소든 누르면 (2026-11-29 Ray) */
 function tapCount(m){if(!m||(counting&&myRate()>=1))return;if(TCH<TMAX){TCH++;SFX.tap();m.L.classList.remove("pop");void m.L.offsetWidth;m.L.classList.add("pop");{const b=m.L.getBoundingClientRect(),ar=app.getBoundingClientRect(),f=document.createElement("div");f.className="plus1";f.textContent="+1 👆";f.style.left=(b.left-ar.left+b.width/2)+"px";f.style.top=(b.top-ar.top-6)+"px";$("labels").appendChild(f);setTimeout(()=>f.remove(),1100)}if(TCH===1||TCH%8===0)toast(TCH===1?TMSG[0]:TMSG[1+(TCH/8|0)%3])}else{OVR=(window.OVR||0)+1;window.OVR=OVR;if(OVR===1||OVR%10===0)toast("오늘 터치 걸음 "+TMAX+"번 다 썼어요 · 내일 다시 채워져요. 지금은 진짜 걸어 볼까요? 🚶")}}let OVR=0;
 function behind(){const m=ACT.find(a=>a.me);if(!m)return;ctl.target.set(0,PR+m.h+1,0);cam.position.set(16,PR+m.h+22,25)}
 $("home").onclick=behind;
@@ -386,7 +386,7 @@ const QZ=/*QZ*/[{"q":"초보 5km 계획, 일주일에 몇 번 뛸까?","a":["주
 const QMAX=10,BCOST=30,BTIME=180000;
 if(!S.fish)S.fish=0;if(!S.qd||S.qd.d!==today)S.qd={d:today,n:0,ids:[]};
 let BON=0,boostUntil=0,BOX=[],qOpen=false,combo=0;
-let TCH=0;const TMAX=150; /* 터치 걸음 (2026-11-29 Ray 「안 움직여도 터치하면 조금씩 · 진짜 걸으면 만보기처럼이라고 재밌게 알려주기」) */
+let TCH=0;const TMAX=Infinity; /* 2026-11-29 Ray 「150번 하지 마 · 무제한 · 그걸로라도 열심히 하는 것도 게임」 */ /* 터치 걸음 (2026-11-29 Ray 「안 움직여도 터치하면 조금씩 · 진짜 걸으면 만보기처럼이라고 재밌게 알려주기」) */
 const TMSG=["👆 터치 걸음 +1! 폰 들고 진짜 걸으면 만보기처럼 쑥쑥 올라가요 🐾","손가락 산책 중… 다리로 걸으면 훨씬 빨라요 🐾","터치는 1걸음씩 찔끔! 진짜 걸음은 쑥쑥 ✨","고양이가 「직접 걸어 줘~」 하고 있어요 😺"];
 const score=()=>SESS+Math.floor(BON)+TCH;
 const QHI=["맞히면 생선 줄게 🐟","틀려도 안 물어. 아마도.","3초 안에 고르면 천재 인정","이거 우리 글에 다 나와 있다냥","찍어도 돼. 나도 찍었어"],
@@ -607,7 +607,7 @@ $("gateGo").onclick=()=>{if(ACT.some(a=>a.me))return;S.n=$("gnm").value.trim()||
 if(FRESH){AUTO=1;pick=S.c||pick;$("gnm").value=S.n;$("gateGo").onclick()}
 })();
 </script>
-<script>(function(){var V="6b0b4c83",B="/";function c(){fetch(B+"v.json?"+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){if(!d.v||d.v===V)return;try{if(sessionStorage.ddrl===d.v)return;sessionStorage.ddrl=d.v}catch(e){}location.reload()}).catch(function(){})}addEventListener("pageshow",function(e){if(e.persisted)c()});document.addEventListener("visibilitychange",function(){if(!document.hidden)c()});setTimeout(c,1200)})()</script><style>html{touch-action:manipulation}</style><script>["gesturestart","gesturechange"].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault()},{passive:false})})</script><style id="pcm">@media (min-width:1000px) and (min-height:640px){
+<script>(function(){var V="6b0b4e06",B="/";function c(){fetch(B+"v.json?"+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){if(!d.v||d.v===V)return;try{if(sessionStorage.ddrl===d.v)return;sessionStorage.ddrl=d.v}catch(e){}location.reload()}).catch(function(){})}addEventListener("pageshow",function(e){if(e.persisted)c()});document.addEventListener("visibilitychange",function(){if(!document.hidden)c()});setTimeout(c,1200)})()</script><style>html{touch-action:manipulation}</style><script>["gesturestart","gesturechange"].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault()},{passive:false})})</script><style id="pcm">@media (min-width:1000px) and (min-height:640px){
 :root{--pw:390px;--ph:min(844px,calc(100vh - 64px));--pt:calc((100vh - var(--ph))/2);--sl:calc(50% - 430px);--out:light-dark(#e9e8e4,#060606)}
 html{scrollbar-width:none;background:var(--out)!important}html::-webkit-scrollbar{display:none}
 body{width:var(--pw)!important;max-width:none!important;margin:0 0 0 var(--sl)!important;padding:var(--pt) 0!important;box-sizing:content-box!important;min-height:var(--ph)}
