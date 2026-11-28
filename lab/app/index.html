@@ -85,6 +85,8 @@ $("drawer").onclick=e=>{const a=e.target.closest("a");if(!a)return;const g=a.dat
  e.preventDefault();menu(false);if(g==="game")show("game");else show("comm",a.getAttribute("href"))};
 // 커뮤니티 안의 사이트: 앱 위에 ☰ 가 이미 있으니 사이트 쪽 맨 윗줄(☰·로고·검색)은 숨김 (같은 주소라 넣을 수 있음 · 실패해도 그냥 둠)
 V.comm.addEventListener("load",()=>{try{const d=V.comm.contentDocument;if(!d||d.getElementById("app-embed"))return;const s=d.createElement("style");s.id="app-embed";s.textContent="header .bar{display:none!important}" /* ☰·로고·검색 줄 통째로 숨김 (2026-11-29 Ray 「검색 필요없음 · 여백 아깝다」) */;d.head.appendChild(s)}catch(e){}});
+// 게임 속 프로필에서 「글 보기」 → 커뮤니티 탭에서 그 글 열기 (같은 주소에서 온 것만)
+addEventListener("message",e=>{if(e.origin!==location.origin||!e.data||typeof e.data.open!=="string"||!e.data.open.startsWith("/"))return;show("comm",e.data.open)});
 const h=location.hash.slice(1);show(h==="comm"||h==="game"?h:(st.get()||"game"));
 })();
 </script>
