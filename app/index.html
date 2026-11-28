@@ -20,8 +20,8 @@ html,body{margin:0;height:100%;background:#e9e8e4;font-family:"Jua",system-ui,sa
 .bar{flex:none;display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top) + 8px) 12px 8px;background:#111;color:#fff;position:relative;z-index:3}
 .ham{width:40px;height:40px;border:0;border-radius:12px;background:#ffffff14;display:grid;place-items:center;cursor:pointer;padding:0}
 .ham i{display:block;width:18px;height:2px;background:#fff;border-radius:2px;box-shadow:0 -6px 0 #fff,0 6px 0 #fff}
-.tabs{flex:1;display:flex;background:#ffffff14;border-radius:14px;padding:4px;position:relative}
-.tabs button{flex:1;position:relative;z-index:1;border:0;background:none;color:#ffffffa0;font:400 16px "Do Hyeon",sans-serif;height:34px;cursor:pointer;transition:color .2s}
+.tabs{flex:none;width:212px;margin-left:auto;display:flex;background:#ffffff14;border-radius:14px;padding:4px;position:relative}
+.tabs button{flex:1;position:relative;z-index:1;border:0;background:none;color:#ffffffa0;font:400 15px "Do Hyeon",sans-serif;height:34px;cursor:pointer;transition:color .2s}
 .tabs button.on{color:#111}
 .tabs .pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);background:#fff;border-radius:10px;transition:transform .25s cubic-bezier(.3,.8,.3,1)}
 .tabs.c .pill{transform:translateX(100%)}
@@ -46,7 +46,6 @@ html,body{margin:0;height:100%;background:#e9e8e4;font-family:"Jua",system-ui,sa
   <div class="bar">
     <button class="ham" id="ham" aria-label="메뉴"><i></i></button>
     <div class="tabs" id="tabs"><span class="pill"></span><button data-t="game" class="on">🐱 게임</button><button data-t="comm">💬 커뮤니티</button></div>
-    <span class="sp"></span>
   </div>
   <div class="views">
     <iframe id="v-game" class="on" title="게임" allow="accelerometer; gyroscope; magnetometer"></iframe>
@@ -88,7 +87,7 @@ $("ham").onclick=()=>menu(true);$("dim").onclick=()=>menu(false);
 $("drawer").onclick=e=>{const a=e.target.closest("a");if(!a)return;const g=a.dataset.go;if(!g){menu(false);return}
  e.preventDefault();menu(false);if(g==="game")show("game");else show("comm",a.getAttribute("href"))};
 // 커뮤니티 안의 사이트: 앱 위에 ☰ 가 이미 있으니 사이트 쪽 맨 윗줄(☰·로고·검색)은 숨김 (같은 주소라 넣을 수 있음 · 실패해도 그냥 둠)
-V.comm.addEventListener("load",()=>{try{const d=V.comm.contentDocument;if(!d||d.getElementById("app-embed"))return;const s=d.createElement("style");s.id="app-embed";s.textContent="header .bar,#ddtabs{display:none!important}" /* ☰·로고·검색 줄 통째로 숨김 (2026-11-29 Ray 「검색 필요없음 · 여백 아깝다」) */;d.head.appendChild(s)}catch(e){}});
+V.comm.addEventListener("load",()=>{try{const d=V.comm.contentDocument;if(!d||d.getElementById("app-embed"))return;const s=d.createElement("style");s.id="app-embed";s.textContent="header .bar,header.top .tb,#ddtabs{display:none!important}" /* ☰·로고·검색 줄 통째로 숨김 (2026-11-29 Ray 「검색 필요없음 · 여백 아깝다」) */;d.head.appendChild(s)}catch(e){}});
 // 게임 속 프로필에서 「글 보기」 → 커뮤니티 탭에서 그 글 열기 (같은 주소에서 온 것만)
 addEventListener("message",e=>{if(e.origin!==location.origin||!e.data||typeof e.data.open!=="string"||!e.data.open.startsWith("/"))return;show("comm",e.data.open)});
 const h=location.hash.slice(1);show(h==="comm"||h==="game"?h:(st.get()||"game"));
