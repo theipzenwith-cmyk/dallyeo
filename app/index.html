@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#111111">
+<title>달려달려 앱 — 고양이 별 만보기 게임 · 러닝 커뮤니티</title>
+<meta name="description" content="걸으면 고양이가 같이 걷는 만보기 게임과 러닝 카드뉴스·수다·대회 일정·러닝 코스를 한 화면에서. 위쪽 탭으로 게임과 커뮤니티를 오가요.">
+<link rel="canonical" href="https://runrun.co.kr/app/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="달려달려"><meta property="og:title" content="달려달려 앱 — 고양이 별 만보기 게임 · 러닝 커뮤니티"><meta property="og:description" content="걸으면 고양이가 같이 걷는 만보기 게임과 러닝 카드뉴스·수다·대회 일정·러닝 코스를 한 화면에서. 위쪽 탭으로 게임과 커뮤니티를 오가요."><meta property="og:url" content="https://runrun.co.kr/app/"><meta property="og:image" content="https://runrun.co.kr/icons/og-default.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "달려달려 앱", "url": "https://runrun.co.kr/app/", "description": "걸으면 고양이가 같이 걷는 만보기 게임과 러닝 카드뉴스·수다·대회 일정·러닝 코스를 한 화면에서. 위쪽 탭으로 게임과 커뮤니티를 오가요.", "applicationCategory": "HealthApplication", "operatingSystem": "iOS, Android", "inLanguage": "ko", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "publisher": {"@type": "Organization", "name": "달려달려", "url": "https://runrun.co.kr/"}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Jua&display=swap" rel="stylesheet">
+<style>
+/* 달려달려 앱 v2 (2026-11-29 Ray) — 왼쪽 위 햄버거 · 위쪽 탭 둘(게임 / 커뮤니티)
+   게임 = 고양이 별(/lab/cat/) · 커뮤니티 = 원래 달려달려 사이트(/) 를 그대로 붙임 */
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#e9e8e4;font-family:"Jua",system-ui,sans-serif;overscroll-behavior:none}
+.app{position:relative;width:min(430px,100vw);height:100dvh;margin:0 auto;overflow:hidden;background:#111;display:flex;flex-direction:column}
+.bar{flex:none;display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top) + 8px) 12px 8px;background:#111;color:#fff;position:relative;z-index:3}
+.ham{width:40px;height:40px;border:0;border-radius:12px;background:#ffffff14;display:grid;place-items:center;cursor:pointer;padding:0}
+.ham i{display:block;width:18px;height:2px;background:#fff;border-radius:2px;box-shadow:0 -6px 0 #fff,0 6px 0 #fff}
+.tabs{flex:1;display:flex;background:#ffffff14;border-radius:14px;padding:4px;position:relative}
+.tabs button{flex:1;position:relative;z-index:1;border:0;background:none;color:#ffffffa0;font:400 16px "Do Hyeon",sans-serif;height:34px;cursor:pointer;transition:color .2s}
+.tabs button.on{color:#111}
+.tabs .pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);background:#fff;border-radius:10px;transition:transform .25s cubic-bezier(.3,.8,.3,1)}
+.tabs.c .pill{transform:translateX(100%)}
+.sp{width:40px}
+.views{flex:1;position:relative;background:#111}
+.views iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#111;visibility:hidden}
+.views iframe.on{visibility:visible}
+.dim{position:absolute;inset:0;background:#0008;opacity:0;pointer-events:none;transition:opacity .25s;z-index:4}
+.dim.on{opacity:1;pointer-events:auto}
+.drawer{position:absolute;top:0;bottom:0;left:0;width:78%;max-width:320px;background:#161616;color:#fff;z-index:5;transform:translateX(-102%);transition:transform .28s cubic-bezier(.3,.8,.3,1);padding:calc(env(safe-area-inset-top) + 18px) 0 20px;overflow:auto}
+.drawer.on{transform:none}
+.drawer h2{margin:0 20px 14px;font:400 26px "Do Hyeon",sans-serif}
+.drawer h3{margin:18px 20px 6px;font:400 13px "Jua",sans-serif;color:#ffffff70}
+.drawer a{display:flex;align-items:center;gap:10px;padding:11px 20px;color:#fff;text-decoration:none;font-size:16px}
+.drawer a:active{background:#ffffff14}
+.drawer small{display:block;margin:22px 20px 0;color:#ffffff55;font-size:12px;line-height:1.5}
+</style>
+</head>
+<body>
+<section style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"><h1>달려달려 앱 — 고양이 별 만보기 게임 · 러닝 커뮤니티</h1><p>걸으면 고양이가 같이 걷는 만보기 게임과 러닝 카드뉴스·수다·대회 일정·러닝 코스를 한 화면에서. 위쪽 탭으로 게임과 커뮤니티를 오가요.</p><p>게임 속 다른 고양이는 모두 bot 이에요. <a href="/">달려달려 커뮤니티</a> · <a href="/game/">고양이 별 게임</a> · <a href="/app/">달려달려 앱</a></p></section>
+<div class="app" id="app">
+  <div class="bar">
+    <button class="ham" id="ham" aria-label="메뉴"><i></i></button>
+    <div class="tabs" id="tabs"><span class="pill"></span><button data-t="game" class="on">🐱 게임</button><button data-t="comm">💬 커뮤니티</button></div>
+    <span class="sp"></span>
+  </div>
+  <div class="views">
+    <iframe id="v-game" class="on" title="게임" allow="accelerometer; gyroscope; magnetometer"></iframe>
+    <iframe id="v-comm" title="커뮤니티"></iframe>
+  </div>
+  <div class="dim" id="dim"></div>
+  <nav class="drawer" id="drawer">
+    <h2>달려달려</h2>
+    <a href="#game" data-go="game">🐱 고양이 별 (게임)</a>
+    <a href="/" data-go="comm">💬 커뮤니티 홈</a>
+    <h3>찾아보기</h3>
+    <a href="/races/" data-go="comm">🏁 국내 대회 일정</a>
+    <a href="/course/" data-go="comm">🗺️ 전국 러닝 코스</a>
+    <a href="/hike/" data-go="comm">⛰️ 전국 등산 코스</a>
+    <a href="/weather/" data-go="comm">🌤️ 오늘 뛰기 좋아?</a>
+    <a href="/topic/beginner/" data-go="comm">🐣 런린이 가이드</a>
+    <a href="/topic/body/" data-go="comm">🫀 몸속 이야기</a>
+    <h3>달려달려</h3>
+    <a href="/about/" data-go="comm">ℹ️ 달려달려 소개</a>
+    <a href="https://www.youtube.com/@%EC%9D%B4%EA%B1%B0%EC%95%8C%EC%95%84oo" target="_blank" rel="noopener">▶️ 이거알아? 유튜브</a>
+    <a href="mailto:theipzenwith@gmail.com?subject=%5B%EB%8B%AC%EB%A0%A4%EB%8B%AC%EB%A0%A4%5D%20%EB%AC%B8%EC%9D%98">✉️ 문의하기</a>
+    <a href="/privacy/" data-go="comm">🔒 개인정보처리방침</a>
+    <small>게임 속 다른 고양이는 지금 모두 bot 이에요.</small>
+  </nav>
+</div>
+<script>
+(function(){
+const $=id=>document.getElementById(id);
+const GAME="/game/",COMM="/";
+const st={get(){try{return localStorage.getItem("app_tab")}catch(e){return null}},set(v){try{localStorage.setItem("app_tab",v)}catch(e){}}};
+const V={game:$("v-game"),comm:$("v-comm")};
+// 처음 고른 탭만 바로 불러오고, 다른 탭은 처음 누를 때 불러옴 (가볍게)
+function load(t,url){const f=V[t];if(url){f.src=url;return}if(!f.src)f.src=t==="game"?GAME:COMM}
+function show(t,url){load(t,url);Object.entries(V).forEach(([k,f])=>f.classList.toggle("on",k===t));
+ [...$("tabs").querySelectorAll("button")].forEach(b=>b.classList.toggle("on",b.dataset.t===t));$("tabs").classList.toggle("c",t==="comm");
+ st.set(t);history.replaceState(null,"","#"+t)}
+$("tabs").onclick=e=>{const b=e.target.closest("button");if(b)show(b.dataset.t)};
+const menu=on=>{$("drawer").classList.toggle("on",on);$("dim").classList.toggle("on",on)};
+$("ham").onclick=()=>menu(true);$("dim").onclick=()=>menu(false);
+$("drawer").onclick=e=>{const a=e.target.closest("a");if(!a)return;const g=a.dataset.go;if(!g){menu(false);return}
+ e.preventDefault();menu(false);if(g==="game")show("game");else show("comm",a.getAttribute("href"))};
+// 커뮤니티 안의 사이트: 앱 위에 ☰ 가 이미 있으니 사이트 쪽 맨 윗줄(☰·로고·검색)은 숨김 (같은 주소라 넣을 수 있음 · 실패해도 그냥 둠)
+V.comm.addEventListener("load",()=>{try{const d=V.comm.contentDocument;if(!d||d.getElementById("app-embed"))return;const s=d.createElement("style");s.id="app-embed";s.textContent="header .bar{display:none!important}" /* ☰·로고·검색 줄 통째로 숨김 (2026-11-29 Ray 「검색 필요없음 · 여백 아깝다」) */;d.head.appendChild(s)}catch(e){}});
+// 게임 속 프로필에서 「글 보기」 → 커뮤니티 탭에서 그 글 열기 (같은 주소에서 온 것만)
+addEventListener("message",e=>{if(e.origin!==location.origin||!e.data||typeof e.data.open!=="string"||!e.data.open.startsWith("/"))return;show("comm",e.data.open)});
+const h=location.hash.slice(1);show(h==="comm"||h==="game"?h:(st.get()||"game"));
+})();
+</script>
+<style id="pcm">@media (min-width:1000px) and (min-height:640px){
+:root{--pw:390px;--ph:min(844px,calc(100vh - 64px));--pt:calc((100vh - var(--ph))/2);--sl:calc(50% - 430px);--out:light-dark(#e9e8e4,#060606)}
+html{scrollbar-width:none;background:var(--out)!important}html::-webkit-scrollbar{display:none}
+body{width:var(--pw)!important;max-width:none!important;margin:0 0 0 var(--sl)!important;padding:var(--pt) 0!important;box-sizing:content-box!important;min-height:var(--ph)}
+body::before{content:"";position:fixed;z-index:300;pointer-events:none;left:calc(var(--sl) - 13px);top:calc(var(--pt) - 13px);width:var(--pw);height:var(--ph);border:13px solid #0c0c0c;border-radius:58px;box-shadow:0 0 0 2px #46464b,0 0 0 100vmax var(--out),0 40px 90px rgba(0,0,0,.35)}
+body::after{content:"";position:fixed;z-index:301;pointer-events:none;left:calc(var(--sl) + 133px);top:calc(var(--pt) + 11px);width:124px;height:36px;border-radius:20px;background:#0c0c0c}
+body>header,header.top{top:var(--pt)!important;padding-top:52px!important}
+.wrap,.tw{max-width:none!important;padding-inline:14px!important}
+.tbar{top:calc(var(--pt) - 16px)!important}
+.fab,#fab.fab{right:auto!important;left:calc(var(--sl) + var(--pw) - 76px)!important;bottom:calc(var(--pt) + 24px)!important}
+.toast{left:calc(var(--sl) + 195px)!important;bottom:calc(var(--pt) + 40px)!important}
+.rmodal,.mdrawer,.tsheet{inset:auto!important;left:var(--sl)!important;top:var(--pt)!important;width:var(--pw)!important;height:var(--ph)!important;border-radius:45px;overflow:hidden}
+.pcintro{display:block!important}}
+.pcintro{display:none;position:fixed;z-index:400;left:calc(50% + 40px);top:50%;transform:translateY(-50%);width:min(380px,calc(50% - 80px));color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif}
+.pcintro h2{font:400 46px/1.1 "Do Hyeon",sans-serif;margin:0 0 12px}.pcintro .pcl{margin:0 0 22px;color:var(--soft);font-size:17px}
+.pcintro ul{list-style:none;padding:0;margin:0 0 22px}.pcintro li{padding:11px 0;border-bottom:1px solid var(--line);font-weight:600}.pcintro li span{display:inline-block;width:30px}
+.pcintro .pcq{font-size:14px;color:var(--soft);margin:0}.pcintro .pcq b{color:var(--ink)}</style>
+<aside class="pcintro" aria-label="달려달려 소개"><h2>달려달려</h2><p class="pcl">러닝 궁금증을 카드 한 장씩, 쉽게 풀어 주는 곳이에요.</p>
+<ul><li><span>🌤️</span>오늘 뛰기 좋은지 · 지역별 날씨·미세먼지</li><li><span>🏁</span>국내 달리기 대회 일정</li><li><span>📍</span>전국 러닝 코스 · 등산 코스</li><li><span>🧠</span>하루 1분 러닝 퀴즈 챌린지</li><li><span>💬</span>러너들의 수다</li></ul>
+<p class="pcq">폰에 맞춰 만들었어요. 휴대폰에서 <b>runrun.co.kr</b> 로 열면 더 편해요.</p></aside></body>
+</html>
