@@ -4,6 +4,29 @@
 
 - 국내 달리기 대회 일정: https://runrun.co.kr/races/
 
+## 장비
+
+- [밤에 달릴 때 반사띠는 어디에 둬야 잘 보일까](https://runrun.co.kr/p/night-run-reflective-joints/): 조끼보다 발목·손목처럼 움직이는 곳에 달면 운전자가 더 잘 알아봤대요.
+- [여름 러닝, 흰 옷이 덜 더울까](https://runrun.co.kr/p/white-clothes-summer-heat/): 색만으론 차이가 작았대요. 흰 천은 햇빛이 비쳐 들어오기도 해요.
+- [러닝할 때 모자·선글라스, 꼭 써야 해?](https://runrun.co.kr/p/running-hat-sunglasses/): 자외선 지수 3부터 챙기래요. 모자는 챙 넓게, 선글라스는 자외선 차단.
+- [겨울 러닝 장갑, 꼭 껴야 할까](https://runrun.co.kr/p/winter-running-gloves/): 손은 추위에 약해요. 벙어리장갑이 더 따뜻하고, 젖으면 바꾸래요.
+- [러닝할 때 물병 들고 뛰어야 돼?](https://runrun.co.kr/p/carry-water-bottle-running/): 1시간 안쪽이면 맹물로 충분. 더운 날, 땀 많은 날은 챙기래요.
+- [러닝화 언제 바꿔야 할까, 수명은 몇 km](https://runrun.co.kr/p/running-shoe-lifespan-km/): 쿠션은 생각보다 일찍 줄고, 신는 사람은 잘 못 느낀대요.
+- [러닝 워치 GPS 거리, 얼마나 정확할까](https://runrun.co.kr/p/gps-watch-distance-accuracy/): 트인 곳에선 꽤 맞고, 건물·숲 사이에선 짧게 찍히기 쉽대요.
+- [트레일러닝 필수 장비, 왜 꼭 챙겨야 할까](https://runrun.co.kr/p/trail-race-mandatory-gear-why/): 산 날씨는 30℃에서 −10℃까지 바뀔 수 있어서래요.
+- [겨울 러닝 꼭 챙길 3가지 · 옷은 얇게 겹쳐](https://runrun.co.kr/p/winter-run-3-things/): 얇게 겹쳐 입고, 손·머리를 가리고, 체감온도를 먼저 보래요.
+- [러닝화 쿠션, 푹신한 게 부상에 나을까](https://runrun.co.kr/p/running-shoe-cushion-soft-vs-firm/): 딱딱한 신발 쪽이 더 다쳤지만, 가벼운 러너에게서만 뚜렷했대요.
+- [러닝화 두 켤레 번갈아 신으면 덜 다칠까](https://runrun.co.kr/p/two-pairs-running-shoes-rotation/): 신발을 번갈아 신은 사람이 덜 다쳤대요. 신발 덕인지는 아직 몰라요.
+- [러닝 양말, 면 양말 신으면 물집 잘 생길까](https://runrun.co.kr/p/running-socks-cotton-blisters/): 면보다 아크릴 양말에서 물집이 적고 작았대요. 대부분 발가락에 생겼어요.
+- [스마트워치 칼로리·걸음 수, 얼마나 맞을까](https://runrun.co.kr/p/smartwatch-steps-calories-accuracy/): 걸음 수와 심박은 꽤 맞는데, 칼로리는 가장 나은 기기도 27% 넘게 틀렸대요.
+- [러닝 전 줄넘기 5분, 기록에 도움 될까](https://runrun.co.kr/p/jump-rope-warmup-for-runners/): 몸풀기 5분을 줄넘기로 바꾸면 3km 기록이 빨라졌다는 연구가 있어요.
+- [마라톤 에너지 젤, 언제 얼마나 먹을까](https://runrun.co.kr/p/carbs-per-hour-energy-gel/): 1시간이면 헹구기만 해도, 2~3시간이면 한 시간 약 60g이 권장된대요.
+- [겨울 러닝 옷 몇 겹 입어야 할까 · 레이어드](https://runrun.co.kr/p/winter-running-layers/): 기본은 세 겹. 껴입고 출발하지 말고, 겉옷은 쉴 때 입으래요.
+- [등산 스틱, 내리막 무릎에 도움 될까](https://runrun.co.kr/p/trekking-poles-knee-downhill/): 내리막에서 무릎에 걸리는 힘이 12~25% 줄었다는 연구가 있어요.
+- [카본화 신으면 정말 빨라질까](https://runrun.co.kr/p/carbon-plate-shoes/): 탄소판 신발이 힘을 약 4% 아꼈대요. 다만 빠른 속도에서 잰 값이에요.
+- [압박 양말 신고 달리면 효과 있을까](https://runrun.co.kr/p/compression-socks-running/): 기록은 거의 그대로, 다 뛴 뒤 다리 뻐근함엔 도움이 된다는 분석이 있어요.
+- [러닝화는 왜 오후에 사라고 할까](https://runrun.co.kr/p/buy-running-shoes-afternoon/): 앉아 있어도, 뛰고 나도 발이 부어요. 신발은 부은 발에 맞추기.
+
 ## 런린이 가이드
 
 - [비 오는 날 러닝해도 돼? · 꼭 볼 3가지](https://runrun.co.kr/p/rain-run-ok/): 천둥 치면 실내로, 비바람은 몸을 더 식히고, 면 양말은 피하래요.
@@ -119,27 +142,6 @@
 - [착한 남자가 더 매력 있을까 · 러닝크루에서](https://runrun.co.kr/p/kind-runner-attractive/): 뒤처진 사람을 챙기는 모습처럼, 남을 돕는 모습이 더 매력 있게 보였대요.
 - [같이 운동하면 설렌다? 심장 두근 효과](https://runrun.co.kr/p/heart-pounding-attraction/): 두근거린 직후엔 사람이 더 멋져 보였대요. 신나는 일을 같이 해요.
 - [커플 운동, 같이 하면 오래갈까](https://runrun.co.kr/p/couple-workout-together/): 짝이 운동을 시작하면 나도 따라 움직일 확률이 훨씬 높았대요.
-
-## 장비
-
-- [러닝할 때 모자·선글라스, 꼭 써야 해?](https://runrun.co.kr/p/running-hat-sunglasses/): 자외선 지수 3부터 챙기래요. 모자는 챙 넓게, 선글라스는 자외선 차단.
-- [겨울 러닝 장갑, 꼭 껴야 할까](https://runrun.co.kr/p/winter-running-gloves/): 손은 추위에 약해요. 벙어리장갑이 더 따뜻하고, 젖으면 바꾸래요.
-- [러닝할 때 물병 들고 뛰어야 돼?](https://runrun.co.kr/p/carry-water-bottle-running/): 1시간 안쪽이면 맹물로 충분. 더운 날, 땀 많은 날은 챙기래요.
-- [러닝화 언제 바꿔야 할까, 수명은 몇 km](https://runrun.co.kr/p/running-shoe-lifespan-km/): 쿠션은 생각보다 일찍 줄고, 신는 사람은 잘 못 느낀대요.
-- [러닝 워치 GPS 거리, 얼마나 정확할까](https://runrun.co.kr/p/gps-watch-distance-accuracy/): 트인 곳에선 꽤 맞고, 건물·숲 사이에선 짧게 찍히기 쉽대요.
-- [트레일러닝 필수 장비, 왜 꼭 챙겨야 할까](https://runrun.co.kr/p/trail-race-mandatory-gear-why/): 산 날씨는 30℃에서 −10℃까지 바뀔 수 있어서래요.
-- [겨울 러닝 꼭 챙길 3가지 · 옷은 얇게 겹쳐](https://runrun.co.kr/p/winter-run-3-things/): 얇게 겹쳐 입고, 손·머리를 가리고, 체감온도를 먼저 보래요.
-- [러닝화 쿠션, 푹신한 게 부상에 나을까](https://runrun.co.kr/p/running-shoe-cushion-soft-vs-firm/): 딱딱한 신발 쪽이 더 다쳤지만, 가벼운 러너에게서만 뚜렷했대요.
-- [러닝화 두 켤레 번갈아 신으면 덜 다칠까](https://runrun.co.kr/p/two-pairs-running-shoes-rotation/): 신발을 번갈아 신은 사람이 덜 다쳤대요. 신발 덕인지는 아직 몰라요.
-- [러닝 양말, 면 양말 신으면 물집 잘 생길까](https://runrun.co.kr/p/running-socks-cotton-blisters/): 면보다 아크릴 양말에서 물집이 적고 작았대요. 대부분 발가락에 생겼어요.
-- [스마트워치 칼로리·걸음 수, 얼마나 맞을까](https://runrun.co.kr/p/smartwatch-steps-calories-accuracy/): 걸음 수와 심박은 꽤 맞는데, 칼로리는 가장 나은 기기도 27% 넘게 틀렸대요.
-- [러닝 전 줄넘기 5분, 기록에 도움 될까](https://runrun.co.kr/p/jump-rope-warmup-for-runners/): 몸풀기 5분을 줄넘기로 바꾸면 3km 기록이 빨라졌다는 연구가 있어요.
-- [마라톤 에너지 젤, 언제 얼마나 먹을까](https://runrun.co.kr/p/carbs-per-hour-energy-gel/): 1시간이면 헹구기만 해도, 2~3시간이면 한 시간 약 60g이 권장된대요.
-- [겨울 러닝 옷 몇 겹 입어야 할까 · 레이어드](https://runrun.co.kr/p/winter-running-layers/): 기본은 세 겹. 껴입고 출발하지 말고, 겉옷은 쉴 때 입으래요.
-- [등산 스틱, 내리막 무릎에 도움 될까](https://runrun.co.kr/p/trekking-poles-knee-downhill/): 내리막에서 무릎에 걸리는 힘이 12~25% 줄었다는 연구가 있어요.
-- [카본화 신으면 정말 빨라질까](https://runrun.co.kr/p/carbon-plate-shoes/): 탄소판 신발이 힘을 약 4% 아꼈대요. 다만 빠른 속도에서 잰 값이에요.
-- [압박 양말 신고 달리면 효과 있을까](https://runrun.co.kr/p/compression-socks-running/): 기록은 거의 그대로, 다 뛴 뒤 다리 뻐근함엔 도움이 된다는 분석이 있어요.
-- [러닝화는 왜 오후에 사라고 할까](https://runrun.co.kr/p/buy-running-shoes-afternoon/): 앉아 있어도, 뛰고 나도 발이 부어요. 신발은 부은 발에 맞추기.
 
 ## 비교·대결
 
