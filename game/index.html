@@ -156,7 +156,7 @@ let S=ls.get("c3_state",{n:"",c:"o",steps:{}});const save=()=>ls.set("c3_state",
 /* ── 3D 기본 ── */
 const cv=$("cv"),app=$("app");const PR=24; /* 별 반지름 · 한 바퀴 약 150 */
 const R=new THREE.WebGLRenderer({canvas:cv,antialias:true});R.setPixelRatio(Math.min(1.5,devicePixelRatio||1));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap; /* 그림자 떨림 → 부드러운 그림자로 되돌림(2026-11-29 Ray) · 발열 (2026-11-29 Ray 「발열 너무 심하다」) — 해상도 1.5배까지 · 가벼운 그림자 */
-const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(42,1,.1,400);
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(42,1,2,400); /* 2026-11-30 near .1→2 — 폰 깊이 정밀도 부족으로 겹친 바닥판이 초록 점무늬로 깜빡이던 것(Ray IMG_1626) */
 const ctl=new THREE.OrbitControls(cam,cv);ctl.enableDamping=true;ctl.dampingFactor=.12;ctl.enablePan=false;ctl.minDistance=8;ctl.maxDistance=120;ctl.maxPolarAngle=1.05;ctl.minPolarAngle=.12;
 function fit(){const w=app.clientWidth,h=app.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}fit();addEventListener("resize",fit);
 const THEMES=[{n:"🌸 봄",sky:0xcdeefc,grass:0xa9db90,leaf:0xf7b6cb},{n:"☀️ 여름",sky:0x9fdcff,grass:0x8ecf72,leaf:0x4fae4a},{n:"🍂 가을",sky:0xffe2bf,grass:0xccd38a,leaf:0xec8b3a},{n:"❄️ 겨울",sky:0xd9e7f2,grass:0xeef3f6,leaf:0xdbe9f1,snow:1}];
@@ -207,7 +207,7 @@ const ZN={mount:"⛰️ 뒷산",subway:"🚇 달려역",cafe:"☕ 카페",build:
 const ZC={mount:TH.grass,subway:0xc9ccd2,cafe:0xe8cfa6,build:0xd6b78a,plaza:TH.grass,soccer:0x7fca62,beach:0xf1e0ad,track:TH.grass,camp:0x7dbb6a};
 const zoneAt=(x,z)=>{const c=Math.max(0,Math.min(2,Math.floor((x+24)/16))),r=Math.max(0,Math.min(2,Math.floor((z+24)/16)));return ZG[r][c]};
 const ZX=c=>-16+c*16;
-const ZRAD=10.6;ZG.forEach((row,r)=>row.forEach((z,c)=>{const m=new THREE.Mesh(new THREE.RingGeometry(.01,ZRAD,56,14),mat(TH.snow&&!/subway|cafe|build|beach/.test(z)?0xf2f6f9:ZC[z]));m.rotation.x=-Math.PI/2;m.position.set(ZX(c),0,ZX(r));m.receiveShadow=true;FLAT.add(m)}));
+const ZRAD=10.6;ZG.forEach((row,r)=>row.forEach((z,c)=>{const zi=r*3+c,zm=mat(TH.snow&&!/subway|cafe|build|beach/.test(z)?0xf2f6f9:ZC[z]).clone();zm.polygonOffset=true;zm.polygonOffsetFactor=-1-zi;zm.polygonOffsetUnits=-4-zi*4; /* 겹치는 구역판끼리 앞뒤를 정해 줌 → 깜빡이는 점무늬 없음 */const m=new THREE.Mesh(new THREE.RingGeometry(.01,ZRAD,56,14),zm);m.rotation.x=-Math.PI/2;m.position.set(ZX(c),.004*zi,ZX(r));m.receiveShadow=true;FLAT.add(m)}));
 
 // 광장 길 · 돗자리
 box(3,.62,16,0xeddcb8,0,-.6,0,{recv:true,cast:false});box(16,.62,3,0xeddcb8,0,-.6,0,{recv:true,cast:false});
@@ -272,7 +272,7 @@ function moveP(P,dir,dist){const L=dir.length();if(L<1e-6)return P.clone();const
 const MB=new THREE.Matrix4();
 function placeAt(o,P,yaw=0){const e1=tanAny(P),e2=new THREE.Vector3().crossVectors(e1,P);MB.makeBasis(e1,P,e2);o.quaternion.setFromRotationMatrix(MB);if(yaw)o.quaternion.multiply(new THREE.Quaternion().setFromAxisAngle(UPY,yaw));o.position.copy(P).multiplyScalar(PR)}
 // 땅(별)
-const PLANET=new THREE.Mesh(new THREE.SphereGeometry(PR-.05,96,64),mat(TH.snow?0xf2f6f9:TH.grass));PLANET.receiveShadow=true;WG.add(PLANET);
+const PLANET=new THREE.Mesh(new THREE.SphereGeometry(PR-.12,96,64),mat(TH.snow?0xf2f6f9:TH.grass));PLANET.receiveShadow=true;WG.add(PLANET);
 // 평평한 마을 → 별 표면에. 큰 것(땅판·길·건물)은 꼭짓점마다 휘고, 작은 것·움직이는 것은 통째로 세움
 [arm,jet,FIRE,BALL].forEach(o=>o.userData.rigid=1);
 let SEAB=null,SEA0=null,SEAN=null,SEAF=null;
@@ -781,7 +781,7 @@ $("gateGo").onclick=()=>{if(ACT.some(a=>a.me))return;S.n=$("gnm").value.trim()||
 if(FRESH){AUTO=1;pick=S.c||pick;$("gnm").value=S.n;$("gateGo").onclick()}
 })();
 </script>
-<script>(function(){var V="6b0d3dfd",B="/";function c(){fetch(B+"v.json?"+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){if(!d.v||d.v===V)return;try{if(sessionStorage.ddrl===d.v)return;sessionStorage.ddrl=d.v}catch(e){}location.reload()}).catch(function(){})}addEventListener("pageshow",function(e){if(e.persisted)c()});document.addEventListener("visibilitychange",function(){if(!document.hidden)c()});setTimeout(c,1200)})()</script><style>html{touch-action:manipulation}</style><script>["gesturestart","gesturechange"].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault()},{passive:false})})</script><style id="pcm">@media (min-width:1000px) and (min-height:640px){
+<script>(function(){var V="6b0d428a",B="/";function c(){fetch(B+"v.json?"+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){if(!d.v||d.v===V)return;try{if(sessionStorage.ddrl===d.v)return;sessionStorage.ddrl=d.v}catch(e){}location.reload()}).catch(function(){})}addEventListener("pageshow",function(e){if(e.persisted)c()});document.addEventListener("visibilitychange",function(){if(!document.hidden)c()});setTimeout(c,1200)})()</script><style>html{touch-action:manipulation}</style><script>["gesturestart","gesturechange"].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault()},{passive:false})})</script><style id="pcm">@media (min-width:1000px) and (min-height:640px){
 :root{--pw:390px;--ph:min(844px,calc(100vh - 64px));--pt:calc((100vh - var(--ph))/2);--sl:calc(50% - 430px);--out:#000}
 html{scrollbar-width:none;background:var(--out)!important}html::-webkit-scrollbar{display:none}
 body{width:var(--pw)!important;max-width:none!important;margin:0 0 0 var(--sl)!important;padding:var(--pt) 0!important;box-sizing:content-box!important;min-height:var(--ph)}
