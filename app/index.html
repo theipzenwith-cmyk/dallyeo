@@ -45,14 +45,14 @@ html,body{margin:0;height:100%;background:#e9e8e4;font-family:"Jua",system-ui,sa
 .ham{background:#efeeea}.ham i{background:#111;box-shadow:0 -6px 0 #111,0 6px 0 #111}
 .tabs{background:#efeeea}.tabs button{color:#111}.tabs button.on{color:#fff}.tabs .pill{background:#111}
 .drawer{background:#fff;color:#111;box-shadow:4px 0 24px #0002}.drawer a{color:#111}.drawer a:active{background:#0000000d}.drawer h3{color:#11111180}.drawer small{color:#11111170}
-</style>
+.mepf{flex:none;position:relative;width:36px;height:36px;margin-left:10px;display:block;border:0;padding:0;background:none;cursor:pointer}.mepf img{width:36px;height:36px;border-radius:50%;background:#FFD83A;display:block;object-fit:cover}.mepf i{position:absolute;right:-4px;bottom:-4px;width:18px;height:18px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 1px 4px rgba(0,0,0,.3)}.bar{display:flex;align-items:center}.bar .tabs{margin-left:auto!important;margin-right:auto!important}</style>
 </head>
 <body>
 <section style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"><h1>달려달려 앱 — 만보기 게임 · 러닝 커뮤니티</h1><p>걸으면 고양이가 같이 걷는 만보기 게임과 러닝 카드뉴스·수다·대회 일정·러닝 코스를 한 화면에서. 위쪽 탭으로 게임과 커뮤니티를 오가요.</p><p>bot 표시가 붙은 고양이는 bot 이고, 👤 이름표는 같이 걷는 진짜 사람이에요. <a href="/">달려달려 커뮤니티</a> · <a href="/game/">달려달려 게임</a> · <a href="/app/">달려달려 앱</a></p></section>
 <div class="app" id="app">
   <div class="bar">
     <button class="ham" id="ham" aria-label="메뉴"><i></i></button>
-    <div class="tabs" id="tabs"><span class="pill"></span><button data-t="game" class="on">🐱 달려달려</button><button data-t="comm">💬 커뮤니티</button></div>
+    <div class="tabs" id="tabs"><span class="pill"></span><button data-t="game" class="on">🐱 게임</button><button data-t="comm">💬 톡톡</button></div><button type="button" class="mepf" id="mepf" aria-label="내 프로필"><img id="mepfi" src="/img/char/av/a04.webp" alt=""><i><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="#161616" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15.25 4.75l4 4L8.75 19.25h-4v-4z"/></svg></i></button>
   </div>
   <div class="views">
     <iframe id="v-game" class="on" title="게임" allow="accelerometer; web-share; clipboard-write"></iframe>
@@ -98,11 +98,12 @@ $("drawer").onclick=e=>{const a=e.target.closest("a");if(!a)return;const g=a.dat
 // 커뮤니티 안의 사이트: 앱 위에 ☰ 가 이미 있으니 사이트 쪽 맨 윗줄(☰·로고·검색)은 숨김 (같은 주소라 넣을 수 있음 · 실패해도 그냥 둠)
 V.comm.addEventListener("load",()=>{try{const d=V.comm.contentDocument;if(!d||d.getElementById("app-embed"))return;const s=d.createElement("style");s.id="app-embed";s.textContent="header .bar,header.top .tb,#ddtabs{display:none!important}" /* ☰·로고·검색 줄 통째로 숨김 (2026-11-29 Ray 「검색 필요없음 · 여백 아깝다」) */;d.head.appendChild(s)}catch(e){}});
 // 게임 속 프로필에서 「글 보기」 → 커뮤니티 탭에서 그 글 열기 (같은 주소에서 온 것만)
+(function(){const mp=document.getElementById("mepf");if(!mp)return;const up=()=>{var n=null,av="a04";try{n=JSON.parse(localStorage.getItem("dd_name")||"null")}catch(e){}try{var v=JSON.parse(localStorage.getItem("dd_av")||"null");if(/^a0[1-5]$/.test(v||""))av=v;else{var c=(JSON.parse(localStorage.getItem("c3_state")||"{}")||{}).c;av={w:"a01",y:"a02",g:"a03",o:"a04",b:"a05"}[c]||"a04"}}catch(e){}document.getElementById("mepfi").src="/img/char/av/"+av+".webp";return n};up();setInterval(up,4000);mp.onclick=()=>{const n=up();show("comm","/"+(n?"?p="+encodeURIComponent("@u:"+n):""))}})();
 addEventListener("message",e=>{if(e.origin!==location.origin||!e.data)return;if(e.data.tab==="game"){show("game");if(e.data.cus){const f=V.game;const go=()=>{try{f.contentWindow.postMessage({cus:1},location.origin)}catch(_){}};setTimeout(go,300);setTimeout(go,1500)}return}if(typeof e.data.open!=="string"||!e.data.open.startsWith("/"))return;show("comm",e.data.open)});
 const h=location.hash.slice(1).split("&")[0];show(h==="comm"||h==="game"?h:(st.get()||"game"));if(location.hash.includes("cus")){const go=()=>{try{V.game.contentWindow.postMessage({cus:1},location.origin)}catch(_){}};setTimeout(go,1500);setTimeout(go,3500)}
 })();
 </script>
-<script>(function(){var V="6b1021a6",B="/";function c(){fetch(B+"v.json?"+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){if(!d.v||d.v===V)return;try{if(sessionStorage.ddrl===d.v)return;sessionStorage.ddrl=d.v}catch(e){}location.reload()}).catch(function(){})}addEventListener("pageshow",function(e){if(e.persisted)c()});document.addEventListener("visibilitychange",function(){if(!document.hidden)c()});setTimeout(c,1200)})()</script><style>html{touch-action:manipulation}</style><script>["gesturestart","gesturechange"].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault()},{passive:false})})</script><style id="pcm">@media (min-width:1000px) and (min-height:640px){
+<script>(function(){var V="6b10234f",B="/";function c(){fetch(B+"v.json?"+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){if(!d.v||d.v===V)return;try{if(sessionStorage.ddrl===d.v)return;sessionStorage.ddrl=d.v}catch(e){}location.reload()}).catch(function(){})}addEventListener("pageshow",function(e){if(e.persisted)c()});document.addEventListener("visibilitychange",function(){if(!document.hidden)c()});setTimeout(c,1200)})()</script><style>html{touch-action:manipulation}</style><script>["gesturestart","gesturechange"].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault()},{passive:false})})</script><style id="pcm">@media (min-width:1000px) and (min-height:640px){
 :root{--pw:390px;--ph:min(844px,calc(100vh - 64px));--pt:calc((100vh - var(--ph))/2);--sl:calc(50% - 430px);--out:#000}
 html{scrollbar-width:none;background:var(--out)!important}html::-webkit-scrollbar{display:none}
 body{width:var(--pw)!important;max-width:none!important;margin:0 0 0 var(--sl)!important;padding:var(--pt) 0!important;box-sizing:content-box!important;min-height:var(--ph)}
