@@ -549,7 +549,7 @@ function fpInit(el){el.dataset.on=1;const id=el.dataset.id,p=P.find(x=>x.id===id
  const q=c=>el.querySelector(c),deck=q(".deck"),cnt=q(".count"),pv=q(".nav.p"),nx=q(".nav.n"),dots=[...el.querySelectorAll(".dots i")],n=deck?N(p):0;
  if(p.src)pollInit(el,p);
  const lb=q(".like"),lc=q(".lc"),vc={},cc=q(".cc"),box=q(".cmts"),f=q(".cin"),inp=f.querySelector("input"),post=f.querySelector("button[type=submit]");
- let k=0,likes=0,views=0,liked=ls.get("dd_likes",[]).includes(id),all=[],open=false;
+ let k=0,likes=0,views=0,liked=ls.get("dd_likes",[]).includes(id),all=[],open=false,edc=null;
  const sync=()=>{k=Math.round(deck.scrollLeft/Math.max(1,deck.clientWidth));cnt.textContent=`${k+1} / ${n}`;pv.disabled=k===0;nx.disabled=k===n-1;dots.forEach((d,i)=>d.classList.toggle("on",i===k))};
  const go=i=>{k=Math.max(0,Math.min(n-1,i));deck.scrollTo({left:k*deck.clientWidth})};
  if(deck){deck.addEventListener("scroll",()=>{cancelAnimationFrame(deck._r);deck._r=requestAnimationFrame(sync)},{passive:true});
@@ -567,12 +567,21 @@ function fpInit(el){el.dataset.on=1;const id=el.dataset.id,p=P.find(x=>x.id===id
   if(!p.items)return;const all=[...el.querySelectorAll(".sl.qzs")],done=all.filter(x=>x.dataset.done).length,ok=all.filter(x=>x.querySelector(".pick.ok")).length;
   q(".qsc").textContent=ok+" / "+all.length;if(done===all.length)q(".qmsg").textContent=ok===all.length?"전부 맞혔어! 러닝 박사 인정!":ok>=all.length/2?"오, 꽤 하는데? 틀린 건 글에서 확인해 봐.":"괜찮아! 글 읽고 다음 판에 다시 도전!"}));
  const draw=()=>{const list=open?all:all.slice(0,2);
-  cc.textContent=all.length.toLocaleString();box.innerHTML=(p.oc?`<p class="cmt pin"><b>dallyeo<span class="op" title="운영자">운</span></b>${esc(p.oc)}</p>`:"")+ccHTML(p.cc)+(all.length>2&&!open?`<button type="button" class="cmall">댓글 ${all.length}개 모두 보기</button>`:"")+list.map(c=>`<p class="cmt"><b>${esc(c.name)}</b>${esc(c.text)}<small>${esc(ago(c.at))}</small></p>`).join("");
+  cc.textContent=all.length.toLocaleString();box.innerHTML=(p.oc?`<p class="cmt pin"><b>dallyeo<span class="op" title="운영자">운</span></b>${esc(p.oc)}</p>`:"")+ccHTML(p.cc)+(all.length>2&&!open?`<button type="button" class="cmall">댓글 ${all.length}개 모두 보기</button>`:"")+list.map(c=>{const my=c.id&&(ls.get("dd_ckeys",{})||{})[c.id];return c.id&&c.id===edc?`<div class="cmt cmed" data-c="${esc(c.id)}"><textarea class="cmta" maxlength="300">${esc(c.text)}</textarea><span class="cmrow"><button type="button" class="cmx">취소</button><button type="button" class="cmok">저장</button></span></div>`:`<p class="cmt"><b>${esc(c.name)}</b>${esc(c.text)}<small>${esc(ago(c.at))}${c.ed?" · 수정됨":""}</small>${my?`<span class="cmme" data-c="${esc(c.id)}"><button type="button" class="cme">수정</button><button type="button" class="cmd">삭제</button></span>`:""}</p>`}).join("");
   const m=box.querySelector(".cmall");if(m)m.onclick=()=>{open=true;draw()}};
  draw();showL();
+ /* 12-04 Ray 「댓글도 수정 가능하게」 — 내 댓글만(쓸 때 만든 비밀 열쇠가 이 폰에 있을 때) 수정·삭제 */
+ const cEdit=(cid,extra)=>{const ck=(ls.get("dd_ckeys",{})||{})[cid];if(!ck)return Promise.reject("nokey");return fbCommit([{update:{name:FBDOC+"/cedit/"+cid,fields:{k:{stringValue:ck}}},updateTransforms:[{fieldPath:"at",setToServerValue:"REQUEST_TIME"}]},extra]).then(r=>{if(!r.ok)throw r.status;return r})};
+ box.addEventListener("click",ev=>{const w=ev.target.closest("[data-c]");if(!w)return;const cid=w.dataset.c,c=all.find(x=>x.id===cid);if(!c)return;
+  if(ev.target.closest(".cme")){edc=cid;open=true;draw();setTimeout(()=>{const ta=box.querySelector(".cmta");if(ta){ta.focus();ta.setSelectionRange(ta.value.length,ta.value.length)}},30);return}
+  if(ev.target.closest(".cmx")){edc=null;draw();return}
+  if(ev.target.closest(".cmd")){if(!confirm("이 댓글을 지울까요?"))return;cEdit(cid,{delete:FBDOC+"/comments/"+cid}).then(()=>{all=all.filter(x=>x.id!==cid);draw();toast("지웠어요")}).catch(()=>toast("못 지웠어요. 잠시 뒤 다시 해 주세요"));return}
+  if(ev.target.closest(".cmok")){const t=(box.querySelector(".cmta")||{}).value.trim();if(!t)return toast("내용을 써 주세요");if(/https?:\/\/|www\./i.test(t))return toast("링크는 댓글에 넣을 수 없어요");if(BADW.test(t))return toast("고운 말로 써 주세요");
+   if(t===c.text){edc=null;draw();return}
+   cEdit(cid,{update:{name:FBDOC+"/comments/"+cid,fields:{text:{stringValue:t}}},updateMask:{fieldPaths:["text"]},updateTransforms:[{fieldPath:"ed",setToServerValue:"REQUEST_TIME"}]}).then(()=>{c.text=t;c.ed=1;edc=null;draw();toast("고쳤어요")}).catch(()=>toast("못 고쳤어요. 잠시 뒤 다시 해 주세요"))}});
  el._load=()=>{fetch(FB.base+"/stats/"+id+"?key="+FB.key).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.fields){likes=iv(j.fields.likes);views=iv(j.fields.views)}showL();showV()}).catch(()=>{});
   fetch(FB.base+":runQuery?key="+FB.key,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({structuredQuery:{from:[{collectionId:"comments"}],where:{fieldFilter:{field:{fieldPath:"post"},op:"EQUAL",value:{stringValue:id}}},limit:200}})})
-   .then(r=>r.json()).then(rows=>{all=(rows||[]).filter(x=>x.document).map(x=>{const F=x.document.fields;return{name:F.name.stringValue,text:F.text.stringValue,at:F.at.timestampValue}}).sort((a,b)=>new Date(b.at)-new Date(a.at));draw()}).catch(()=>{})};
+   .then(r=>r.json()).then(rows=>{all=(rows||[]).filter(x=>x.document).map(x=>{const F=x.document.fields;return{id:x.document.name.split("/").pop(),name:F.name.stringValue,text:F.text.stringValue,at:F.at.timestampValue,ed:!!F.ed}}).sort((a,b)=>new Date(b.at)-new Date(a.at));draw()}).catch(()=>{})};
  el._view=()=>{let seen=false;try{seen=sessionStorage.getItem("dd_v_"+id)}catch(e){}if(seen)return;try{sessionStorage.setItem("dd_v_"+id,1)}catch(e){}
   views++;showV();fbBump(id,1,0).catch(()=>{});fbCommit([{transform:{document:FBDOC+"/day/"+dkey()+"/p/"+id,fieldTransforms:[{fieldPath:"n",increment:{integerValue:"1"}}]}}]).catch(()=>{})};
  fpLoad.observe(el);if(!p.ext)fpView.observe(el);
@@ -581,9 +590,9 @@ function fpInit(el){el.dataset.on=1;const id=el.dataset.id,p=P.find(x=>x.id===id
   if(/https?:\/\/|www\./i.test(t)){toast("링크는 댓글에 넣을 수 없어요");return}
   if(BADW.test(t)){toast("고운 말로 써 주세요");return}
   const last=+(ls.get("dd_lastc",0));if(Date.now()-last<20000){toast("잠시 뒤에 다시 써 주세요");return}
-  post.disabled=true;const rid=Date.now().toString(36)+Math.random().toString(36).slice(2,8);
-  try{const r=await fbCommit([{update:{name:FBDOC+"/comments/"+rid,fields:{post:{stringValue:id},name:{stringValue:nick()},text:{stringValue:t}}},updateTransforms:[{fieldPath:"at",setToServerValue:"REQUEST_TIME"}],currentDocument:{exists:false}}]);
-   if(!r.ok)throw 0;ls.set("dd_lastc",Date.now());all.unshift({name:nick(),text:t,at:new Date().toISOString()});open=true;inp.value="";draw();botReply(id,t,(bn,bt)=>{all.unshift({name:bn,text:bt,at:new Date().toISOString()});draw()})}
+  post.disabled=true;const rid=Date.now().toString(36)+Math.random().toString(36).slice(2,8),ck=Array.from(crypto.getRandomValues(new Uint8Array(18)),b=>(b%36).toString(36)).join("");
+  try{const r=await fbCommit([{update:{name:FBDOC+"/comments/"+rid,fields:{post:{stringValue:id},name:{stringValue:nick()},text:{stringValue:t}}},updateTransforms:[{fieldPath:"at",setToServerValue:"REQUEST_TIME"}],currentDocument:{exists:false}},{update:{name:FBDOC+"/ckey/"+rid,fields:{k:{stringValue:ck}}}}]);
+   if(!r.ok)throw 0;{const K=ls.get("dd_ckeys",{})||{};K[rid]=ck;ls.set("dd_ckeys",K)}ls.set("dd_lastc",Date.now());all.unshift({id:rid,name:nick(),text:t,at:new Date().toISOString()});open=true;inp.value="";draw();botReply(id,t,(bn,bt)=>{all.unshift({name:bn,text:bt,at:new Date().toISOString()});draw()})}
   catch(err){toast("댓글을 올리지 못했어요. 잠시 뒤 다시 해 주세요")}finally{post.disabled=!inp.value.trim()}}}
 /* 첫 반응 (2026-11-30 Ray · 페북 「처음 온 사람이 빨리 반응을 받게」) — 사용자가 글·댓글을 쓰면 2~5초 뒤 캐릭터 봇이 짧게 답함 · 하루 1번만 */
 const BOTN=["kongdak","saessak","gunggeumi","dingdong","taekbae","halmae","jikjin","designer"];
