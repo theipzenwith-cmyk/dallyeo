@@ -302,7 +302,7 @@ const gmSeen=()=>{try{return !!localStorage.getItem("dd_gm_go")}catch(e){return 
    game:1 = 누르면 냥이 폭죽 뒤 게임으로(.svx-gm · 아래 광고 클릭 처리) · vid = 보이는 카드일 때만 재생 · ext:1 = 새 창 */
 /*SVX*/const SVX=[
  {tag:"지금 인기",t:"걸으면,\n냥이도 달린다",d:"걷는 만보기 게임",href:"game/",vid:"gm_promo",bg:"#7B4FD6",game:1},
- {tag:"NEW",t:"나는 어떤\n냥이일까?",d:"냥이 유형 테스트",href:"test/cat/",img:"u13",bg:"#FF7A1A"},
+ {tag:"NEW",t:"너의 성격\n테스트 해 줄게",d:"어떤 냥이일까?",href:"test/cat/",img:"u13",bg:"#FF7A1A"},
  {tag:"매일 한 판",t:"넌센스부터\n아이큐까지",d:"퀴즈 모음",href:"quiz/",img:"t11",bg:"#3D7BEA"},
  {tag:"30초 퀴즈",t:"냥이퀴즈\n숏츠 보기",d:"냥이퀴즈 유튜브",href:"https://www.youtube.com/channel/UCauTZ1gaEX-BEQZzKG0rGKA",img:"w21",bg:"#E2492F",ext:1},
  {tag:"러닝·등산",t:"오늘은\n어디 달려?",d:"전국 러닝 코스",href:"course/",img:"t02",bg:"#2F9E64"}
@@ -330,7 +330,7 @@ document.addEventListener("scroll",e=>{const r=e.target;if(!r||!r.classList||!r.
 const gmCard=()=>`<div class="item gm svx"><div class="svx-h">냥이 퀴즈런 <small>밀어서 보기 →</small></div>${svxRow(0)}</div>`;
 /* 내 프로필 맨 위 (12-05 Ray 「냥이 프로필 들어가면 우리의 서비스들을 쌓는 거야」) — 내 냥이 유형(테스트 쪽이 pt_mine 에 저장) · 퀴즈 기록(폰 안 dd_qa 만) · 서비스 줄(SVX) */
 const myPfTop=()=>{const B0=typeof BASE!=="undefined"?BASE:"/";let m=null;try{m=JSON.parse(localStorage.getItem("pt_mine")||"null")}catch(_){}
- const me=m&&m.n?`<a class="ptme" href="${B0}test/cat/"><img src="${B0}img/char/${esc(m.img)}.webp" alt=""><div><small>내 냥이 유형</small><b>${esc(m.e||"")} ${esc(m.n)}</b><span>${esc(m.nick||"")}</span></div><i>다시 하기 ›</i></a>`:`<a class="ptme" href="${B0}test/cat/"><img src="${B0}img/char/u13.webp" alt=""><div><small>내 냥이 유형</small><b>아직 몰라요</b><span>12문제 1분이면 나와요</span></div><i>테스트 하러 가기 ›</i></a>`;
+ const me=m&&m.n?`<a class="ptme" href="${B0}test/cat/"><img src="${B0}img/char/${esc(m.img)}.webp" alt=""><div><small>내 냥이 성격</small><b>${esc(m.e||"")} ${esc(m.n)}</b><span>${esc(m.nick||"")}</span></div><i>다시 하기 ›</i></a>`:`<a class="ptme" href="${B0}test/cat/"><img src="${B0}img/char/u13.webp" alt=""><div><small>내 냥이 성격</small><b>아직 몰라요</b><span>성격 테스트 12문제, 1분이면 나와요</span></div><i>테스트 하러 가기 ›</i></a>`;
  let A={};try{A=ls.get("dd_qa",{})||{}}catch(_){}const ids=Object.keys(A),ok=typeof SQ!=="undefined"?SQ.filter(x=>A[x.id]!=null&&x.qz&&A[x.id]===x.qz.ans).length:null;
  const qz=ids.length?`<div class="qzrec"><div><b>${ids.length}</b><span>푼 퀴즈</span></div>${ok!=null?`<div><b>${ok}</b><span>맞힌 퀴즈</span></div>`:""}<a href="${B0}quiz/" style="flex:1;border-radius:16px;background:#3D7BEA;color:#fff;text-decoration:none;display:flex;align-items:center;justify-content:center;font:400 17px 'Do Hyeon',sans-serif">퀴즈 더 풀기 ›</a></div>`:"";
  return `${me}${qz}<div class="svx sm"><div class="svx-h">냥이 퀴즈런 서비스</div>${svxRow(1)}</div>`};
