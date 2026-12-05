@@ -728,7 +728,7 @@ new MutationObserver(()=>document.querySelectorAll(".tvote:not([data-on])").forE
 document.addEventListener("click",e=>{const b=e.target.closest(".tvote .po");if(!b)return;const box=b.closest(".tvote"),id=box.dataset.v,T=ls.get("dd_poll",{});if(T[id]!=null)return;const j=+b.dataset.i;T[id]=j;ls.set("dd_poll",T);box._v=box._v||[0,0,0];box._v[j]++;tvShow(box,box._v,j);
  fbCommit([{transform:{document:FBDOC+"/vote/"+id,fieldTransforms:[{fieldPath:"o"+j,increment:{integerValue:"1"}}]}}]).catch(()=>{})});
 try{const _pp=new URLSearchParams(location.search).get("p");if(_pp&&_pp.length<60)prof=_pp}catch(e){}
-const route=()=>{const id=window.INIT_POST;const p=id&&P.find(x=>x.id===id);if(p)return show(p);if(window.INIT_CAT){cat=window.INIT_CAT;drawChips()}const u=new URLSearchParams(location.search);if(u.get("c")){cat=u.get("c");drawChips()}if(u.get("q")){q=u.get("q");qi.value=q}drawBoard()};
+const route=()=>{const id=window.INIT_POST;const p=id&&P.find(x=>x.id===id);if(p)return show(p);if(window.INIT_CAT){cat=window.INIT_CAT;drawChips()}const u=new URLSearchParams(location.search);if(u.get("c")){try{const c=u.get("c").replace(/^#/,"").trim();const go={"러닝 코스":"course/","등산 코스":"hike/"}[c];if(go){location.replace((typeof BASE!=="undefined"?BASE:"/")+go);return}if(["전체","카드뉴스","대회 일정","헉헉 수다"].includes(c)||P.some(p=>p.cat===c))cat=c;else{cat="전체";q=c;qi.value=c}}catch(e){cat="전체"}drawChips()}if(u.get("q")){q=u.get("q");qi.value=q}drawBoard()};
 drawChips();drawBoard();route();
 
 }
