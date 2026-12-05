@@ -339,7 +339,7 @@ header.sopen .search{flex:1}
 .po:disabled{cursor:default}.po:disabled .prd{display:none}
 .po.pick{outline:2px solid var(--ink)}.po.ok .ptx::after{content:" ✓";color:var(--red);font-weight:800}
 .pmeta{margin:10px 0 0;color:var(--soft);font-size:14px}.pwhy{margin:6px 0 0;font-size:15px;line-height:1.5}.pwhy b{color:var(--red)}.pgo{display:inline-block;margin-top:6px;font:700 14px system-ui,sans-serif;color:var(--ink)}
-.pgo[hidden],.pwhy[hidden]{display:none}
+.pgo[hidden],.pwhy[hidden]{display:none}.qzr{margin:10px 0 0;font-size:14.5px;line-height:1.45;color:var(--ink)}.qzr b{font-weight:700}.qzr small{color:var(--soft);font-size:13px}.qzr[hidden]{display:none}
 
 /* 딩동이 퀴즈 = 다른 글과 같은 4:5 카드 · 글씨는 카드 폭 비율(cqw) */
 .pcard{aspect-ratio:4/5;container-type:inline-size;background:#FF8A00;color:#141414;border-radius:14px;padding:9% 8%;display:flex;flex-direction:column;justify-content:center;gap:3cqw}
