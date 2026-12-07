@@ -110,7 +110,6 @@
 - [러닝하면 잠이 잘 올까? 꾸준히 뛰면 생기는 일](https://runrun.co.kr/p/running-better-sleep/): 꾸준히 운동하면 잠이 좋아진대요. 다만 차이는 생각보다 작대요.
 - [달리면 폐활량이 늘까 · 폐는 거의 그대로래요](https://runrun.co.kr/p/running-lung-capacity/): 폐는 운동해도 거의 안 바뀐대요. 바뀌는 건 심장과 근육 쪽이래요.
 - [겨울 러닝, 왜 몸이 안 풀릴까](https://runrun.co.kr/p/cold-muscle-warm-up-winter/): 식은 근육은 힘이 덜 나요. 추운 날은 더 데우고, 쉴 때도 움직여요.
-- [달리고 나면 왜 머리가 맑아질까 · 운동 한 번과 집중력](https://runrun.co.kr/p/clear-head-after-run/): 끝난 뒤엔 판단과 기억이 조금 좋아진대요. 효과는 작대요.
 - [달리면 얼굴이 빨개지는 이유](https://runrun.co.kr/p/red-face-running-skin-blood/): 몸속 열을 피부로 옮기려고 피부 혈관이 넓어지는 거래요.
 - [땀이 짠 사람, 왜 사람마다 다를까](https://runrun.co.kr/p/sweat-salt-amount-differs/): 땀 양도 짠 정도도 사람마다 달라요. 더위에 익숙하면 덜 짜요.
 - [공복 러닝, 지방이 정말 더 탈까](https://runrun.co.kr/p/fasted-running-fat-burn/): 뛰는 동안 지방은 조금 더 쓰지만, 4주 뒤 몸 변화는 같았대요.
@@ -186,6 +185,10 @@
 - [카본화 신으면 정말 빨라질까](https://runrun.co.kr/p/carbon-plate-shoes/): 탄소판 신발이 힘을 약 4% 아꼈대요. 다만 빠른 속도에서 잰 값이에요.
 - [압박 양말 신고 달리면 효과 있을까](https://runrun.co.kr/p/compression-socks-running/): 기록은 거의 그대로, 다 뛴 뒤 다리 뻐근함엔 도움이 된다는 분석이 있어요.
 - [러닝화는 왜 오후에 사라고 할까](https://runrun.co.kr/p/buy-running-shoes-afternoon/): 앉아 있어도, 뛰고 나도 발이 부어요. 신발은 부은 발에 맞추기.
+
+## 뇌 운동
+
+- [달리고 나면 왜 머리가 맑아질까 · 운동 한 번과 집중력](https://runrun.co.kr/p/clear-head-after-run/): 끝난 뒤엔 판단과 기억이 조금 좋아진대요. 효과는 작대요.
 
 ## 러닝 잡지식
 
