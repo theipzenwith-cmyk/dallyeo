@@ -4,13 +4,14 @@
 
 - 국내 달리기 대회 일정: https://runrun.co.kr/races/
 
-## 러너 근력
+## 뇌 운동
 
-- [근육 키우려면 꼭 무겁게 들어야 할까](https://runrun.co.kr/p/heavy-or-light-muscle/): 힘들 때까지 하면 근육 크기는 비슷해요. 최대 무게는 무거운 쪽이 더 늘어요.
-- [스쿼트, 무릎이 발끝 넘으면 안 될까](https://runrun.co.kr/p/squat-knee-toe/): 무릎을 막으면 그 힘이 엉덩이·허리로 넘어가요. 깊게 앉으면 엉덩이가 더 커져요.
+- [AI 많이 쓰면 생각하는 힘이 줄어들까 · 666명 설문과 직장인 조사](https://runrun.co.kr/p/ai-use-critical-thinking/): AI를 자주 쓸수록 덜 따지는 편이었대요. 원인인지는 아직 몰라요.
+- [달리고 나면 왜 머리가 맑아질까 · 운동 한 번과 집중력](https://runrun.co.kr/p/clear-head-after-run/): 끝난 뒤엔 판단과 기억이 조금 좋아진대요. 효과는 작대요.
 
 ## 비교·대결
 
+- [운동 중 찬물 vs 미지근한 물, 뭐가 나을까](https://runrun.co.kr/p/cold-vs-warm-water-exercise/): 더운 날엔 찬 음료가 더 오래 버티게 했고, 더 많이 마시게 했대요.
 - [운동 중 바나나 vs 스포츠음료, 뭐가 나을까](https://runrun.co.kr/p/banana-vs-sports-drink-fuel/): 자전거 75km에서 바나나와 음료의 기록이 거의 같았대요.
 - [러닝 후 얼음물 목욕, 회복에 좋을까](https://runrun.co.kr/p/ice-bath-vs-rest-recovery/): 근육통은 조금 줄지만, 근육 키울 땐 덜 늘었다는 연구가 있어요.
 - [러닝할 때 면 티 입어도 될까? 기능성 티와 차이](https://runrun.co.kr/p/cotton-vs-tech-shirt-sweat/): 대부분 연구는 큰 차이가 없었대요. 대신 오래 뛰면 기능성 티가 나았대요.
@@ -42,6 +43,11 @@
 - [매일 계단 15분 vs 주말 등산 3시간, 뭐가 나을까](https://runrun.co.kr/p/daily-stairs-vs-weekend-hike/): 체력은 몰아서 해도 나눠 해도 비슷하게 오른대요.
 - [하루 만 보 vs 30분 빠르게 걷기, 뭐가 나을까](https://runrun.co.kr/p/10000-steps-vs-brisk-30min/): 만 보는 하루를 고르게 채우고, 빠른 30분은 따로 챙기면 좋대요.
 - [무겁게 7번 vs 가볍게 20번, 근육은 어느 쪽이 클까](https://runrun.co.kr/p/heavy-7-vs-light-20/): 무겁게 들면 끝까지 안 가도 되고, 가볍게 들면 끝까지 가야 컸대요.
+
+## 러너 근력
+
+- [근육 키우려면 꼭 무겁게 들어야 할까](https://runrun.co.kr/p/heavy-or-light-muscle/): 힘들 때까지 하면 근육 크기는 비슷해요. 최대 무게는 무거운 쪽이 더 늘어요.
+- [스쿼트, 무릎이 발끝 넘으면 안 될까](https://runrun.co.kr/p/squat-knee-toe/): 무릎을 막으면 그 힘이 엉덩이·허리로 넘어가요. 깊게 앉으면 엉덩이가 더 커져요.
 
 ## 4060 운동
 
@@ -185,10 +191,6 @@
 - [카본화 신으면 정말 빨라질까](https://runrun.co.kr/p/carbon-plate-shoes/): 탄소판 신발이 힘을 약 4% 아꼈대요. 다만 빠른 속도에서 잰 값이에요.
 - [압박 양말 신고 달리면 효과 있을까](https://runrun.co.kr/p/compression-socks-running/): 기록은 거의 그대로, 다 뛴 뒤 다리 뻐근함엔 도움이 된다는 분석이 있어요.
 - [러닝화는 왜 오후에 사라고 할까](https://runrun.co.kr/p/buy-running-shoes-afternoon/): 앉아 있어도, 뛰고 나도 발이 부어요. 신발은 부은 발에 맞추기.
-
-## 뇌 운동
-
-- [달리고 나면 왜 머리가 맑아질까 · 운동 한 번과 집중력](https://runrun.co.kr/p/clear-head-after-run/): 끝난 뒤엔 판단과 기억이 조금 좋아진대요. 효과는 작대요.
 
 ## 러닝 잡지식
 
