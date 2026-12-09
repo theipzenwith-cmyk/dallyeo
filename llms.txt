@@ -6,60 +6,14 @@
 
 ## 뇌 운동
 
+- [스마트폰 옆에 두면 집중이 떨어질까 · 공부할 때 폰 어디에 둬?](https://runrun.co.kr/p/phone-nearby-focus/): 처음 실험은 다른 방이 나았대요. 다시 해 본 실험은 엇갈려요.
 - [AI로 공부해도 될까 · 실력이 느는 AI 사용법 3가지](https://runrun.co.kr/p/study-with-ai-3-rules/): 답을 베끼면 AI 없을 때 점수가 떨어졌대요. 힌트로 쓰면 달랐대요.
 - [AI 많이 쓰면 생각하는 힘이 줄어들까 · 666명 설문과 직장인 조사](https://runrun.co.kr/p/ai-use-critical-thinking/): AI를 자주 쓸수록 덜 따지는 편이었대요. 원인인지는 아직 몰라요.
 - [달리고 나면 왜 머리가 맑아질까 · 운동 한 번과 집중력](https://runrun.co.kr/p/clear-head-after-run/): 끝난 뒤엔 판단과 기억이 조금 좋아진대요. 효과는 작대요.
 
-## 비교·대결
-
-- [노르딕 워킹 효과, 그냥 걷기보다 얼마나 더 쓸까](https://runrun.co.kr/p/nordic-walking-poles-calories/): 폴을 짚고 걸으면 같은 속도에서 칼로리를 22% 더 썼대요.
-- [운동 중 찬물 vs 미지근한 물, 뭐가 나을까](https://runrun.co.kr/p/cold-vs-warm-water-exercise/): 더운 날엔 찬 음료가 더 오래 버티게 했고, 더 많이 마시게 했대요.
-- [운동 중 바나나 vs 스포츠음료, 뭐가 나을까](https://runrun.co.kr/p/banana-vs-sports-drink-fuel/): 자전거 75km에서 바나나와 음료의 기록이 거의 같았대요.
-- [러닝 후 얼음물 목욕, 회복에 좋을까](https://runrun.co.kr/p/ice-bath-vs-rest-recovery/): 근육통은 조금 줄지만, 근육 키울 땐 덜 늘었다는 연구가 있어요.
-- [러닝할 때 면 티 입어도 될까? 기능성 티와 차이](https://runrun.co.kr/p/cotton-vs-tech-shirt-sweat/): 대부분 연구는 큰 차이가 없었대요. 대신 오래 뛰면 기능성 티가 나았대요.
-- [습한 날 러닝이 더 힘든 이유](https://runrun.co.kr/p/humid-day-harder-running/): 땀이 마르지 못하면 몸이 식지 않아요. 같은 30℃도 습하면 더 일찍 지쳤대요.
-- [앞꿈치 착지 vs 뒤꿈치 착지, 뭐가 나을까](https://runrun.co.kr/p/forefoot-vs-heel-strike/): 러너 대부분은 뒤꿈치로 디뎌요. 바꿔도 덜 힘들진 않대요.
-- [아침 러닝 vs 저녁 러닝, 언제 뛰면 좋을까](https://runrun.co.kr/p/morning-vs-evening-running/): 잘 뛰는 시간은 일어난 지 몇 시간 됐는지에 달렸대요.
-- [러닝머신 vs 야외 러닝, 뭐가 더 힘들까](https://runrun.co.kr/p/treadmill-vs-outdoor-running/): 러닝머신은 경사 1%면 바깥 평지와 비슷하대요.
-- [인터벌 vs 천천히 오래 달리기, 살은 어느 쪽이 빠질까](https://runrun.co.kr/p/interval-vs-steady-fat-loss/): 둘 다 몸 지방이 줄어요. 인터벌은 시간이 덜 들어요.
-- [달릴 때 코로 숨 쉴까, 입으로 쉴까](https://runrun.co.kr/p/nose-vs-mouth-breathing-running/): 천천히 뛸 땐 코도 괜찮아요. 빨라지면 입도 같이 쓰래요.
-- [러닝할 때 물 vs 이온음료, 뭘 마실까](https://runrun.co.kr/p/water-vs-sports-drink/): 뛰는 중엔 2% 넘게 안 빠지게. 이온음료가 나을 때도 있대요.
-- [잠 못 잔 다음 날 러닝해도 될까](https://runrun.co.kr/p/poor-sleep-next-day-workout/): 6시간 이하로 자면 기록이 평균 7.56% 떨어졌대요. 아침은 덜해요.
-- [마라톤 중간에 걸으면 기록 손해일까](https://runrun.co.kr/p/run-walk-vs-run-only-marathon/): 걷기를 섞어도 기록은 비슷했고, 근육 통증과 피로는 덜했대요.
-- [맨발 달리기 vs 러닝화, 뭐가 덜 힘들까](https://runrun.co.kr/p/barefoot-vs-light-shoes-100g/): 100g 무거워지면 약 1% 더 힘들고, 같은 무게면 신발 쪽이 덜 힘들었대요.
-- [축구 vs 러닝, 체력은 어느 쪽이 더 늘까](https://runrun.co.kr/p/soccer-vs-running-4-weeks/): 4주 뒤엔 둘이 거의 같았고, 12주까지는 축구 쪽만 조금 더 올랐대요.
-- [테니스 1시간, 실제로 뛰는 건 몇 분일까](https://runrun.co.kr/p/tennis-1hour-real-play-time/): 테니스 1시간 중 공이 오가는 시간은 13분쯤이라는 연구가 있어요.
-- [치타 vs 썰매개, 빠른 몸과 오래가는 몸](https://runrun.co.kr/p/cheetah-vs-sled-dog/): 치타는 전속력을 몇 초, 썰매개는 490km를 사흘 가까이. 몸이 달라요.
-- [달릴 때 숨은 몇 걸음에 한 번 쉴까](https://runrun.co.kr/p/breathing-steps-quadruped-vs-human/): 네발 동물은 걸음 하나에 숨 하나, 사람은 비율을 골라 쓴다는 연구가 있어요.
-- [근력운동, 끝까지 해야 근육이 클까](https://runrun.co.kr/p/to-failure-or-stop-early/): 무거우면 끝까지 안 가도 비슷, 가벼우면 끝까지 가야 컸다는 연구가 있어요.
-- [운동하는 날 vs 쉬는 날, 걸음 수 차이](https://runrun.co.kr/p/workout-day-vs-rest-day-steps/): 30분 걷기 목표는 안 걷는 날 걸음이 확 줄었대요.
-- [킥복싱 5주 vs 안 한 5주, 체력 차이는?](https://runrun.co.kr/p/kickboxing-5-weeks-vs-none/): 숨 쓰는 힘은 13% 늘었지만 체지방은 그대로였대요. 식단은 따로 챙겨요.
-- [마라톤 기록 잘 나오는 기온은 몇 도일까](https://runrun.co.kr/p/best-marathon-temperature/): 약 4~10℃에서 가장 빨랐대요. 더울수록 느린 주자가 더 손해래요.
-- [모래사장·눈길 달리기, 얼마나 더 힘들까](https://runrun.co.kr/p/sand-snow-vs-road-running/): 모래 위 달리기는 약 1.6배 힘이 들고, 새 눈길은 다져진 길보다 느려진대요.
-- [헬스 vs 러닝, 몸이 먼저 바뀌는 곳은?](https://runrun.co.kr/p/gym-vs-run/): 먼저 바뀌는 곳이 달라요. 결론은 둘 다.
-- [20대·40대·60대가 같이 뛰면 몸은?](https://runrun.co.kr/p/age-run/): 근육통은 의외로 젊은 쪽이, 좋아지는 비율은 셋이 비슷.
-- [걷기 vs 달리기, 몸속에서 바뀌는 곳](https://runrun.co.kr/p/walk-vs-run/): 달리면 심장이 크게 바뀌고, 실핏줄은 걷기·달리기 둘 다 늘어요.
-- [줄넘기 vs 달리기, 뭐가 더 힘들까](https://runrun.co.kr/p/jump-rope/): 한 번은 줄넘기가 더 힘들어요. 오래 가는 힘은 달리기.
-- [축구 90분 vs 러닝 90분, 몸은 어떻게 다를까](https://runrun.co.kr/p/soccer-vs-run-90min/): 축구는 꺾고 터지는 몸을, 러닝은 오래 버티는 몸을 써요.
-- [등산 vs 러닝, 내려올 때 무릎과 몸은 어떻게 다를까](https://runrun.co.kr/p/hiking-vs-running-downhill/): 오르막은 미는 힘, 내리막은 버티는 힘. 자연 길은 머리도 쉬게 한대요.
-- [매일 계단 15분 vs 주말 등산 3시간, 뭐가 나을까](https://runrun.co.kr/p/daily-stairs-vs-weekend-hike/): 체력은 몰아서 해도 나눠 해도 비슷하게 오른대요.
-- [하루 만 보 vs 30분 빠르게 걷기, 뭐가 나을까](https://runrun.co.kr/p/10000-steps-vs-brisk-30min/): 만 보는 하루를 고르게 채우고, 빠른 30분은 따로 챙기면 좋대요.
-- [무겁게 7번 vs 가볍게 20번, 근육은 어느 쪽이 클까](https://runrun.co.kr/p/heavy-7-vs-light-20/): 무겁게 들면 끝까지 안 가도 되고, 가볍게 들면 끝까지 가야 컸대요.
-
-## 러너 근력
-
-- [근육 키우려면 꼭 무겁게 들어야 할까](https://runrun.co.kr/p/heavy-or-light-muscle/): 힘들 때까지 하면 근육 크기는 비슷해요. 최대 무게는 무거운 쪽이 더 늘어요.
-- [스쿼트, 무릎이 발끝 넘으면 안 될까](https://runrun.co.kr/p/squat-knee-toe/): 무릎을 막으면 그 힘이 엉덩이·허리로 넘어가요. 깊게 앉으면 엉덩이가 더 커져요.
-
-## 4060 운동
-
-- [내려올 때 등산 스틱, 정말 도움 될까](https://runrun.co.kr/p/hike-pole-downhill/): 하산 뒤 다리 근육이 덜 상했대요. 무릎은 내려올 때 힘을 더 받아요.
-- [60대에 시작한 운동, 몸과 반응이 바뀔까](https://runrun.co.kr/p/over60-reaction-stairs/): 60~70대도 6개월 운동으로 반응이 빨라졌어요.
-- [근력운동 쉬면 힘이 금방 빠질까](https://runrun.co.kr/p/strength-break-keep/): 힘은 생각보다 오래 남아요. 다만 나이 들면 근육 크기는 조금 더 챙겨야 해요.
-- [60대에 근력운동 시작해도 근육이 붙을까](https://runrun.co.kr/p/over60-muscle-start/): 붙어요. 나이 든 사람도 근력운동으로 근육이 늘었고, 많이 할수록 더 늘었대요.
-
 ## 런린이 가이드
 
+- [러너 단백질, 하루 얼마나 먹어야 할까](https://runrun.co.kr/p/runner-protein-per-day/): 몸무게 1kg에 1.4~2.0g쯤. 한 번에 몰지 말고 나눠 먹으래요.
 - [산에서 번개 칠 때 어떻게 할까? 30-30 규칙](https://runrun.co.kr/p/mountain-lightning-30-30-rule/): 번개 뒤 30초 안에 천둥이면 바로 피하고, 마지막 천둥 뒤 30분 기다려요.
 - [국립공원 입산 시간, 새벽 몇 시부터 될까](https://runrun.co.kr/p/national-park-entry-hours/): 많은 탐방로가 여름엔 새벽 4시, 겨울엔 새벽 5시부터 열린대요.
 - [천천히 뛰어야 빨라진다? 80/20 러닝 훈련](https://runrun.co.kr/p/80-20-easy-running-training/): 선수들은 훈련 80%를 편하게 뛴대요. 세게는 20%쯤만 섞어요.
@@ -108,6 +62,54 @@
 - [러닝 시작하고 아픈 근육통·옆구리, 흔한 일일까](https://runrun.co.kr/p/new-runner-aches/): 근육통은 2~3일 뒤가 제일 심하고, 옆구리 통증은 흔한 일이래요.
 - [최대 심박수 220−나이 맞을까 · 나이와 심폐 체력](https://runrun.co.kr/p/max-heart-rate-220-age/): 220−나이는 대략값이래요. 그래도 몸은 몇 살이든 운동에 반응해요.
 - [빠르게 걷기 기준, 1분에 몇 걸음이면 될까](https://runrun.co.kr/p/brisk-walk-cadence-100/): 1분 100걸음부터 중간 세기래요. 10초에 17걸음이면 넘어요.
+
+## 비교·대결
+
+- [노르딕 워킹 효과, 그냥 걷기보다 얼마나 더 쓸까](https://runrun.co.kr/p/nordic-walking-poles-calories/): 폴을 짚고 걸으면 같은 속도에서 칼로리를 22% 더 썼대요.
+- [운동 중 찬물 vs 미지근한 물, 뭐가 나을까](https://runrun.co.kr/p/cold-vs-warm-water-exercise/): 더운 날엔 찬 음료가 더 오래 버티게 했고, 더 많이 마시게 했대요.
+- [운동 중 바나나 vs 스포츠음료, 뭐가 나을까](https://runrun.co.kr/p/banana-vs-sports-drink-fuel/): 자전거 75km에서 바나나와 음료의 기록이 거의 같았대요.
+- [러닝 후 얼음물 목욕, 회복에 좋을까](https://runrun.co.kr/p/ice-bath-vs-rest-recovery/): 근육통은 조금 줄지만, 근육 키울 땐 덜 늘었다는 연구가 있어요.
+- [러닝할 때 면 티 입어도 될까? 기능성 티와 차이](https://runrun.co.kr/p/cotton-vs-tech-shirt-sweat/): 대부분 연구는 큰 차이가 없었대요. 대신 오래 뛰면 기능성 티가 나았대요.
+- [습한 날 러닝이 더 힘든 이유](https://runrun.co.kr/p/humid-day-harder-running/): 땀이 마르지 못하면 몸이 식지 않아요. 같은 30℃도 습하면 더 일찍 지쳤대요.
+- [앞꿈치 착지 vs 뒤꿈치 착지, 뭐가 나을까](https://runrun.co.kr/p/forefoot-vs-heel-strike/): 러너 대부분은 뒤꿈치로 디뎌요. 바꿔도 덜 힘들진 않대요.
+- [아침 러닝 vs 저녁 러닝, 언제 뛰면 좋을까](https://runrun.co.kr/p/morning-vs-evening-running/): 잘 뛰는 시간은 일어난 지 몇 시간 됐는지에 달렸대요.
+- [러닝머신 vs 야외 러닝, 뭐가 더 힘들까](https://runrun.co.kr/p/treadmill-vs-outdoor-running/): 러닝머신은 경사 1%면 바깥 평지와 비슷하대요.
+- [인터벌 vs 천천히 오래 달리기, 살은 어느 쪽이 빠질까](https://runrun.co.kr/p/interval-vs-steady-fat-loss/): 둘 다 몸 지방이 줄어요. 인터벌은 시간이 덜 들어요.
+- [달릴 때 코로 숨 쉴까, 입으로 쉴까](https://runrun.co.kr/p/nose-vs-mouth-breathing-running/): 천천히 뛸 땐 코도 괜찮아요. 빨라지면 입도 같이 쓰래요.
+- [러닝할 때 물 vs 이온음료, 뭘 마실까](https://runrun.co.kr/p/water-vs-sports-drink/): 뛰는 중엔 2% 넘게 안 빠지게. 이온음료가 나을 때도 있대요.
+- [잠 못 잔 다음 날 러닝해도 될까](https://runrun.co.kr/p/poor-sleep-next-day-workout/): 6시간 이하로 자면 기록이 평균 7.56% 떨어졌대요. 아침은 덜해요.
+- [마라톤 중간에 걸으면 기록 손해일까](https://runrun.co.kr/p/run-walk-vs-run-only-marathon/): 걷기를 섞어도 기록은 비슷했고, 근육 통증과 피로는 덜했대요.
+- [맨발 달리기 vs 러닝화, 뭐가 덜 힘들까](https://runrun.co.kr/p/barefoot-vs-light-shoes-100g/): 100g 무거워지면 약 1% 더 힘들고, 같은 무게면 신발 쪽이 덜 힘들었대요.
+- [축구 vs 러닝, 체력은 어느 쪽이 더 늘까](https://runrun.co.kr/p/soccer-vs-running-4-weeks/): 4주 뒤엔 둘이 거의 같았고, 12주까지는 축구 쪽만 조금 더 올랐대요.
+- [테니스 1시간, 실제로 뛰는 건 몇 분일까](https://runrun.co.kr/p/tennis-1hour-real-play-time/): 테니스 1시간 중 공이 오가는 시간은 13분쯤이라는 연구가 있어요.
+- [치타 vs 썰매개, 빠른 몸과 오래가는 몸](https://runrun.co.kr/p/cheetah-vs-sled-dog/): 치타는 전속력을 몇 초, 썰매개는 490km를 사흘 가까이. 몸이 달라요.
+- [달릴 때 숨은 몇 걸음에 한 번 쉴까](https://runrun.co.kr/p/breathing-steps-quadruped-vs-human/): 네발 동물은 걸음 하나에 숨 하나, 사람은 비율을 골라 쓴다는 연구가 있어요.
+- [근력운동, 끝까지 해야 근육이 클까](https://runrun.co.kr/p/to-failure-or-stop-early/): 무거우면 끝까지 안 가도 비슷, 가벼우면 끝까지 가야 컸다는 연구가 있어요.
+- [운동하는 날 vs 쉬는 날, 걸음 수 차이](https://runrun.co.kr/p/workout-day-vs-rest-day-steps/): 30분 걷기 목표는 안 걷는 날 걸음이 확 줄었대요.
+- [킥복싱 5주 vs 안 한 5주, 체력 차이는?](https://runrun.co.kr/p/kickboxing-5-weeks-vs-none/): 숨 쓰는 힘은 13% 늘었지만 체지방은 그대로였대요. 식단은 따로 챙겨요.
+- [마라톤 기록 잘 나오는 기온은 몇 도일까](https://runrun.co.kr/p/best-marathon-temperature/): 약 4~10℃에서 가장 빨랐대요. 더울수록 느린 주자가 더 손해래요.
+- [모래사장·눈길 달리기, 얼마나 더 힘들까](https://runrun.co.kr/p/sand-snow-vs-road-running/): 모래 위 달리기는 약 1.6배 힘이 들고, 새 눈길은 다져진 길보다 느려진대요.
+- [헬스 vs 러닝, 몸이 먼저 바뀌는 곳은?](https://runrun.co.kr/p/gym-vs-run/): 먼저 바뀌는 곳이 달라요. 결론은 둘 다.
+- [20대·40대·60대가 같이 뛰면 몸은?](https://runrun.co.kr/p/age-run/): 근육통은 의외로 젊은 쪽이, 좋아지는 비율은 셋이 비슷.
+- [걷기 vs 달리기, 몸속에서 바뀌는 곳](https://runrun.co.kr/p/walk-vs-run/): 달리면 심장이 크게 바뀌고, 실핏줄은 걷기·달리기 둘 다 늘어요.
+- [줄넘기 vs 달리기, 뭐가 더 힘들까](https://runrun.co.kr/p/jump-rope/): 한 번은 줄넘기가 더 힘들어요. 오래 가는 힘은 달리기.
+- [축구 90분 vs 러닝 90분, 몸은 어떻게 다를까](https://runrun.co.kr/p/soccer-vs-run-90min/): 축구는 꺾고 터지는 몸을, 러닝은 오래 버티는 몸을 써요.
+- [등산 vs 러닝, 내려올 때 무릎과 몸은 어떻게 다를까](https://runrun.co.kr/p/hiking-vs-running-downhill/): 오르막은 미는 힘, 내리막은 버티는 힘. 자연 길은 머리도 쉬게 한대요.
+- [매일 계단 15분 vs 주말 등산 3시간, 뭐가 나을까](https://runrun.co.kr/p/daily-stairs-vs-weekend-hike/): 체력은 몰아서 해도 나눠 해도 비슷하게 오른대요.
+- [하루 만 보 vs 30분 빠르게 걷기, 뭐가 나을까](https://runrun.co.kr/p/10000-steps-vs-brisk-30min/): 만 보는 하루를 고르게 채우고, 빠른 30분은 따로 챙기면 좋대요.
+- [무겁게 7번 vs 가볍게 20번, 근육은 어느 쪽이 클까](https://runrun.co.kr/p/heavy-7-vs-light-20/): 무겁게 들면 끝까지 안 가도 되고, 가볍게 들면 끝까지 가야 컸대요.
+
+## 러너 근력
+
+- [근육 키우려면 꼭 무겁게 들어야 할까](https://runrun.co.kr/p/heavy-or-light-muscle/): 힘들 때까지 하면 근육 크기는 비슷해요. 최대 무게는 무거운 쪽이 더 늘어요.
+- [스쿼트, 무릎이 발끝 넘으면 안 될까](https://runrun.co.kr/p/squat-knee-toe/): 무릎을 막으면 그 힘이 엉덩이·허리로 넘어가요. 깊게 앉으면 엉덩이가 더 커져요.
+
+## 4060 운동
+
+- [내려올 때 등산 스틱, 정말 도움 될까](https://runrun.co.kr/p/hike-pole-downhill/): 하산 뒤 다리 근육이 덜 상했대요. 무릎은 내려올 때 힘을 더 받아요.
+- [60대에 시작한 운동, 몸과 반응이 바뀔까](https://runrun.co.kr/p/over60-reaction-stairs/): 60~70대도 6개월 운동으로 반응이 빨라졌어요.
+- [근력운동 쉬면 힘이 금방 빠질까](https://runrun.co.kr/p/strength-break-keep/): 힘은 생각보다 오래 남아요. 다만 나이 들면 근육 크기는 조금 더 챙겨야 해요.
+- [60대에 근력운동 시작해도 근육이 붙을까](https://runrun.co.kr/p/over60-muscle-start/): 붙어요. 나이 든 사람도 근력운동으로 근육이 늘었고, 많이 할수록 더 늘었대요.
 
 ## 몸속 이야기
 
