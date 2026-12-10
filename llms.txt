@@ -6,6 +6,7 @@
 
 ## 뇌 운동
 
+- [손으로 필기 vs 노트북 필기, 뭐가 더 기억에 남을까](https://runrun.co.kr/p/handwriting-vs-laptop-notes/): 손필기가 낫다던 실험, 다시 해 보니 차이가 없었대요.
 - [스마트폰 옆에 두면 집중이 떨어질까 · 공부할 때 폰 어디에 둬?](https://runrun.co.kr/p/phone-nearby-focus/): 처음 실험은 다른 방이 나았대요. 다시 해 본 실험은 엇갈려요.
 - [AI로 공부해도 될까 · 실력이 느는 AI 사용법 3가지](https://runrun.co.kr/p/study-with-ai-3-rules/): 답을 베끼면 AI 없을 때 점수가 떨어졌대요. 힌트로 쓰면 달랐대요.
 - [AI 많이 쓰면 생각하는 힘이 줄어들까 · 666명 설문과 직장인 조사](https://runrun.co.kr/p/ai-use-critical-thinking/): AI를 자주 쓸수록 덜 따지는 편이었대요. 원인인지는 아직 몰라요.
@@ -13,6 +14,7 @@
 
 ## 런린이 가이드
 
+- [카보로딩, 대회 전날 탄수화물 많이 먹어야 할까](https://runrun.co.kr/p/carb-loading-one-day/): 90분 넘게 뛰는 날만 효과가 있고, 하루면 채운대요.
 - [러너 단백질, 하루 얼마나 먹어야 할까](https://runrun.co.kr/p/runner-protein-per-day/): 몸무게 1kg에 1.4~2.0g쯤. 한 번에 몰지 말고 나눠 먹으래요.
 - [산에서 번개 칠 때 어떻게 할까? 30-30 규칙](https://runrun.co.kr/p/mountain-lightning-30-30-rule/): 번개 뒤 30초 안에 천둥이면 바로 피하고, 마지막 천둥 뒤 30분 기다려요.
 - [국립공원 입산 시간, 새벽 몇 시부터 될까](https://runrun.co.kr/p/national-park-entry-hours/): 많은 탐방로가 여름엔 새벽 4시, 겨울엔 새벽 5시부터 열린대요.
