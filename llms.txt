@@ -19,7 +19,7 @@
 - [서서 일하면 칼로리 얼마나 더 쓸까](https://runrun.co.kr/p/standing-vs-sitting-work-calories/): 서 있으면 1분에 0.15kcal 더 쓴대요. 작지만 오래 쌓여요.
 - [겨울 러닝 체감온도, 바람 불면 얼마나 추울까](https://runrun.co.kr/p/wind-chill-feels-colder/): 0℃라도 바람이 세면 −9℃처럼 느껴진대요. 맨얼굴 기준이에요.
 - [자외선 강한 날 러닝, 몇 시를 피해야 할까](https://runrun.co.kr/p/uv-day-run/): 지수 8 이상이면 오전 10시~오후 3시는 피하래요.
-- [러닝크루 처음 나갈 때 꼭 알아 둘 4가지](https://runrun.co.kr/p/running-crew-first-day-manners/): 좁은 길은 한 줄로, 음악은 끄고, 장소마다 규칙이 다르대요.
+- [러닝크루 처음 나갈 때 꼭 알아 둘 4가지](https://runrun.co.kr/p/running-crew-first-day-manners/): 좁은 길은 한 줄로, 큰 소리·음악은 줄이고, 장소마다 규칙이 다르대요.
 - [러닝 중 개를 만나면 어떻게 해?](https://runrun.co.kr/p/dog-encounter-while-running/): 멈추고, 뛰지 말고, 눈은 빤히 보지 않기. 만지기 전엔 묻기.
 - [러닝 전 커피, 마시면 더 잘 뛸까](https://runrun.co.kr/p/coffee-before-running-caffeine/): 몸무게 1kg당 3~6mg, 뛰기 60분 전쯤이 가장 흔해요.
 - [서울 숲길 러닝 코스, 남산·둘레길·남한산성](https://runrun.co.kr/p/seoul-trail-namsan-bukhansan-fortress/): 서울과 근교 숲길·성곽길 넷의 길이를 공식 안내로 모았어요.
@@ -28,7 +28,7 @@
 - [호수 러닝 코스, 춘천·세종·대청호](https://runrun.co.kr/p/lake-running-chuncheon-sejong-daecheong/): 중부 호수 셋, 둘레길 길이와 길 모양을 공식 안내로 모았어요.
 - [순천·광주·지리산 걷기 러닝 코스 3곳](https://runrun.co.kr/p/honam-running-suncheon-mudeung-jirisan/): 순천만·무등산·지리산 길 셋, 길이와 길 모양을 정리했어요.
 - [살 빼는 칼로리 계산, 3,500kcal 규칙 맞을까](https://runrun.co.kr/p/3500-kcal-rule-weight-loss/): 몸이 적응해서 계산보다 덜 빠지고, 시간도 더 걸린대요.
-- [마라톤 기록은 왜 3시간 59분에 몰릴까](https://runrun.co.kr/p/marathon-finish-359-round-number/): 딱 떨어지는 시간 바로 앞에 기록이 몰린대요. 끝에서 힘을 짜내서래요.
+- [마라톤 기록은 왜 3시간 59분에 몰릴까](https://runrun.co.kr/p/marathon-finish-359-round-number/): 딱 떨어지는 시간 바로 앞에 기록이 몰린대요. 결승선 근처에서 힘을 조절해서래요.
 - [니트(NEAT)가 뭘까? 많이 먹어도 살 안 찌는 사람](https://runrun.co.kr/p/neat-daily-movement-calories/): 운동이 아닌 생활 속 움직임이 사람마다 크게 다르대요.
 - [커피 마시면 탈수 될까? 물처럼 쳐도 될까](https://runrun.co.kr/p/coffee-dehydration-myth/): 평소 마시는 양이면 커피도 물처럼 몸에 남는대요.
 - [한국인이 제일 많이 하는 운동 순위](https://runrun.co.kr/p/korea-sports-participation-survey/): 걷기가 늘 1위, 그다음은 헬스와 등산이래요.
@@ -39,7 +39,7 @@
 - [5km 평균 기록은 몇 분일까](https://runrun.co.kr/p/5km-average-time-parkrun/): 5km 기록의 한가운데는 29분 20초쯤이었대요. 걷는 사람도 많아요.
 - [근육 1kg 늘면 하루 몇 칼로리 더 쓸까](https://runrun.co.kr/p/muscle-1kg-calories-per-day/): 근육 1kg은 쉴 때 하루 13kcal쯤 쓴대요. 생각보다 작아요.
 - [MET 뜻, 걷기와 줄넘기는 몇 MET일까](https://runrun.co.kr/p/what-is-met-walk-vs-rope/): 가만히 있을 때의 몇 배를 쓰는지가 MET예요. 줄넘기는 12쯤이래요.
-- [마라톤 2시간 벽, 깨질 수 있을까](https://runrun.co.kr/p/sub-two-hour-marathon/): 1991년 계산으론 1시간 57분대도 가능. 공인 기록은 2시간 0분 35초예요.
+- [마라톤 2시간 벽, 깨질 수 있을까](https://runrun.co.kr/p/sub-two-hour-marathon/): 계산으론 1시간 57분대도 가능. 공인 기록은 2시간 0분 35초예요.
 - [마라톤은 왜 42.195km일까](https://runrun.co.kr/p/why-marathon-42195/): 1908년 런던 올림픽 코스 길이가 그대로 굳어졌대요. 처음엔 약 40km였어요.
 - [음악 들으며 달리면 덜 힘들까](https://runrun.co.kr/p/music-while-running/): 음악은 기분을 올리고 힘든 느낌을 줄인다는 분석이 있어요.
 - [지방은 20분 뛰어야 타기 시작할까](https://runrun.co.kr/p/fat-burn-after-20min-myth/): 지방은 처음부터 함께 쓰이고, 세기와 시간에 따라 비율이 바뀐대요.
@@ -68,7 +68,7 @@
 - [카보로딩, 대회 전날 탄수화물 많이 먹어야 할까](https://runrun.co.kr/p/carb-loading-one-day/): 90분 넘게 뛰는 날만 효과가 있고, 하루면 채운대요.
 - [러너 단백질, 하루 얼마나 먹어야 할까](https://runrun.co.kr/p/runner-protein-per-day/): 몸무게 1kg에 1.4~2.0g쯤. 한 번에 몰지 말고 나눠 먹으래요.
 - [산에서 번개 칠 때 어떻게 할까? 30-30 규칙](https://runrun.co.kr/p/mountain-lightning-30-30-rule/): 번개 뒤 30초 안에 천둥이면 바로 피하고, 마지막 천둥 뒤 30분 기다려요.
-- [국립공원 입산 시간, 새벽 몇 시부터 될까](https://runrun.co.kr/p/national-park-entry-hours/): 많은 탐방로가 여름엔 새벽 4시, 겨울엔 새벽 5시부터 열린대요.
+- [국립공원 입산 시간, 새벽 몇 시부터 될까](https://runrun.co.kr/p/national-park-entry-hours/): 대부분 공원이 4~10월 새벽 4시, 11~3월 새벽 5시부터 열린대요.
 - [천천히 뛰어야 빨라진다? 80/20 러닝 훈련](https://runrun.co.kr/p/80-20-easy-running-training/): 선수들은 훈련 80%를 편하게 뛴대요. 세게는 20%쯤만 섞어요.
 - [RPE가 뭘까? 힘든 정도로 운동 세기 재는 법](https://runrun.co.kr/p/rpe-borg-scale-how-hard/): 6~20 숫자로 힘든 정도를 매기면 심박과 꽤 잘 맞는대요.
 - [러닝 기록 남기면 꾸준히 하게 될까](https://runrun.co.kr/p/running-log-self-monitoring/): 기록을 자주 확인하면 목표를 더 잘 이룬대요. 몇 년씩 가는지는 아직 몰라요.
@@ -101,7 +101,7 @@
 - [러닝 거리 늘리기, 10% 규칙 지켜야 할까](https://runrun.co.kr/p/weekly-mileage-10-percent-rule/): 10%를 넘겨도 부상률은 비슷했지만, 30% 넘게 늘리면 조심하래요.
 - [러닝 케이던스 올리면 무릎이 편해질까](https://runrun.co.kr/p/running-cadence-step-rate-knee/): 같은 속도에서 걸음 수를 5~10% 늘리면 무릎 부담이 줄었대요.
 - [50대·60대 러닝 시작, 늦은 걸까](https://runrun.co.kr/p/start-running-after-50/): 60대도 좋아지는 비율은 젊은 쪽과 비슷하고, 혈관은 석 달이면 반응한대요.
-- [운동 습관 만드는 데 며칠 걸릴까](https://runrun.co.kr/p/running-habit-66-days/): 평균 66일, 사람마다 18~254일. 한 번 빼먹어도 괜찮대요.
+- [운동 습관 만드는 데 며칠 걸릴까](https://runrun.co.kr/p/running-habit-66-days/): 가운데값 66일, 사람마다 18~254일. 한 번 빼먹어도 괜찮대요.
 - [달릴 때 옆구리 통증, 왜 오른쪽이 많을까](https://runrun.co.kr/p/side-stitch-right-side-food/): 오른쪽 옆구리가 가장 흔하고, 출발 직전에 많이 먹으면 더 잘 생겼대요.
 - [발이 안쪽으로 무너지면 러닝화 따로 사야 할까](https://runrun.co.kr/p/foot-pronation-novice-neutral-shoe/): 같은 러닝화를 신은 초보들은 발이 안쪽으로 기울어도 더 다치진 않았대요.
 - [세게 뛴 다음 날, 또 뛰어도 될까](https://runrun.co.kr/p/hard-workout-next-day-again/): 하루 뒤에도 근육 연료는 덜 찼고, 허벅지 뻐근함은 사흘 갔대요.
@@ -111,7 +111,7 @@
 - [러닝 전 스트레칭 · 꼭 해야 할까, 짧게 움직이며](https://runrun.co.kr/p/stretching-before-run/): 늘이기는 짧게, 몸풀기는 움직이며. 부상 예방은 근력 운동 쪽이래요.
 - [러닝 초보 5km, 9주 완주 계획](https://runrun.co.kr/p/first-5km/): 1분 뛰고 1분 30초 걷기부터. 주 3번이면 돼요.
 - [술 마신 다음 날 러닝, 해도 될까](https://runrun.co.kr/p/hangover-next-day-run/): 숙취 땐 더 지치게 느껴진대요. 힘든 운동 뒤 술은 회복을 늦출 수 있어요.
-- [운동 처음이면 뭐부터 해야 할까](https://runrun.co.kr/p/first-exercise-where-to-start/): 말하면서 할 수 있는 세기로 시작해요. 무릎이 걱정되면 물속·평지부터.
+- [운동 처음이면 뭐부터 해야 할까](https://runrun.co.kr/p/first-exercise-where-to-start/): 말할 수 있는 세기로 시작해요. 무릎이 걱정되면 물속부터.
 - [러닝 시작하고 아픈 근육통·옆구리, 흔한 일일까](https://runrun.co.kr/p/new-runner-aches/): 근육통은 2~3일 뒤가 제일 심하고, 옆구리 통증은 흔한 일이래요.
 - [최대 심박수 220−나이 맞을까 · 나이와 심폐 체력](https://runrun.co.kr/p/max-heart-rate-220-age/): 220−나이는 대략값이래요. 그래도 몸은 몇 살이든 운동에 반응해요.
 - [빠르게 걷기 기준, 1분에 몇 걸음이면 될까](https://runrun.co.kr/p/brisk-walk-cadence-100/): 1분 100걸음부터 중간 세기래요. 10초에 17걸음이면 넘어요.
@@ -140,7 +140,7 @@
 - [근력운동, 끝까지 해야 근육이 클까](https://runrun.co.kr/p/to-failure-or-stop-early/): 무거우면 끝까지 안 가도 비슷, 가벼우면 끝까지 가야 컸다는 연구가 있어요.
 - [운동하는 날 vs 쉬는 날, 걸음 수 차이](https://runrun.co.kr/p/workout-day-vs-rest-day-steps/): 30분 걷기 목표는 안 걷는 날 걸음이 확 줄었대요.
 - [킥복싱 5주 vs 안 한 5주, 체력 차이는?](https://runrun.co.kr/p/kickboxing-5-weeks-vs-none/): 숨 쓰는 힘은 13% 늘었지만 체지방은 그대로였대요. 식단은 따로 챙겨요.
-- [마라톤 기록 잘 나오는 기온은 몇 도일까](https://runrun.co.kr/p/best-marathon-temperature/): 약 4~10℃에서 가장 빨랐대요. 더울수록 느린 주자가 더 손해래요.
+- [마라톤 기록 잘 나오는 기온은 몇 도일까](https://runrun.co.kr/p/best-marathon-temperature/): 실력에 따라 3.8~9.9℃에서 가장 빨랐대요. 더위는 느린 주자가 더 손해래요.
 - [모래사장·눈길 달리기, 얼마나 더 힘들까](https://runrun.co.kr/p/sand-snow-vs-road-running/): 모래 위 달리기는 약 1.6배 힘이 들고, 새 눈길은 다져진 길보다 느려진대요.
 - [헬스 vs 러닝, 몸이 먼저 바뀌는 곳은?](https://runrun.co.kr/p/gym-vs-run/): 먼저 바뀌는 곳이 달라요. 결론은 둘 다.
 - [20대·40대·60대가 같이 뛰면 몸은?](https://runrun.co.kr/p/age-run/): 근육통은 의외로 젊은 쪽이, 좋아지는 비율은 셋이 비슷.
@@ -159,8 +159,8 @@
 
 ## 4060 운동
 
-- [내려올 때 등산 스틱, 정말 도움 될까](https://runrun.co.kr/p/hike-pole-downhill/): 하산 뒤 다리 근육이 덜 상했대요. 무릎은 내려올 때 힘을 더 받아요.
-- [60대에 시작한 운동, 몸과 반응이 바뀔까](https://runrun.co.kr/p/over60-reaction-stairs/): 60~70대도 6개월 운동으로 반응이 빨라졌어요.
+- [내려올 때 등산 스틱, 정말 도움 될까](https://runrun.co.kr/p/hike-pole-downhill/): 스틱을 쓰면 하산 뒤 근육 손상이 빨리 가라앉았대요.
+- [나이 들어 하는 운동, 몸과 반응이 바뀔까](https://runrun.co.kr/p/over60-reaction-stairs/): 건강한 나이 든 남성이 6개월 운동하자 반응이 빨라졌대요.
 - [근력운동 쉬면 힘이 금방 빠질까](https://runrun.co.kr/p/strength-break-keep/): 힘은 생각보다 오래 남아요. 다만 나이 들면 근육 크기는 조금 더 챙겨야 해요.
 - [60대에 근력운동 시작해도 근육이 붙을까](https://runrun.co.kr/p/over60-muscle-start/): 붙어요. 나이 든 사람도 근력운동으로 근육이 늘었고, 많이 할수록 더 늘었대요.
 
@@ -198,7 +198,7 @@
 - [한라산 정상까지 오르면 몸속에서 일어나는 일](https://runrun.co.kr/p/hallasan-summit-body/): 오래 걸으면 연료가 지방 쪽으로 바뀌고, 간식이 버티는 시간을 늘린대요.
 - [롯데타워 123층 계단 오르면 몸속에서 생기는 일](https://runrun.co.kr/p/lotte-tower-123-stairs/): 2,917계단, 처음 서두르면 뒤에서 무너진대요. 같은 속도로 꾸준히가 답.
 - [자전거 출퇴근하면 몸은 어떻게 바뀔까](https://runrun.co.kr/p/bike-commute-30-days/): 자전거는 무릎 힘이 걷기보다 작고, 몇 주 안에 피의 물 성분부터 는대요.
-- [오래 달리면 근육 속 실핏줄이 늘까](https://runrun.co.kr/p/runner-capillary-strength/): 오래 달린 사람 근육엔 실핏줄이 촘촘하대요. 근력 운동 주 2일도 더해요.
+- [오래 달리면 근육 속 실핏줄이 늘까](https://runrun.co.kr/p/runner-capillary-strength/): 지구력 선수 근육엔 실핏줄이 촘촘하대요. 근력 운동 주 2일도 더해요.
 - [달리면서 물 얼마나 마셔야 할까](https://runrun.co.kr/p/how-much-water-while-running/): 너무 적게도, 너무 많이도 문제래요. 오래 뛸수록 조심해요.
 - [줄넘기 3주, 바로 늘려도 될까 · 근육과 힘줄의 시간차](https://runrun.co.kr/p/jump-rope-tendon-3weeks/): 근육은 3~4주면 바뀌지만 힘줄은 한두 달 늦게 따라온대요.
 
