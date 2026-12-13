@@ -9,7 +9,7 @@
 - [시험·공부 전에 20분 걸으면 집중이 잘 될까 · 아이와 운동](https://runrun.co.kr/p/walk-before-test-kids-focus/): 20분 걷고 본 시험에서 읽기 점수가 좋았대요. 숨 고른 뒤에 봤어요.
 - [새로운 걸 배우면 뇌가 바뀔까 · 저글링 7일 실험](https://runrun.co.kr/p/juggling-learning-brain-change/): 저글링을 배우자 7일 만에 뇌 일부가 늘었대요. 멈추면 줄었대요.
 - [손으로 필기 vs 노트북 필기, 뭐가 더 기억에 남을까](https://runrun.co.kr/p/handwriting-vs-laptop-notes/): 손필기가 낫다던 실험, 다시 해 보니 차이가 없었대요.
-- [스마트폰 옆에 두면 집중이 떨어질까 · 공부할 때 폰 어디에 둬?](https://runrun.co.kr/p/phone-nearby-focus/): 처음 실험은 다른 방이 나았대요. 다시 해 본 실험은 엇갈려요.
+- [스마트폰 옆에 두면 집중이 떨어질까 · 공부할 때 폰 어디에 둬?](https://runrun.co.kr/p/phone-nearby-focus/): 처음 실험은 폰이 곁에만 있어도 손해였대요. 다시 한 실험은 엇갈려요.
 - [AI로 공부해도 될까 · 실력이 느는 AI 사용법 3가지](https://runrun.co.kr/p/study-with-ai-3-rules/): 답을 베끼면 AI 없을 때 점수가 떨어졌대요. 힌트로 쓰면 달랐대요.
 - [AI 많이 쓰면 생각하는 힘이 줄어들까 · 666명 설문과 직장인 조사](https://runrun.co.kr/p/ai-use-critical-thinking/): AI를 자주 쓸수록 덜 따지는 편이었대요. 원인인지는 아직 몰라요.
 - [달리고 나면 왜 머리가 맑아질까 · 운동 한 번과 집중력](https://runrun.co.kr/p/clear-head-after-run/): 끝난 뒤엔 판단과 기억이 조금 좋아진대요. 효과는 작대요.
@@ -46,7 +46,7 @@
 - [동물 vs 사람, 오래 달리기는 누가 이길까](https://runrun.co.kr/p/animal-vs-human/): 100m는 꼴찌. 길게 가면 이야기가 달라요.
 - [트레일 러닝, 산길에서 몸이 하는 일](https://runrun.co.kr/p/trail-run/): 눈은 2~3걸음 앞, 아주 가파르면 걸어도 돼요.
 - [하루 만 보는 어디서 나온 숫자일까](https://runrun.co.kr/p/where-10000-steps-came-from/): 만 보는 일본 걷기 모임 구호에서 왔대요. 연구는 5천~7천 보 근처를 말해요.
-- [사자는 하루 종일 잔다? 동물 상식 오해](https://runrun.co.kr/p/lion-sleep-animal-myths/): 사자는 하루 41%쯤 움직였대요. 개는 헐떡임, 사람은 땀으로 식혀요.
+- [사자는 하루 종일 잘까? 동물들의 더위 나기](https://runrun.co.kr/p/lion-sleep-animal-myths/): 사자는 새벽·저녁에 움직였대요. 개는 헐떡임, 사람은 땀으로 식혀요.
 
 ## 러닝 연애
 
@@ -87,7 +87,7 @@
 - [서울 러닝 코스 추천, 한강·청계천·양재천](https://runrun.co.kr/p/seoul-running-course-river-stream/): 서울 물길 코스 셋, 거리와 길 모양을 공식 안내로 모았어요.
 - [일주일에 몇 분 운동해야 할까 · WHO 150분 기준](https://runrun.co.kr/p/weekly-exercise-minutes-who/): 보통 세기 150~300분, 세게 하면 75~150분이래요.
 - [서울 공원 러닝 코스, 올림픽공원·서울숲·월드컵공원](https://runrun.co.kr/p/seoul-park-loop-running/): 서울 큰 공원 셋, 한 바퀴 길과 숲길을 공식 안내로 정리했어요.
-- [달리기 전 밥, 언제 얼마나 먹을까](https://runrun.co.kr/p/pre-run-meal-timing-carbs/): 1시간 넘게 뛰는 날엔 1~4시간 전에 탄수화물 위주로 먹어요.
+- [달리기 전 밥, 언제 얼마나 먹을까](https://runrun.co.kr/p/pre-run-meal-timing-carbs/): 자전거 실험에선 4시간 전 탄수화물을 넉넉히 먹은 날 기록이 좋았대요.
 - [운동 후 30분 골든타임, 진짜일까](https://runrun.co.kr/p/post-run-eating-golden-window/): 근육엔 하루 총량이 먼저, 근육 연료는 일찍 먹으면 빨리 차요.
 - [경기·인천 러닝 코스 추천 4곳](https://runrun.co.kr/p/gyeonggi-incheon-running-course/): 경기·인천 코스 넷, 한 바퀴 길이와 길 모양을 정리했어요.
 - [부산 러닝 코스 추천, 해운대 바닷길 5km](https://runrun.co.kr/p/busan-running-course-haeundae/): 부산관광공사가 꼽은 해운대 아침 코스와 갈맷길을 정리했어요.
@@ -135,11 +135,11 @@
 - [맨발 달리기 vs 러닝화, 뭐가 덜 힘들까](https://runrun.co.kr/p/barefoot-vs-light-shoes-100g/): 100g 무거워지면 약 1% 더 힘들고, 같은 무게면 신발 쪽이 덜 힘들었대요.
 - [축구 vs 러닝, 체력은 어느 쪽이 더 늘까](https://runrun.co.kr/p/soccer-vs-running-4-weeks/): 4주 뒤엔 둘이 거의 같았고, 12주까지는 축구 쪽만 조금 더 올랐대요.
 - [테니스 1시간, 실제로 뛰는 건 몇 분일까](https://runrun.co.kr/p/tennis-1hour-real-play-time/): 테니스 1시간 중 공이 오가는 시간은 13분쯤이라는 연구가 있어요.
-- [치타 vs 썰매개, 빠른 몸과 오래가는 몸](https://runrun.co.kr/p/cheetah-vs-sled-dog/): 치타는 전속력을 몇 초, 썰매개는 490km를 사흘 가까이. 몸이 달라요.
+- [치타 vs 썰매개, 빠른 몸과 오래가는 몸](https://runrun.co.kr/p/cheetah-vs-sled-dog/): 치타는 최고 시속 93km, 썰매개는 490km를 70시간. 몸이 달라요.
 - [달릴 때 숨은 몇 걸음에 한 번 쉴까](https://runrun.co.kr/p/breathing-steps-quadruped-vs-human/): 네발 동물은 걸음 하나에 숨 하나, 사람은 비율을 골라 쓴다는 연구가 있어요.
 - [근력운동, 끝까지 해야 근육이 클까](https://runrun.co.kr/p/to-failure-or-stop-early/): 무거우면 끝까지 안 가도 비슷, 가벼우면 끝까지 가야 컸다는 연구가 있어요.
 - [운동하는 날 vs 쉬는 날, 걸음 수 차이](https://runrun.co.kr/p/workout-day-vs-rest-day-steps/): 30분 걷기 목표는 안 걷는 날 걸음이 확 줄었대요.
-- [킥복싱 5주 vs 안 한 5주, 체력 차이는?](https://runrun.co.kr/p/kickboxing-5-weeks-vs-none/): 숨 쓰는 힘은 13% 늘었지만 체지방은 그대로였대요. 식단은 따로 챙겨요.
+- [킥복싱 5주 vs 안 한 5주, 체력 차이는?](https://runrun.co.kr/p/kickboxing-5-weeks-vs-none/): 5주 만에 숨 쓰는 힘은 13% 늘었지만 체지방은 그대로였대요.
 - [마라톤 기록 잘 나오는 기온은 몇 도일까](https://runrun.co.kr/p/best-marathon-temperature/): 실력에 따라 3.8~9.9℃에서 가장 빨랐대요. 더위는 느린 주자가 더 손해래요.
 - [모래사장·눈길 달리기, 얼마나 더 힘들까](https://runrun.co.kr/p/sand-snow-vs-road-running/): 모래 위 달리기는 약 1.6배 힘이 들고, 새 눈길은 다져진 길보다 느려진대요.
 - [헬스 vs 러닝, 몸이 먼저 바뀌는 곳은?](https://runrun.co.kr/p/gym-vs-run/): 먼저 바뀌는 곳이 달라요. 결론은 둘 다.
@@ -191,8 +191,8 @@
 - [러너가 스쿼트 하면 빨라질까](https://runrun.co.kr/p/squat-running-economy/): 무거운 스쿼트 8주에 같은 속도가 덜 힘들어졌다는 연구가 있어요.
 - [달리다 배 아픈 이유, 어떻게 줄일까](https://runrun.co.kr/p/stomach-ache-while-running/): 오래 달리면 배 불편함이 흔하대요. 그래도 장도 연습이 된대요.
 - [달리다 종아리에 쥐 나는 이유](https://runrun.co.kr/p/calf-cramp-while-running/): 물·소금보다 빠른 속도와 예전에 쥐 났던 경험이 더 관련 있었대요.
-- [겨울 러닝, 찬 공기 마시면 폐가 얼까](https://runrun.co.kr/p/winter-run/): 폐는 안 얼어요. 조심할 건 목마름과 다 뛰고 멈출 때예요.
-- [마라톤 42.195km, 몸속에서 생기는 일](https://runrun.co.kr/p/marathon-body/): 탄수화물, 물, 내리막. 세 가지를 알면 덜 무너져요.
+- [겨울 러닝, 찬 공기 마시면 폐가 얼까](https://runrun.co.kr/p/winter-run/): 폐는 안 얼어요. 조심할 건 식은 근육과 숨은 목마름이래요.
+- [마라톤 42.195km, 몸속에서 생기는 일](https://runrun.co.kr/p/marathon-body/): 탄수화물과 내리막. 두 가지를 알면 덜 무너진대요.
 - [철인 3종, 종목마다 몸속에서 생기는 일](https://runrun.co.kr/p/triathlon/): 진짜 고비는 종목이 바뀌는 순간.
 - [밥 먹고 10분 걷기, 정말 효과 있을까](https://runrun.co.kr/p/walk-10min-after-meal/): 밥 먹고 바로 가볍게 걸으면, 앉아 있을 때보다 혈당이 덜 오른대요.
 - [한라산 정상까지 오르면 몸속에서 일어나는 일](https://runrun.co.kr/p/hallasan-summit-body/): 오래 걸으면 연료가 지방 쪽으로 바뀌고, 간식이 버티는 시간을 늘린대요.
