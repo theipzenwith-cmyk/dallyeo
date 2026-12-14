@@ -6,7 +6,7 @@
 
 ## 런린이 가이드
 
-- [발냄새 원인 · 발이 더러워서가 아니래요](https://runrun.co.kr/p/foot-odor-cause-runners/): 발냄새는 피부균이 땀을 분해해서 나요. 신발 말리기가 핵심이에요.
+- [발냄새 원인은 땀 먹는 피부균이래요 · 신발 이틀 연속 X](https://runrun.co.kr/p/foot-odor-cause-runners/): 발냄새는 피부균이 땀을 분해해서 나요. 신발 말리기가 핵심이에요.
 - [카보로딩, 대회 전날 탄수화물 많이 먹어야 할까](https://runrun.co.kr/p/carb-loading-one-day/): 90분 넘게 뛰는 날만 효과가 있고, 하루면 채운대요.
 - [러너 단백질, 하루 얼마나 먹어야 할까](https://runrun.co.kr/p/runner-protein-per-day/): 몸무게 1kg에 1.4~2.0g쯤. 한 번에 몰지 말고 나눠 먹으래요.
 - [산에서 번개 칠 때 어떻게 할까? 30-30 규칙](https://runrun.co.kr/p/mountain-lightning-30-30-rule/): 번개 뒤 30초 안에 천둥이면 바로 피하고, 마지막 천둥 뒤 30분 기다려요.
@@ -14,7 +14,7 @@
 - [천천히 뛰어야 빨라진다? 80/20 러닝 훈련](https://runrun.co.kr/p/80-20-easy-running-training/): 선수들은 훈련 80%를 편하게 뛴대요. 세게는 20%쯤만 섞어요.
 - [RPE가 뭘까? 힘든 정도로 운동 세기 재는 법](https://runrun.co.kr/p/rpe-borg-scale-how-hard/): 6~20 숫자로 힘든 정도를 매기면 심박과 꽤 잘 맞는대요.
 - [러닝 기록 남기면 꾸준히 하게 될까](https://runrun.co.kr/p/running-log-self-monitoring/): 기록을 자주 확인하면 목표를 더 잘 이룬대요. 몇 년씩 가는지는 아직 몰라요.
-- [인터벌 걷기 효과는 · 3분 빠르게, 3분 천천히](https://runrun.co.kr/p/interval-walking-3-minutes/): 빠르게 3분·천천히 3분을 되풀이하면 다리 힘과 체력이 늘었대요.
+- [인터벌 걷기 3분+3분, 5개월 뒤 다리 힘 17% 늘었대요](https://runrun.co.kr/p/interval-walking-3-minutes/): 빠르게 3분·천천히 3분을 되풀이하면 다리 힘과 체력이 늘었대요.
 - [오르막 달리기, 보폭 줄여야 할까](https://runrun.co.kr/p/uphill-running-shorter-stride/): 기울기가 커질수록 걸음은 짧아지고 발 횟수는 늘어난대요.
 - [비 오는 날 러닝해도 돼? · 꼭 볼 3가지](https://runrun.co.kr/p/rain-run-ok/): 천둥 치면 실내로, 비바람은 몸을 더 식히고, 면 양말은 피하래요.
 - [밤에 뛸 때 꼭 지킬 안전 4가지](https://runrun.co.kr/p/night-run-safety-4/): 밝은 옷, 밝은 길, 마주 오는 차 보기, 갈 길 알려 두기래요.
@@ -39,12 +39,12 @@
 - [러닝 후 쿨다운, 안 하면 손해일까](https://runrun.co.kr/p/cool-down-after-run-needed/): 정리 운동은 근육통을 줄이지 못했대요. 숨 고르기용으론 좋아요.
 - [제주 러닝 코스 · 올레길과 사려니숲길, 거리와 지킬 것](https://runrun.co.kr/p/jeju-running-course-olle-saryeoni/): 제주올레와 사려니숲길, 거리와 길 바닥을 공식 안내로 정리했어요.
 - [여름 더운 날 러닝, 꼭 지킬 3가지](https://runrun.co.kr/p/hot-day-run-3-things/): 가장 더운 때는 피하고, 물은 미리, 모자와 밝은 옷이래요.
-- [러닝 쉬면 체력 얼마나 빠질까](https://runrun.co.kr/p/running-break-fitness-loss/): 3주 쉬면 조금, 8주면 꽤 빠져요. 그래도 실핏줄은 남는대요.
+- [러닝 쉬면 체력은? 3주에 7%, 8주에 16% 줄었대요](https://runrun.co.kr/p/running-break-fitness-loss/): 3주 쉬면 조금, 8주면 꽤 빠져요. 그래도 실핏줄은 남는대요.
 - [러닝 거리 늘리기, 10% 규칙 지켜야 할까](https://runrun.co.kr/p/weekly-mileage-10-percent-rule/): 10%를 넘겨도 부상률은 비슷했지만, 30% 넘게 늘리면 조심하래요.
 - [러닝 케이던스 올리면 무릎이 편해질까](https://runrun.co.kr/p/running-cadence-step-rate-knee/): 같은 속도에서 걸음 수를 5~10% 늘리면 무릎 부담이 줄었대요.
 - [50대·60대 러닝 시작, 늦은 걸까](https://runrun.co.kr/p/start-running-after-50/): 60대도 좋아지는 비율은 젊은 쪽과 비슷하고, 혈관은 석 달이면 반응한대요.
 - [운동 습관 만드는 데 며칠 걸릴까](https://runrun.co.kr/p/running-habit-66-days/): 가운데값 66일, 사람마다 18~254일. 한 번 빼먹어도 괜찮대요.
-- [달릴 때 옆구리 통증, 왜 오른쪽이 많을까](https://runrun.co.kr/p/side-stitch-right-side-food/): 오른쪽 옆구리가 가장 흔하고, 출발 직전에 많이 먹으면 더 잘 생겼대요.
+- [달릴 때 옆구리 통증, 오른쪽이 왼쪽의 2배였대요](https://runrun.co.kr/p/side-stitch-right-side-food/): 오른쪽 옆구리가 가장 흔하고, 출발 직전에 많이 먹으면 더 잘 생겼대요.
 - [발이 안쪽으로 무너지면 러닝화 따로 사야 할까](https://runrun.co.kr/p/foot-pronation-novice-neutral-shoe/): 같은 러닝화를 신은 초보들은 발이 안쪽으로 기울어도 더 다치진 않았대요.
 - [세게 뛴 다음 날, 또 뛰어도 될까](https://runrun.co.kr/p/hard-workout-next-day-again/): 하루 뒤에도 근육 연료는 덜 찼고, 허벅지 뻐근함은 사흘 갔대요.
 - [운동 효과, 언제부터 나타날까](https://runrun.co.kr/p/when-training-effects-start/): 핏속 물은 며칠, 근육은 몇 주, 힘줄은 몇 달. 바뀌는 순서가 달라요.
@@ -56,7 +56,7 @@
 - [운동 처음이면 뭐부터 해야 할까](https://runrun.co.kr/p/first-exercise-where-to-start/): 말할 수 있는 세기로 시작해요. 무릎이 걱정되면 물속부터.
 - [러닝 시작하고 아픈 근육통·옆구리, 흔한 일일까](https://runrun.co.kr/p/new-runner-aches/): 근육통은 2~3일 뒤가 제일 심하고, 옆구리 통증은 흔한 일이래요.
 - [최대 심박수 220−나이 맞을까 · 나이와 심폐 체력](https://runrun.co.kr/p/max-heart-rate-220-age/): 220−나이는 대략값이래요. 그래도 몸은 몇 살이든 운동에 반응해요.
-- [빠르게 걷기 기준, 1분에 몇 걸음이면 될까](https://runrun.co.kr/p/brisk-walk-cadence-100/): 1분 100걸음부터 중간 세기래요. 10초에 17걸음이면 넘어요.
+- [빠르게 걷기 기준, 10초에 17걸음이면 넘는대요](https://runrun.co.kr/p/brisk-walk-cadence-100/): 1분 100걸음부터 중간 세기래요. 10초에 17걸음이면 넘어요.
 
 ## 헬스
 
@@ -85,7 +85,7 @@
 - [1km 뛰면 몇 칼로리? 걷기와 비교](https://runrun.co.kr/p/calories-per-km-running-vs-walking/): 몸무게 1kg이 1km 뛰면 0.97kcal 안팎. 걷기보다 더 써요.
 - [호수 러닝 코스, 춘천·세종·대청호](https://runrun.co.kr/p/lake-running-chuncheon-sejong-daecheong/): 중부 호수 셋, 둘레길 길이와 길 모양을 공식 안내로 모았어요.
 - [순천·광주·지리산 걷기 러닝 코스 3곳](https://runrun.co.kr/p/honam-running-suncheon-mudeung-jirisan/): 순천만·무등산·지리산 길 셋, 길이와 길 모양을 정리했어요.
-- [살 빼는 칼로리 계산, 3,500kcal 규칙 맞을까](https://runrun.co.kr/p/3500-kcal-rule-weight-loss/): 몸이 적응해서 계산보다 덜 빠지고, 시간도 더 걸린대요.
+- [살 빼는 3,500kcal 규칙? 실제론 대부분 덜 빠졌대요](https://runrun.co.kr/p/3500-kcal-rule-weight-loss/): 몸이 적응해서 계산보다 덜 빠지고, 시간도 더 걸린대요.
 - [마라톤 기록은 왜 3시간 59분에 몰릴까](https://runrun.co.kr/p/marathon-finish-359-round-number/): 딱 떨어지는 시간 바로 앞에 기록이 몰린대요. 결승선 근처에서 힘을 조절해서래요.
 - [니트(NEAT)가 뭘까? 많이 먹어도 살 안 찌는 사람](https://runrun.co.kr/p/neat-daily-movement-calories/): 운동이 아닌 생활 속 움직임이 사람마다 크게 다르대요.
 - [커피 마시면 탈수 될까? 물처럼 쳐도 될까](https://runrun.co.kr/p/coffee-dehydration-myth/): 평소 마시는 양이면 커피도 물처럼 몸에 남는대요.
@@ -103,7 +103,7 @@
 - [지방은 20분 뛰어야 타기 시작할까](https://runrun.co.kr/p/fat-burn-after-20min-myth/): 지방은 처음부터 함께 쓰이고, 세기와 시간에 따라 비율이 바뀐대요.
 - [동물 vs 사람, 오래 달리기는 누가 이길까](https://runrun.co.kr/p/animal-vs-human/): 100m는 꼴찌. 길게 가면 이야기가 달라요.
 - [트레일 러닝, 산길에서 몸이 하는 일](https://runrun.co.kr/p/trail-run/): 눈은 2~3걸음 앞, 아주 가파르면 걸어도 돼요.
-- [하루 만 보는 어디서 나온 숫자일까](https://runrun.co.kr/p/where-10000-steps-came-from/): 만 보는 일본 걷기 모임 구호에서 왔대요. 연구는 5천~7천 보 근처를 말해요.
+- [하루 만 보는 일본 구호래요 · 5천~7천 보 근처도 충분](https://runrun.co.kr/p/where-10000-steps-came-from/): 만 보는 일본 걷기 모임 구호에서 왔대요. 연구는 5천~7천 보 근처를 말해요.
 - [사자는 하루 종일 잘까? 동물들의 더위 나기](https://runrun.co.kr/p/lion-sleep-animal-myths/): 사자는 새벽·저녁에 움직였대요. 개는 헐떡임, 사람은 땀으로 식혀요.
 
 ## 비교·대결
@@ -139,9 +139,9 @@
 - [줄넘기 vs 달리기, 뭐가 더 힘들까](https://runrun.co.kr/p/jump-rope/): 한 번은 줄넘기가 더 힘들어요. 오래 가는 힘은 달리기.
 - [축구 90분 vs 러닝 90분, 몸은 어떻게 다를까](https://runrun.co.kr/p/soccer-vs-run-90min/): 축구는 꺾고 터지는 몸을, 러닝은 오래 버티는 몸을 써요.
 - [등산 vs 러닝, 내려올 때 무릎과 몸은 어떻게 다를까](https://runrun.co.kr/p/hiking-vs-running-downhill/): 오르막은 미는 힘, 내리막은 버티는 힘. 자연 길은 머리도 쉬게 한대요.
-- [매일 계단 15분 vs 주말 등산 3시간, 뭐가 나을까](https://runrun.co.kr/p/daily-stairs-vs-weekend-hike/): 체력은 몰아서 해도 나눠 해도 비슷하게 오른대요.
+- [매일 계단 vs 몰아서 운동, 8주 뒤 체력은 비슷했대요](https://runrun.co.kr/p/daily-stairs-vs-weekend-hike/): 체력은 몰아서 해도 나눠 해도 비슷하게 오른대요.
 - [하루 만 보 vs 30분 빠르게 걷기, 뭐가 나을까](https://runrun.co.kr/p/10000-steps-vs-brisk-30min/): 만 보는 하루를 고르게 채우고, 빠른 30분은 따로 챙기면 좋대요.
-- [무겁게 7번 vs 가볍게 20번, 근육은 어느 쪽이 클까](https://runrun.co.kr/p/heavy-7-vs-light-20/): 무겁게 들면 끝까지 안 가도 되고, 가볍게 들면 끝까지 가야 컸대요.
+- [무겁게 7번 vs 가볍게 20번, 근육은 7.7% 대 2.8%였대요](https://runrun.co.kr/p/heavy-7-vs-light-20/): 무겁게 들면 끝까지 안 가도 되고, 가볍게 들면 끝까지 가야 컸대요.
 
 ## 러닝 연애
 
@@ -160,15 +160,15 @@
 
 ## 러너 근력
 
-- [근육 키우려면 꼭 무겁게 들어야 할까](https://runrun.co.kr/p/heavy-or-light-muscle/): 힘들 때까지 하면 근육 크기는 비슷해요. 최대 무게는 무거운 쪽이 더 늘어요.
-- [스쿼트, 무릎이 발끝 넘으면 안 될까](https://runrun.co.kr/p/squat-knee-toe/): 무릎을 막으면 그 힘이 엉덩이·허리로 넘어가요. 깊게 앉으면 엉덩이가 더 커져요.
+- [근육 키우려면 무겁게? 끝까지 하면 가벼워도 비슷했대요](https://runrun.co.kr/p/heavy-or-light-muscle/): 힘들 때까지 하면 근육 크기는 비슷해요. 최대 무게는 무거운 쪽이 더 늘어요.
+- [스쿼트 무릎이 발끝 넘으면? 막으면 힘이 허리로 간대요](https://runrun.co.kr/p/squat-knee-toe/): 무릎을 막으면 그 힘이 엉덩이·허리로 넘어가요. 깊게 앉으면 엉덩이가 더 커져요.
 
 ## 4060 운동
 
 - [내려올 때 등산 스틱, 정말 도움 될까](https://runrun.co.kr/p/hike-pole-downhill/): 스틱을 쓰면 하산 뒤 근육 손상이 빨리 가라앉았대요.
 - [나이 들어 하는 운동, 몸과 반응이 바뀔까](https://runrun.co.kr/p/over60-reaction-stairs/): 건강한 나이 든 남성이 6개월 운동하자 반응이 빨라졌대요.
 - [근력운동 쉬면 힘이 금방 빠질까](https://runrun.co.kr/p/strength-break-keep/): 힘은 생각보다 오래 남아요. 다만 나이 들면 근육 크기는 조금 더 챙겨야 해요.
-- [60대에 근력운동 시작해도 근육이 붙을까](https://runrun.co.kr/p/over60-muscle-start/): 붙어요. 나이 든 사람도 근력운동으로 근육이 늘었고, 많이 할수록 더 늘었대요.
+- [60대 근력운동, 늦게 시작해도 근육은 늘었대요](https://runrun.co.kr/p/over60-muscle-start/): 붙어요. 나이 든 사람도 근력운동으로 근육이 늘었고, 많이 할수록 더 늘었대요.
 
 ## 몸속 이야기
 
@@ -177,11 +177,11 @@
 - [근육통, 두 번째엔 왜 덜 아플까](https://runrun.co.kr/p/muscle-soreness-second-time-less/): 한 번 아프고 나면 근육이 바뀌어 다음엔 덜 아프대요. 6개월쯤 가요.
 - [스트레칭하면 근육이 진짜 늘어날까](https://runrun.co.kr/p/stretching-muscle-length-tolerance/): 꾸준히 늘이면 근육 길이보다 당김을 참는 힘이 바뀐다는 연구가 있어요.
 - [러닝하면 잠이 잘 올까? 꾸준히 뛰면 생기는 일](https://runrun.co.kr/p/running-better-sleep/): 꾸준히 운동하면 잠이 좋아진대요. 다만 차이는 생각보다 작대요.
-- [달리면 폐활량이 늘까 · 폐는 거의 그대로래요](https://runrun.co.kr/p/running-lung-capacity/): 폐는 운동해도 거의 안 바뀐대요. 바뀌는 건 심장과 근육 쪽이래요.
+- [달리면 폐활량 늘까? 폐는 그대로, 바뀌는 건 심장이래요](https://runrun.co.kr/p/running-lung-capacity/): 폐는 운동해도 거의 안 바뀐대요. 바뀌는 건 심장과 근육 쪽이래요.
 - [겨울 러닝, 왜 몸이 안 풀릴까](https://runrun.co.kr/p/cold-muscle-warm-up-winter/): 식은 근육은 힘이 덜 나요. 추운 날은 더 데우고, 쉴 때도 움직여요.
 - [달리면 얼굴이 빨개지는 이유](https://runrun.co.kr/p/red-face-running-skin-blood/): 몸속 열을 피부로 옮기려고 피부 혈관이 넓어지는 거래요.
 - [땀이 짠 사람, 왜 사람마다 다를까](https://runrun.co.kr/p/sweat-salt-amount-differs/): 땀 양도 짠 정도도 사람마다 달라요. 더위에 익숙하면 덜 짜요.
-- [공복 러닝, 지방이 정말 더 탈까](https://runrun.co.kr/p/fasted-running-fat-burn/): 뛰는 동안 지방은 조금 더 쓰지만, 4주 뒤 몸 변화는 같았대요.
+- [공복 러닝, 지방 3g 더 타도 4주 뒤 몸은 같았대요](https://runrun.co.kr/p/fasted-running-fat-burn/): 뛰는 동안 지방은 조금 더 쓰지만, 4주 뒤 몸 변화는 같았대요.
 - [러닝하면 뱃살부터 빠질까](https://runrun.co.kr/p/belly-fat-spot-reduction/): 운동한 곳만 골라 빠지진 않는대요. 지방은 몸 전체에서 줄어요.
 - [뛰다가 화장실 급할 때, 미리 막는 법](https://runrun.co.kr/p/toilet-urge-while-running/): 흔한 일이래요. 출발 전 섬유질은 줄이고 물은 넉넉히 마셔요.
 - [땀 많이 흘리면 살 빠진 걸까](https://runrun.co.kr/p/sweat-weight-loss-is-water/): 뛰고 바로 준 몸무게는 땀으로 나간 물로 셈한대요.
@@ -191,7 +191,7 @@
 - [운동 시작 2주, 왜 벌써 덜 힘들까](https://runrun.co.kr/p/first-two-weeks-why-easier/): 며칠 만에 피의 물 성분이 늘고, 열흘쯤 지나면 심장이 덜 빨리 뛴대요.
 - [테니스 치는 팔, 뼈가 더 굵어질까](https://runrun.co.kr/p/tennis-arm-bone-thicker/): 자주 쓰는 쪽 팔뼈가 더 두껍다는 연구가 있어요. 일찍 시작할수록 차이가 컸대요.
 - [러너스 하이는 엔도르핀 때문일까](https://runrun.co.kr/p/runners-high-not-just-endorphin/): 엔도르핀만으로는 설명이 안 된다는 연구가 있어요. 아직 갈려요.
-- [마라톤 '벽'은 왜 생길까 · 몸속 연료가 바닥날 때](https://runrun.co.kr/p/marathon-wall-glycogen/): 쌓아 둔 연료가 바닥나는 때가 벽이래요. 언제 오는지는 사람마다 달라요.
+- [마라톤 벽, 5명 중 2명이 만난대요 · 몸속 연료가 바닥날 때](https://runrun.co.kr/p/marathon-wall-glycogen/): 쌓아 둔 연료가 바닥나는 때가 벽이래요. 언제 오는지는 사람마다 달라요.
 - [달리면 적혈구가 깨진다? 발 구름 이야기](https://runrun.co.kr/p/running-hemolysis-footstrike/): 달리면 발 충격으로 적혈구가 조금 깨진대요. 양은 적은 편이래요.
 - [겨울에 뛰면 손가락이 시린 이유](https://runrun.co.kr/p/cold-fingers-hunting-reaction/): 차가운 손끝에 따뜻한 피가 몰려왔다 빠졌다 해요. '헌팅 반응'이래요.
 - [러너가 스쿼트 하면 빨라질까](https://runrun.co.kr/p/squat-running-economy/): 무거운 스쿼트 8주에 같은 속도가 덜 힘들어졌다는 연구가 있어요.
@@ -210,9 +210,9 @@
 
 ## 등산 이야기
 
-- [등산 5시간, 몸은 연료를 갈아 끼운다](https://runrun.co.kr/p/hike-fuel-switch/): 오래 걸을수록 지방을 더 쓰고, 중간 간식이 오래 버티게 해 줘요.
-- [가파른 산길, 왜 이렇게 숨이 찰까](https://runrun.co.kr/p/hike-steep-breath/): 경사가 세지면 같은 거리에 드는 힘이 몇 배로 커져요.
-- [계단·산길, 내려올 때 무릎이 더 힘들까](https://runrun.co.kr/p/stairs-down-knee/): 숨은 오를 때가 차고, 무릎 힘은 내려올 때가 더 커요.
+- [등산처럼 4시간 움직이면, 다리 연료 62%가 지방이래요](https://runrun.co.kr/p/hike-fuel-switch/): 오래 걸을수록 지방을 더 쓰고, 중간 간식이 오래 버티게 해 줘요.
+- [가파른 산길 숨찬 이유, 같은 거리에 평지 10배 힘이 든대요](https://runrun.co.kr/p/hike-steep-breath/): 경사가 세지면 같은 거리에 드는 힘이 몇 배로 커져요.
+- [계단 내려갈 때 무릎, 몸무게 3.5배를 받는대요 · 오를 땐 3.2배](https://runrun.co.kr/p/stairs-down-knee/): 숨은 오를 때가 차고, 무릎 힘은 내려올 때가 더 커요.
 
 ## 장비
 
@@ -237,7 +237,7 @@
 - [마라톤 에너지 젤, 언제 얼마나 먹을까](https://runrun.co.kr/p/carbs-per-hour-energy-gel/): 1시간이면 헹구기만 해도, 2~3시간이면 한 시간 약 60g이 권장된대요.
 - [겨울 러닝 옷 몇 겹 입어야 할까 · 레이어드](https://runrun.co.kr/p/winter-running-layers/): 기본은 세 겹. 껴입고 출발하지 말고, 겉옷은 쉴 때 입으래요.
 - [등산 스틱, 내리막 무릎에 도움 될까](https://runrun.co.kr/p/trekking-poles-knee-downhill/): 내리막에서 무릎에 걸리는 힘이 12~25% 줄었다는 연구가 있어요.
-- [카본화 신으면 정말 빨라질까](https://runrun.co.kr/p/carbon-plate-shoes/): 탄소판 신발이 힘을 약 4% 아꼈대요. 다만 빠른 속도에서 잰 값이에요.
+- [카본화 효과, 같은 속도에 드는 힘이 4% 줄었대요](https://runrun.co.kr/p/carbon-plate-shoes/): 탄소판 신발이 힘을 약 4% 아꼈대요. 다만 빠른 속도에서 잰 값이에요.
 - [압박 양말 신고 달리면 효과 있을까](https://runrun.co.kr/p/compression-socks-running/): 기록은 거의 그대로, 다 뛴 뒤 다리 뻐근함엔 도움이 된다는 분석이 있어요.
 - [러닝화는 왜 오후에 사라고 할까](https://runrun.co.kr/p/buy-running-shoes-afternoon/): 앉아 있어도, 뛰고 나도 발이 부어요. 신발은 부은 발에 맞추기.
 
