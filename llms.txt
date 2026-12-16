@@ -4,8 +4,48 @@
 
 - 국내 달리기 대회 일정: https://runrun.co.kr/races/
 
+## 몸속 이야기
+
+- [운동 후 땀냄새 · 땀 탓이 아니래요](https://runrun.co.kr/p/workout-sweat-smell-why/): 갓 나온 땀은 거의 무취. 세균이 땀을 쪼갤 때 냄새가 나요.
+- [롱런은 왜 할까? 길게 뛰면 몸이 바뀌는 점](https://runrun.co.kr/p/long-run-fuel-saving-body/): 꾸준히 오래 뛰면 지방을 더 쓰고, 근육 연료는 아껴 쓴대요.
+- [소변 색으로 물 부족 알 수 있을까](https://runrun.co.kr/p/urine-color-hydration-check/): 소변 색은 쓸 만한 신호래요. 몸무게·목마름과 같이 보면 더 좋아요.
+- [근육통, 두 번째엔 왜 덜 아플까](https://runrun.co.kr/p/muscle-soreness-second-time-less/): 한 번 아프고 나면 근육이 바뀌어 다음엔 덜 아프대요. 6개월쯤 가요.
+- [스트레칭하면 근육이 진짜 늘어날까](https://runrun.co.kr/p/stretching-muscle-length-tolerance/): 꾸준히 늘이면 근육 길이보다 당김을 참는 힘이 바뀐다는 연구가 있어요.
+- [러닝하면 잠이 잘 올까? 꾸준히 뛰면 생기는 일](https://runrun.co.kr/p/running-better-sleep/): 꾸준히 운동하면 잠이 좋아진대요. 다만 차이는 생각보다 작대요.
+- [달리면 폐활량 늘까? 폐는 그대로, 바뀌는 건 심장이래요](https://runrun.co.kr/p/running-lung-capacity/): 폐는 운동해도 거의 안 바뀐대요. 바뀌는 건 심장과 근육 쪽이래요.
+- [겨울 러닝, 왜 몸이 안 풀릴까](https://runrun.co.kr/p/cold-muscle-warm-up-winter/): 식은 근육은 힘이 덜 나요. 추운 날은 더 데우고, 쉴 때도 움직여요.
+- [달리면 얼굴이 빨개지는 이유](https://runrun.co.kr/p/red-face-running-skin-blood/): 몸속 열을 피부로 옮기려고 피부 혈관이 넓어지는 거래요.
+- [땀이 짠 사람, 왜 사람마다 다를까](https://runrun.co.kr/p/sweat-salt-amount-differs/): 땀 양도 짠 정도도 사람마다 달라요. 더위에 익숙하면 덜 짜요.
+- [공복 러닝, 지방 3g 더 타도 4주 뒤 몸은 같았대요](https://runrun.co.kr/p/fasted-running-fat-burn/): 뛰는 동안 지방은 조금 더 쓰지만, 4주 뒤 몸 변화는 같았대요.
+- [러닝하면 뱃살부터 빠질까](https://runrun.co.kr/p/belly-fat-spot-reduction/): 운동한 곳만 골라 빠지진 않는대요. 지방은 몸 전체에서 줄어요.
+- [뛰다가 화장실 급할 때, 미리 막는 법](https://runrun.co.kr/p/toilet-urge-while-running/): 흔한 일이래요. 출발 전 섬유질은 줄이고 물은 넉넉히 마셔요.
+- [땀 많이 흘리면 살 빠진 걸까](https://runrun.co.kr/p/sweat-weight-loss-is-water/): 뛰고 바로 준 몸무게는 땀으로 나간 물로 셈한대요.
+- [운동 시작했는데 체중이 늘었다? 근육 연료와 물 무게](https://runrun.co.kr/p/weight-up-glycogen-water/): 근육은 연료 1g을 물 3g과 함께 쌓아요. 살이 찐 게 아닐 수 있어요.
+- [더위 적응, 며칠 뛰어야 될까](https://runrun.co.kr/p/heat-acclimation-days/): 4~6일이면 많이 바뀌고, 7~10일이면 거의 다 적응한대요.
+- [러닝 꾸준히 하면 심박수 언제부터 떨어질까](https://runrun.co.kr/p/same-pace-heart-rate-drop/): 같은 속도의 심박은 석 달 안에 거의 다 내려가고, 체력은 더 올라요.
+- [운동 시작 2주, 왜 벌써 덜 힘들까](https://runrun.co.kr/p/first-two-weeks-why-easier/): 며칠 만에 피의 물 성분이 늘고, 열흘쯤 지나면 심장이 덜 빨리 뛴대요.
+- [테니스 치는 팔, 뼈가 더 굵어질까](https://runrun.co.kr/p/tennis-arm-bone-thicker/): 자주 쓰는 쪽 팔뼈가 더 두껍다는 연구가 있어요. 일찍 시작할수록 차이가 컸대요.
+- [러너스 하이는 엔도르핀 때문일까](https://runrun.co.kr/p/runners-high-not-just-endorphin/): 엔도르핀만으로는 설명이 안 된다는 연구가 있어요. 아직 갈려요.
+- [마라톤 벽, 5명 중 2명이 만난대요 · 몸속 연료가 바닥날 때](https://runrun.co.kr/p/marathon-wall-glycogen/): 쌓아 둔 연료가 바닥나는 때가 벽이래요. 언제 오는지는 사람마다 달라요.
+- [달리면 적혈구가 깨진다? 발 구름 이야기](https://runrun.co.kr/p/running-hemolysis-footstrike/): 달리면 발 충격으로 적혈구가 조금 깨진대요. 양은 적은 편이래요.
+- [겨울에 뛰면 손가락이 시린 이유](https://runrun.co.kr/p/cold-fingers-hunting-reaction/): 차가운 손끝에 따뜻한 피가 몰려왔다 빠졌다 해요. '헌팅 반응'이래요.
+- [러너가 스쿼트 하면 빨라질까](https://runrun.co.kr/p/squat-running-economy/): 무거운 스쿼트 8주에 같은 속도가 덜 힘들어졌다는 연구가 있어요.
+- [달리다 배 아픈 이유, 어떻게 줄일까](https://runrun.co.kr/p/stomach-ache-while-running/): 오래 달리면 배 불편함이 흔하대요. 그래도 장도 연습이 된대요.
+- [달리다 종아리에 쥐 나는 이유](https://runrun.co.kr/p/calf-cramp-while-running/): 물·소금보다 빠른 속도와 예전에 쥐 났던 경험이 더 관련 있었대요.
+- [겨울 러닝, 찬 공기 마시면 폐가 얼까](https://runrun.co.kr/p/winter-run/): 폐는 안 얼어요. 조심할 건 식은 근육과 숨은 목마름이래요.
+- [마라톤 42.195km, 몸속에서 생기는 일](https://runrun.co.kr/p/marathon-body/): 탄수화물과 내리막. 두 가지를 알면 덜 무너진대요.
+- [철인 3종, 종목마다 몸속에서 생기는 일](https://runrun.co.kr/p/triathlon/): 진짜 고비는 종목이 바뀌는 순간.
+- [밥 먹고 10분 걷기, 정말 효과 있을까](https://runrun.co.kr/p/walk-10min-after-meal/): 밥 먹고 바로 가볍게 걸으면, 앉아 있을 때보다 혈당이 덜 오른대요.
+- [한라산 정상까지 오르면 몸속에서 일어나는 일](https://runrun.co.kr/p/hallasan-summit-body/): 오래 걸으면 연료가 지방 쪽으로 바뀌고, 간식이 버티는 시간을 늘린대요.
+- [롯데타워 123층 계단 오르면 몸속에서 생기는 일](https://runrun.co.kr/p/lotte-tower-123-stairs/): 2,917계단, 처음 서두르면 뒤에서 무너진대요. 같은 속도로 꾸준히가 답.
+- [자전거 출퇴근하면 몸은 어떻게 바뀔까](https://runrun.co.kr/p/bike-commute-30-days/): 자전거는 무릎 힘이 걷기보다 작고, 몇 주 안에 피의 물 성분부터 는대요.
+- [오래 달리면 근육 속 실핏줄이 늘까](https://runrun.co.kr/p/runner-capillary-strength/): 지구력 선수 근육엔 실핏줄이 촘촘하대요. 근력 운동 주 2일도 더해요.
+- [달리면서 물 얼마나 마셔야 할까](https://runrun.co.kr/p/how-much-water-while-running/): 너무 적게도, 너무 많이도 문제래요. 오래 뛸수록 조심해요.
+- [줄넘기 3주, 바로 늘려도 될까 · 근육과 힘줄의 시간차](https://runrun.co.kr/p/jump-rope-tendon-3weeks/): 근육은 3~4주면 바뀌지만 힘줄은 한두 달 늦게 따라온대요.
+
 ## 헬스
 
+- [팔굽혀펴기 방법 · 손 위치부터 무릎 대고 하기까지](https://runrun.co.kr/p/pushup-how-to-start/): 몸무게의 3분의 2를 미는 운동, 단계만 잘 고르면 돼요.
 - [플랭크 몇 초 버텨야 할까 · 플랭크 하면 어디에 좋을까](https://runrun.co.kr/p/plank-how-long-seconds/): 한 번에 오래보다 1분씩 나눠 하는 게 덜 힘들어요.
 - [크레아틴 탈모 · 헬스장 소문, 어디서 왔을까](https://runrun.co.kr/p/creatine-hair-loss-myth/): 소문은 머리카락을 재지 않은 연구에서 시작됐어요. 재 보니 차이 없었대요.
 - [헬스 여드름 · 운동 때문일까, 땀 때문일까](https://runrun.co.kr/p/gym-acne-sweat-friction/): 운동 자체보다 갇힌 땀과 마찰이 문제래요. 끝나면 바로 씻기.
@@ -200,44 +240,6 @@
 - [나이 들어 하는 운동, 몸과 반응이 바뀔까](https://runrun.co.kr/p/over60-reaction-stairs/): 건강한 나이 든 남성이 6개월 운동하자 반응이 빨라졌대요.
 - [근력운동 쉬면 힘이 금방 빠질까](https://runrun.co.kr/p/strength-break-keep/): 힘은 생각보다 오래 남아요. 다만 나이 들면 근육 크기는 조금 더 챙겨야 해요.
 - [60대 근력운동, 늦게 시작해도 근육은 늘었대요](https://runrun.co.kr/p/over60-muscle-start/): 붙어요. 나이 든 사람도 근력운동으로 근육이 늘었고, 많이 할수록 더 늘었대요.
-
-## 몸속 이야기
-
-- [롱런은 왜 할까? 길게 뛰면 몸이 바뀌는 점](https://runrun.co.kr/p/long-run-fuel-saving-body/): 꾸준히 오래 뛰면 지방을 더 쓰고, 근육 연료는 아껴 쓴대요.
-- [소변 색으로 물 부족 알 수 있을까](https://runrun.co.kr/p/urine-color-hydration-check/): 소변 색은 쓸 만한 신호래요. 몸무게·목마름과 같이 보면 더 좋아요.
-- [근육통, 두 번째엔 왜 덜 아플까](https://runrun.co.kr/p/muscle-soreness-second-time-less/): 한 번 아프고 나면 근육이 바뀌어 다음엔 덜 아프대요. 6개월쯤 가요.
-- [스트레칭하면 근육이 진짜 늘어날까](https://runrun.co.kr/p/stretching-muscle-length-tolerance/): 꾸준히 늘이면 근육 길이보다 당김을 참는 힘이 바뀐다는 연구가 있어요.
-- [러닝하면 잠이 잘 올까? 꾸준히 뛰면 생기는 일](https://runrun.co.kr/p/running-better-sleep/): 꾸준히 운동하면 잠이 좋아진대요. 다만 차이는 생각보다 작대요.
-- [달리면 폐활량 늘까? 폐는 그대로, 바뀌는 건 심장이래요](https://runrun.co.kr/p/running-lung-capacity/): 폐는 운동해도 거의 안 바뀐대요. 바뀌는 건 심장과 근육 쪽이래요.
-- [겨울 러닝, 왜 몸이 안 풀릴까](https://runrun.co.kr/p/cold-muscle-warm-up-winter/): 식은 근육은 힘이 덜 나요. 추운 날은 더 데우고, 쉴 때도 움직여요.
-- [달리면 얼굴이 빨개지는 이유](https://runrun.co.kr/p/red-face-running-skin-blood/): 몸속 열을 피부로 옮기려고 피부 혈관이 넓어지는 거래요.
-- [땀이 짠 사람, 왜 사람마다 다를까](https://runrun.co.kr/p/sweat-salt-amount-differs/): 땀 양도 짠 정도도 사람마다 달라요. 더위에 익숙하면 덜 짜요.
-- [공복 러닝, 지방 3g 더 타도 4주 뒤 몸은 같았대요](https://runrun.co.kr/p/fasted-running-fat-burn/): 뛰는 동안 지방은 조금 더 쓰지만, 4주 뒤 몸 변화는 같았대요.
-- [러닝하면 뱃살부터 빠질까](https://runrun.co.kr/p/belly-fat-spot-reduction/): 운동한 곳만 골라 빠지진 않는대요. 지방은 몸 전체에서 줄어요.
-- [뛰다가 화장실 급할 때, 미리 막는 법](https://runrun.co.kr/p/toilet-urge-while-running/): 흔한 일이래요. 출발 전 섬유질은 줄이고 물은 넉넉히 마셔요.
-- [땀 많이 흘리면 살 빠진 걸까](https://runrun.co.kr/p/sweat-weight-loss-is-water/): 뛰고 바로 준 몸무게는 땀으로 나간 물로 셈한대요.
-- [운동 시작했는데 체중이 늘었다? 근육 연료와 물 무게](https://runrun.co.kr/p/weight-up-glycogen-water/): 근육은 연료 1g을 물 3g과 함께 쌓아요. 살이 찐 게 아닐 수 있어요.
-- [더위 적응, 며칠 뛰어야 될까](https://runrun.co.kr/p/heat-acclimation-days/): 4~6일이면 많이 바뀌고, 7~10일이면 거의 다 적응한대요.
-- [러닝 꾸준히 하면 심박수 언제부터 떨어질까](https://runrun.co.kr/p/same-pace-heart-rate-drop/): 같은 속도의 심박은 석 달 안에 거의 다 내려가고, 체력은 더 올라요.
-- [운동 시작 2주, 왜 벌써 덜 힘들까](https://runrun.co.kr/p/first-two-weeks-why-easier/): 며칠 만에 피의 물 성분이 늘고, 열흘쯤 지나면 심장이 덜 빨리 뛴대요.
-- [테니스 치는 팔, 뼈가 더 굵어질까](https://runrun.co.kr/p/tennis-arm-bone-thicker/): 자주 쓰는 쪽 팔뼈가 더 두껍다는 연구가 있어요. 일찍 시작할수록 차이가 컸대요.
-- [러너스 하이는 엔도르핀 때문일까](https://runrun.co.kr/p/runners-high-not-just-endorphin/): 엔도르핀만으로는 설명이 안 된다는 연구가 있어요. 아직 갈려요.
-- [마라톤 벽, 5명 중 2명이 만난대요 · 몸속 연료가 바닥날 때](https://runrun.co.kr/p/marathon-wall-glycogen/): 쌓아 둔 연료가 바닥나는 때가 벽이래요. 언제 오는지는 사람마다 달라요.
-- [달리면 적혈구가 깨진다? 발 구름 이야기](https://runrun.co.kr/p/running-hemolysis-footstrike/): 달리면 발 충격으로 적혈구가 조금 깨진대요. 양은 적은 편이래요.
-- [겨울에 뛰면 손가락이 시린 이유](https://runrun.co.kr/p/cold-fingers-hunting-reaction/): 차가운 손끝에 따뜻한 피가 몰려왔다 빠졌다 해요. '헌팅 반응'이래요.
-- [러너가 스쿼트 하면 빨라질까](https://runrun.co.kr/p/squat-running-economy/): 무거운 스쿼트 8주에 같은 속도가 덜 힘들어졌다는 연구가 있어요.
-- [달리다 배 아픈 이유, 어떻게 줄일까](https://runrun.co.kr/p/stomach-ache-while-running/): 오래 달리면 배 불편함이 흔하대요. 그래도 장도 연습이 된대요.
-- [달리다 종아리에 쥐 나는 이유](https://runrun.co.kr/p/calf-cramp-while-running/): 물·소금보다 빠른 속도와 예전에 쥐 났던 경험이 더 관련 있었대요.
-- [겨울 러닝, 찬 공기 마시면 폐가 얼까](https://runrun.co.kr/p/winter-run/): 폐는 안 얼어요. 조심할 건 식은 근육과 숨은 목마름이래요.
-- [마라톤 42.195km, 몸속에서 생기는 일](https://runrun.co.kr/p/marathon-body/): 탄수화물과 내리막. 두 가지를 알면 덜 무너진대요.
-- [철인 3종, 종목마다 몸속에서 생기는 일](https://runrun.co.kr/p/triathlon/): 진짜 고비는 종목이 바뀌는 순간.
-- [밥 먹고 10분 걷기, 정말 효과 있을까](https://runrun.co.kr/p/walk-10min-after-meal/): 밥 먹고 바로 가볍게 걸으면, 앉아 있을 때보다 혈당이 덜 오른대요.
-- [한라산 정상까지 오르면 몸속에서 일어나는 일](https://runrun.co.kr/p/hallasan-summit-body/): 오래 걸으면 연료가 지방 쪽으로 바뀌고, 간식이 버티는 시간을 늘린대요.
-- [롯데타워 123층 계단 오르면 몸속에서 생기는 일](https://runrun.co.kr/p/lotte-tower-123-stairs/): 2,917계단, 처음 서두르면 뒤에서 무너진대요. 같은 속도로 꾸준히가 답.
-- [자전거 출퇴근하면 몸은 어떻게 바뀔까](https://runrun.co.kr/p/bike-commute-30-days/): 자전거는 무릎 힘이 걷기보다 작고, 몇 주 안에 피의 물 성분부터 는대요.
-- [오래 달리면 근육 속 실핏줄이 늘까](https://runrun.co.kr/p/runner-capillary-strength/): 지구력 선수 근육엔 실핏줄이 촘촘하대요. 근력 운동 주 2일도 더해요.
-- [달리면서 물 얼마나 마셔야 할까](https://runrun.co.kr/p/how-much-water-while-running/): 너무 적게도, 너무 많이도 문제래요. 오래 뛸수록 조심해요.
-- [줄넘기 3주, 바로 늘려도 될까 · 근육과 힘줄의 시간차](https://runrun.co.kr/p/jump-rope-tendon-3weeks/): 근육은 3~4주면 바뀌지만 힘줄은 한두 달 늦게 따라온대요.
 
 ## 등산 이야기
 
