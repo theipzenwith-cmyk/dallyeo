@@ -7,6 +7,20 @@
 ## 등산 이야기
 
 - [매일 등산하면 살 빠질까 · 등산 다이어트, 얼마나 해야](https://runrun.co.kr/p/hiking-every-day-diet/): 주 250분이 넘어야 감량이 의미 있었대요. 근육통 줄면 적응한 거예요.
+- [등산 전 스트레칭·준비운동 · 처음 20분은 천천히](https://runrun.co.kr/p/hiking-warmup-slow-start/): 처음 20분쯤은 평소 절반 속도로. 천천히 오르는 게 준비운동이래요.
+- [등산 효과 · 몸도 마음도, 연구로 확인된 것만](https://runrun.co.kr/p/hiking-benefits-body-mind/): 6일 산행에 심폐체력이 늘고, 숲길에선 맥박·혈압이 더 낮았대요.
+- [등산 전 식사와 물·간식, 얼마나 챙겨야 할까](https://runrun.co.kr/p/hiking-water-snack-how-much/): 물은 생각보다 넉넉히, 간식은 조금씩 나눠 먹어요.
+- [등산 초보 준비물 · 물만 챙기면 될까, 꼭 넣을 것](https://runrun.co.kr/p/hiking-beginner-checklist/): 낮은 산도 여벌 옷·불빛·하산 시간은 챙겨요. 일정은 누군가에게 알리기.
+- [맨발 걷기·맨발 등산 효과 · 어싱, 어디까지 확인됐을까](https://runrun.co.kr/p/barefoot-walking-earthing/): 걸음걸이가 바뀌는 건 확인됐지만, 어싱 효과는 근거가 아직 약해요.
+- [겨울 등산 복장 · 두꺼운 한 벌보다 얇게 여러 겹](https://runrun.co.kr/p/winter-hiking-layering/): 얇게 여러 겹 입고, 더우면 벗어요. 면 옷은 젖으면 잘 안 말라요.
+- [하산 요령 · 내리막에선 무릎 살짝 굽히고 사선으로](https://runrun.co.kr/p/downhill-walking-how/): 무릎을 살짝 굽혀 부드럽게, 가파르면 사선으로. 하산 땐 균형이 떨어져요.
+- [혼자 등산, 괜찮을까 · 산악 구조 3건 중 1건은 길 잃음](https://runrun.co.kr/p/hiking-alone-safety/): 119 산악 구조의 29.3%가 조난·길 잃음이었대요. 행선지는 꼭 알리기.
+- [등산 심박수 · 오르막에선 최대치 가까이 올라가요](https://runrun.co.kr/p/hiking-heart-rate/): 가파른 오르막 1km에서 최고 심박 평균 157, 최대치는 165였대요.
+- [등산 배낭 꾸리기 · 무게는 몸무게 10%, 무거운 건 등에 붙여서](https://runrun.co.kr/p/hiking-backpack-packing/): 배낭은 몸무게 10% 이하로, 무거운 짐은 등에 바짝 붙여 꾸려요.
+- [등산 다음 날 허벅지 근육통, 왜 내려올 때 탓일까](https://runrun.co.kr/p/downhill-hike-next-day-soreness/): 숨은 오를 때 차도, 다음 날 근육통은 내리막 쪽이 더 컸대요.
+- [등산하면 엉덩이 운동 될까 · 오르막에서 일하는 근육](https://runrun.co.kr/p/uphill-hiking-glute-muscles/): 9도 오르막에선 엉덩이 큰 근육이 평지보다 345% 더 일했대요.
+- [등산 시간 계산하는 법 · 나이스미스 규칙과 실제 산길](https://runrun.co.kr/p/hiking-time-calculation-naismith/): 1시간 5km에 100m 오를 때마다 10분 더. 바윗길은 더 걸려요.
+- [등산 1시간 칼로리 얼마나 쓸까 · 오르막·내리막·배낭](https://runrun.co.kr/p/hiking-calories-per-hour/): 산길 걷기는 앉아 있을 때의 6.0배래요. 오르막·배낭이면 더 커요.
 - [등산처럼 4시간 움직이면, 다리 연료 62%가 지방이래요](https://runrun.co.kr/p/hike-fuel-switch/): 오래 걸을수록 지방을 더 쓰고, 중간 간식이 오래 버티게 해 줘요.
 - [가파른 산길 숨찬 이유, 같은 거리에 평지 10배 힘이 든대요](https://runrun.co.kr/p/hike-steep-breath/): 경사가 세지면 같은 거리에 드는 힘이 몇 배로 커져요.
 - [계단 내려갈 때 무릎, 몸무게 3.5배를 받는대요 · 오를 땐 3.2배](https://runrun.co.kr/p/stairs-down-knee/): 숨은 오를 때가 차고, 무릎 힘은 내려올 때가 더 커요.
