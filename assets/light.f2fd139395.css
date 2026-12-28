@@ -94,3 +94,11 @@ html footer#about,html body>footer,html main footer{background:#f4f3ef!important
 /* 12-28 Ray 「깃발 탭 푸터도 동일 · 푸터와 바로 위 콘텐츠 사이 = 프로필과 같게」 — 위 96px 띄움 · 푸터 아래 흰 띠 없이 바닥까지 */
 html footer#about{clip-path:inset(0 -100vmax -100vmax)!important}
 html:has(.tg) footer#about{margin-top:96px!important}
+/* 12-28 Ray 「하단 탭 빨간 포커스 배경이 움직이게 · 페이지 새로 고침처럼만 말고」 — 쪽 이동 때 빨간 알약이 미끄러져 옮겨 감(View Transitions · 지원 안 하는 폰은 지금처럼 그냥 이동) */
+@view-transition{navigation:auto}
+.mbn{view-transition-name:rrbar}
+.mbn a.on{view-transition-name:rrpill}
+::view-transition-group(rrpill){animation-duration:.32s;animation-timing-function:cubic-bezier(.3,1.25,.45,1)}
+::view-transition-old(rrpill),::view-transition-new(rrpill){height:100%;animation-duration:.32s}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.16s}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
