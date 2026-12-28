@@ -54,3 +54,7 @@ html.lt .tipgo,html.lt .issg{color:#2F55E0!important}
 html.lt details.tq-all,html.lt .wk-q,html.lt .bt{border-color:#e4e2dd!important}
 html.lt .thg{flex-wrap:nowrap}html.lt .thg button{padding:7px 10px!important}
 html.lt .pfsb em{filter:brightness(.62) saturate(1.3)}
+/* 12-28 Ray 「깃발 탭 상단 탭 포커스 블랙 · 상단 카드(대회/러닝/등산/캠핑) 글자는 다 화이트」 */
+html.lt .tgnav a{background:#f2f1ee!important;color:#141414!important}
+html.lt .tgnav a.on{background:#111!important;color:#fff!important}
+html.lt .tgcvt,html.lt .tgcvt *,html.lt .tgcvt h2,html.lt .tgcvt h2 em,html.lt .tgcvt p,html.lt .tgcvt b,html.lt .tgcvt small{color:#fff!important}
