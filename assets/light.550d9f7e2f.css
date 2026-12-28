@@ -64,3 +64,13 @@ html.lt .qzr small,html.lt .qzn{color:#6b6b6b!important}
 html.lt .pwhy b,html.lt .qw b{color:#D93A1E!important}
 html.lt .tc:not(:has(.tci)) h3,html.lt .tc:not(:has(.tci)) b{color:#141414!important}
 html.lt .tc:not(:has(.tci)) p,html.lt .tc:not(:has(.tci)) small{color:#555!important}
+/* 12-28 Ray 「다가오는 대회 — 좌측 빨간 줄·회색 배경 말고 프로필 오늘 체크 배경색으로 · 대회 이름 1.2배」 (라이트·다크 둘 다) */
+html a.tgtk,html.lt a.tgtk{border-left:0!important;color:#fff!important;background:linear-gradient(180deg,#ff3b30,#d9332a)!important}
+html a.tgtk:nth-child(4n+2),html.lt a.tgtk:nth-child(4n+2){background:linear-gradient(180deg,#2196f3,#1b7bd6)!important}
+html a.tgtk:nth-child(4n+3),html.lt a.tgtk:nth-child(4n+3){background:linear-gradient(180deg,#7a7cff,#6a66d9)!important}
+html a.tgtk:nth-child(4n+4),html.lt a.tgtk:nth-child(4n+4){background:linear-gradient(180deg,#ff1558,#d6104a)!important}
+html a.tgtk.off,html.lt a.tgtk.off{background:linear-gradient(180deg,#9a9aa0,#7d7d84)!important}
+html a.tgtk b,html.lt a.tgtk b{color:#fff!important;font-size:19.2px!important;font-weight:800!important;line-height:1.35!important}
+html a.tgtk small,html a.tgtk span,html.lt a.tgtk small,html.lt a.tgtk span{color:rgba(255,255,255,.85)!important}
+html a.tgtk i,html.lt a.tgtk i,html a.tgtk.off i,html.lt a.tgtk.off i{background:rgba(255,255,255,.25)!important;color:#fff!important}
+html a.tgtk b,html.lt a.tgtk b{overflow-wrap:anywhere!important;word-break:break-all!important}
