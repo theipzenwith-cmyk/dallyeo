@@ -43,3 +43,8 @@ html.lt .qn{color:#E2492F!important}
 html.lt .wxs{color:#555!important}
 html.lt .gc-ft a{color:#555!important}
 html.lt .tc.tcm2 h3,html.lt .tc.tcm2 b{color:#141414!important}html.lt .tc.tcm2 small,html.lt .tc.tcm2 span{color:#666!important}
+/* 12-28 Ray 캡처2 — 시트 하단 버튼 뒤 검은 띠 · 입력칸 · 유튜브 채널 가기 버튼 */
+html.lt .hlbx .hlok{box-shadow:0 0 0 14px #fff,0 60px 0 14px #fff,0 -30px 22px 4px #fff!important}
+html.lt #hlsh input,html.lt #hlsh textarea,html.lt .hlbx input,html.lt .hlbx textarea{background:#f2f1ee!important;color:#141414!important;border:1px solid #e4e2dd!important}
+html.lt #hlsh input::placeholder,html.lt .hlbx input::placeholder{color:#9a9a9a!important}
+html.lt .pback.pyt{background:#FF3B30!important;color:#fff!important;text-decoration:none!important;border:0!important;border-radius:14px!important;padding:14px 16px!important;font-weight:800!important}
