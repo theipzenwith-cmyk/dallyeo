@@ -23,3 +23,11 @@ html.lt a.nbr,html.lt a.nbr *{color:#141414!important}
 html.lt .bx p,html.lt .bx li,html.lt .bx span{color:#222!important}
 html.lt .nbsc b,html.lt .nbvc b,html.lt .nbc b,html.lt .nbsc span,html.lt .nbvc span,html.lt .nbc span{color:#222!important}
 html.lt a.vc,html.lt a.vc span{color:#141414!important}
+/* 프로필 「화면 모드」 고르기 (라이트일 때) */
+html.lt .thg{background:#efeeea!important}html.lt .thg button{color:#6b6b6b!important}html.lt .thg button.on{background:#111!important;color:#fff!important}
+/* 내 프로필 (위 영상 칸은 그대로 · 아래는 흰색) */
+html.lt body:has(.prof.pvon),html.lt body:has(.prof.pvon) main,html.lt body:has(.prof.pvon) #board,html.lt .prof.pvon,html.lt .prof .ptp{background:#fff!important;color:#111!important}
+html.lt .prof .hl,html.lt .prof section.hl{background:#f5f4f1!important;color:#111!important;border-color:#e8e6e1!important}
+html.lt .prof .tdask,html.lt .prof .pfask{background:#fdece8!important;color:#e2492f!important}
+html.lt .pfsv>b,html.lt .pfsv b{color:#222!important}
+html.lt main li,html.lt main details summary,html.lt .tq-all li{color:#222!important}
