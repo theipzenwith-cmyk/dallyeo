@@ -74,3 +74,14 @@ html a.tgtk b,html.lt a.tgtk b{color:#fff!important;font-size:19.2px!important;f
 html a.tgtk small,html a.tgtk span,html.lt a.tgtk small,html.lt a.tgtk span{color:rgba(255,255,255,.85)!important}
 html a.tgtk i,html.lt a.tgtk i,html a.tgtk.off i,html.lt a.tgtk.off i{background:rgba(255,255,255,.25)!important;color:#fff!important}
 html a.tgtk b,html.lt a.tgtk b{overflow-wrap:anywhere!important;word-break:break-all!important}
+/* 12-28 Ray 「깃발탭 대회일정 좌우 여백 잘라버림 → 보이게 · 좌측만 처음에 여백 · 이런 구조 다 동일」
+   가로 넘김 줄 공통: 왼쪽 첫 여백 14px · 오른쪽은 다음 카드가 걸쳐 보이게(카드 폭 = 2.2장 / 숏츠 3.3장) */
+html .tghs{scroll-padding-left:14px!important}
+html .tghs>a,html .tgtks>a.tgtk{flex:0 0 calc((min(100vw,640px) - 24px)/2.2)!important}
+html .tgsv>.tgsvb{flex:0 0 calc((min(100vw,640px) - 34px)/3.3)!important}
+html .tghs>:last-child{margin-right:14px}
+@media (max-width:700px){html .hrl .tghs{margin-right:calc(50% - 50vw)!important;padding-right:14px!important}}
+/* 12-28 Ray 「대회일정카드 가로 좀더 길게 · 세로도 좀더 길어도 됨」 → 1.4장 보이게 · 높이 넉넉히(글은 위, 날짜·종목은 아래) */
+html .tgtks>a.tgtk{flex:0 0 calc((min(100vw,640px) - 24px)/1.4)!important;min-height:176px!important;padding:18px!important;border-radius:20px!important}
+html .tgtks>a.tgtk small{margin-top:auto!important}
+html .tgtks>a.tgtk b{font-size:21px!important}
