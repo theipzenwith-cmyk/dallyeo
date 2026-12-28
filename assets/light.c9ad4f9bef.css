@@ -1,0 +1,25 @@
+/* 12-28 Ray 「각 탭 전부 상세 등 다 라이트 모드」 — 모든 쪽에 붙는 라이트 보정 (빌드가 assets/light.<지문>.css 로 복사) */
+html.lt{color-scheme:light!important;--bg:#ffffff!important;--ink:#111111!important;--soft:#6b6b6b!important;--fill:#f2f1ee!important;--line:#e4e2dd!important}
+html.lt body{background:#fff!important;color:#111!important}
+/* 상세 공통 상자 (요약·참고·자주 묻는 질문·다음 글·퀴즈) */
+html.lt .bx.bsum,html.lt .bx.bref,html.lt details.fq,html.lt .fq,html.lt a.ni,html.lt .ni,html.lt .qzc.qzd{background:#f5f4f1!important;color:#141414!important;border-color:#e8e6e1!important}
+html.lt .fq summary,html.lt .bx h2,html.lt .ni b,html.lt .ni strong{color:#141414!important}
+/* 퀴즈 쪽 */
+html.lt main h1,html.lt main h2,html.lt main h3{color:#141414!important}
+html.lt .tq-box{background:#f5f4f1!important;border:1px solid #e4e2dd!important;color:#141414!important}
+html.lt .tq-q,html.lt main .tq-q{color:#141414!important}
+html.lt .tq-ops button{background:#fff!important;border-color:#dedcd6!important;color:#141414!important}
+html.lt .tq-all>summary{color:#141414!important}
+html.lt .why{color:#555!important}
+html.lt main .tq-list a{color:#141414!important;border-color:#e4e2dd!important}
+/* 영상 쪽 */
+html.lt .vh{color:#141414!important}html.lt .vi{color:#444!important}
+/* 대회 카드 */
+html.lt .tgtk b{color:#141414!important}
+/* 탐색(그림 타일) — 바탕만 흰색 */
+html.lt.xpl,html.lt.xpl body,html.lt.xpl main,html.lt.xpl #board{background:#fff!important}
+html.lt .qzc .pq{color:#141414!important}
+html.lt a.nbr,html.lt a.nbr *{color:#141414!important}
+html.lt .bx p,html.lt .bx li,html.lt .bx span{color:#222!important}
+html.lt .nbsc b,html.lt .nbvc b,html.lt .nbc b,html.lt .nbsc span,html.lt .nbvc span,html.lt .nbc span{color:#222!important}
+html.lt a.vc,html.lt a.vc span{color:#141414!important}
