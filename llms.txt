@@ -4,39 +4,21 @@
 
 - 국내 달리기 대회 일정: https://runrun.co.kr/races/
 
-## 등산 이야기
+## 헬스
 
-- [겨울 등산 주머니에 손 넣고 걸으면 · 팔 안 흔들면 12% 더 힘들대요](https://runrun.co.kr/p/winter-hiking-hands-in-pockets/): 팔을 안 흔들고 걸으면 에너지가 12% 더 들었대요.
-- [눈길 등산 얼마나 더 힘들까 · 눈밭에선 숨 쓰는 힘 65%까지](https://runrun.co.kr/p/snow-hiking-how-much-harder/): 발이 빠지는 눈길은 같은 속도라도 몇 배 힘들어요.
-- [아이젠 없이 내리막 만난 날 (2) · 눈은 그쳤는데 길은 얼음](https://runrun.co.kr/p/toon-winter-crampon-2/): 눈은 그쳤는데 그늘 길은 얼음. 아이젠은 배낭에 늘 하나.
-- [숲길 걷기 vs 러닝머신 걷기 · 같은 30분, 숲길이 덜 지루하대요](https://runrun.co.kr/p/forest-walk-vs-treadmill-boredom/): 힘든 정도는 같아도, 숲길은 걸을수록 덜 지루했대요.
-- [첫 겨울산, 후드티 입고 간 날 (1) · 오를 땐 땀, 정상에선 덜덜](https://runrun.co.kr/p/toon-winter-hoodie-1/): 오를 땐 땀, 정상에선 덜덜. 갈아입을 옷 하나가 답이었어요.
-- [등산 내려올 때 넘어지는 이유 · 넘어진 사람 60% 넘게 미끄러짐](https://runrun.co.kr/p/hiking-descent-falls-why/): 넘어짐은 미끄러짐이 많고, 신발과 피로가 위험을 키웠대요.
-- [겨울 등산 물 · 추우면 목이 덜 마른대요, 그래도 챙겨야 할 이유](https://runrun.co.kr/p/winter-hiking-water-thirst/): 추우면 목마른 느낌이 최대 40% 줄었대요. 안 말라도 물은 챙겨요.
-- [겨울 등산 자외선 · 눈은 자외선 80% 되쏘고, 높이 오를수록 세져요](https://runrun.co.kr/p/winter-mountain-snow-uv/): 새로 쌓인 눈은 자외선을 80%까지 되쏴요. 모자·선글라스 챙겨요.
-- [겨울 등산 하산 시간 · 해 지는 시각 보고 일몰 2시간 전에](https://runrun.co.kr/p/winter-hiking-sunset-descent-time/): 12월 서울은 오후 5시대에 해가 져요. 일몰 2시간 전엔 내려와요.
-- [새해 일출 산행 · 2027년 첫해 몇 시에 뜰까, 산 위에선 더 일찍](https://runrun.co.kr/p/new-year-sunrise-hike-time/): 2027년 첫해는 독도에서 7시 26분. 높은 산 위에선 몇 분 일찍 봐요.
-- [매일 등산하면 살 빠질까 · 등산 다이어트, 얼마나 해야](https://runrun.co.kr/p/hiking-every-day-diet/): 주 250분이 넘어야 감량이 의미 있었대요. 근육통 줄면 적응한 거예요.
-- [등산 전 스트레칭·준비운동 · 처음 20분은 천천히](https://runrun.co.kr/p/hiking-warmup-slow-start/): 처음 20분쯤은 평소 절반 속도로. 천천히 오르는 게 준비운동이래요.
-- [등산 효과 · 몸도 마음도, 연구로 확인된 것만](https://runrun.co.kr/p/hiking-benefits-body-mind/): 6일 산행에 심폐체력이 늘고, 숲길에선 맥박·혈압이 더 낮았대요.
-- [등산 전 식사와 물·간식, 얼마나 챙겨야 할까](https://runrun.co.kr/p/hiking-water-snack-how-much/): 물은 생각보다 넉넉히, 간식은 조금씩 나눠 먹어요.
-- [등산 초보 준비물 · 물만 챙기면 될까, 꼭 넣을 것](https://runrun.co.kr/p/hiking-beginner-checklist/): 낮은 산도 여벌 옷·불빛·하산 시간은 챙겨요. 일정은 누군가에게 알리기.
-- [맨발 걷기·맨발 등산 효과 · 어싱, 어디까지 확인됐을까](https://runrun.co.kr/p/barefoot-walking-earthing/): 걸음걸이가 바뀌는 건 확인됐지만, 어싱 효과는 근거가 아직 약해요.
-- [겨울 등산 복장 · 두꺼운 한 벌보다 얇게 여러 겹](https://runrun.co.kr/p/winter-hiking-layering/): 얇게 여러 겹 입고, 더우면 벗어요. 면 옷은 젖으면 잘 안 말라요.
-- [하산 요령 · 내리막에선 무릎 살짝 굽히고 사선으로](https://runrun.co.kr/p/downhill-walking-how/): 무릎을 살짝 굽혀 부드럽게, 가파르면 사선으로. 하산 땐 균형이 떨어져요.
-- [혼자 등산, 괜찮을까 · 산악 구조 3건 중 1건은 길 잃음](https://runrun.co.kr/p/hiking-alone-safety/): 119 산악 구조의 29.3%가 조난·길 잃음이었대요. 행선지는 꼭 알리기.
-- [등산 심박수 · 오르막에선 최대치 가까이 올라가요](https://runrun.co.kr/p/hiking-heart-rate/): 가파른 오르막 1km에서 최고 심박 평균 157, 최대치는 165였대요.
-- [등산 배낭 꾸리기 · 무게는 몸무게 10%, 무거운 건 등에 붙여서](https://runrun.co.kr/p/hiking-backpack-packing/): 배낭은 몸무게 10% 이하로, 무거운 짐은 등에 바짝 붙여 꾸려요.
-- [등산 다음 날 허벅지 근육통, 왜 내려올 때 탓일까](https://runrun.co.kr/p/downhill-hike-next-day-soreness/): 숨은 오를 때 차도, 다음 날 근육통은 내리막 쪽이 더 컸대요.
-- [등산하면 엉덩이 운동 될까 · 오르막에서 일하는 근육](https://runrun.co.kr/p/uphill-hiking-glute-muscles/): 9도 오르막에선 엉덩이 큰 근육이 평지보다 345% 더 일했대요.
-- [등산 시간 계산하는 법 · 나이스미스 규칙과 실제 산길](https://runrun.co.kr/p/hiking-time-calculation-naismith/): 1시간 5km에 100m 오를 때마다 10분 더. 바윗길은 더 걸려요.
-- [등산 1시간 칼로리 얼마나 쓸까 · 오르막·내리막·배낭](https://runrun.co.kr/p/hiking-calories-per-hour/): 산길 걷기는 앉아 있을 때의 6.0배래요. 오르막·배낭이면 더 커요.
-- [등산처럼 4시간 움직이면, 다리 연료 62%가 지방이래요](https://runrun.co.kr/p/hike-fuel-switch/): 오래 걸을수록 지방을 더 쓰고, 중간 간식이 오래 버티게 해 줘요.
-- [가파른 산길 숨찬 이유, 같은 거리에 평지 10배 힘이 든대요](https://runrun.co.kr/p/hike-steep-breath/): 경사가 세지면 같은 거리에 드는 힘이 몇 배로 커져요.
-- [계단 내려갈 때 무릎, 몸무게 3.5배를 받는대요 · 오를 땐 3.2배](https://runrun.co.kr/p/stairs-down-knee/): 숨은 오를 때가 차고, 무릎 힘은 내려올 때가 더 커요.
+- [헬스 쉬면 근육 얼마나 빨리 빠질까 · 1~2주 쉬어도 괜찮을까](https://runrun.co.kr/p/gym-break-muscle-loss-weeks/): 2주 쉬어도 힘은 그대로였대요. 다시 하면 금방 돌아와요.
+- [홈트 초보 루틴 · 기구 없이 맨몸 운동만으로도 근육 커질까](https://runrun.co.kr/p/home-workout-bodyweight-muscle/): 가벼워도 마지막 몇 개가 힘들 만큼 하면 근육은 커져요.
+- [달리기만 해도 근육 생길까 · 다리 근육은 달리기로 얼마나](https://runrun.co.kr/p/running-only-leg-muscle/): 달리기도 근육을 조금 키우지만, 키우려면 근력운동을 더해요.
+- [헬스 후 근육통 · 근육통 있을 때 또 운동해도 될까](https://runrun.co.kr/p/gym-muscle-soreness-train-again/): 아픈 부위는 1~2일 가볍게, 다른 부위는 평소대로 해도 돼요.
+- [헬스 하루 단백질 섭취량 · 몸무게 1kg당 얼마나 먹을까](https://runrun.co.kr/p/gym-protein-per-day-how-much/): 보통 어른은 1kg당 0.91g, 헬스하면 1.6g 안팎이면 충분해요.
+- [팔굽혀펴기 방법 · 손 위치부터 무릎 대고 하기까지](https://runrun.co.kr/p/pushup-how-to-start/): 몸무게의 3분의 2를 미는 운동, 단계만 잘 고르면 돼요.
+- [플랭크 몇 초 버텨야 할까 · 플랭크 하면 어디에 좋을까](https://runrun.co.kr/p/plank-how-long-seconds/): 한 번에 오래보다 1분씩 나눠 하는 게 덜 힘들어요.
+- [크레아틴 탈모 · 헬스장 소문, 어디서 왔을까](https://runrun.co.kr/p/creatine-hair-loss-myth/): 소문은 머리카락을 재지 않은 연구에서 시작됐어요. 재 보니 차이 없었대요.
+- [헬스 여드름 · 운동 때문일까, 땀 때문일까](https://runrun.co.kr/p/gym-acne-sweat-friction/): 운동 자체보다 갇힌 땀과 마찰이 문제래요. 끝나면 바로 씻기.
 
 ## 몸속 이야기
 
+- [겨울 손 씻기, 찬물로 해도 될까 · 비누 거품 20초가 핵심](https://runrun.co.kr/p/winter-handwashing-cold-water/): 찬물이든 따뜻한 물이든 괜찮대요. 비누 거품 내서 20초가 핵심이에요.
 - [술 마시면 몸이 따뜻해진다? · 겨울 술자리 귀갓길에 알아 둘 것](https://runrun.co.kr/p/alcohol-warm-body-winter-myth/): 술은 추운 느낌만 줄여요. 몸의 열은 더 빠져나갈 수 있대요.
 - [추우면 몸이 떨리는 이유 · 덜덜 떨림은 몸이 보내는 첫 경고](https://runrun.co.kr/p/cold-shivering-why/): 떨림은 근육이 열을 만드는 일이래요. 밖에서 계속 떨리면 실내로 가요.
 - [겨울 햇빛으로 비타민 D 만들어질까 · 해가 약한 계절의 몸속 이야기](https://runrun.co.kr/p/winter-sunlight-vitamin-d/): 몸은 햇빛 받은 피부에서 비타민 D를 만들어요. 겨울 해는 약하대요.
@@ -78,22 +60,51 @@
 - [달리면서 물 얼마나 마셔야 할까](https://runrun.co.kr/p/how-much-water-while-running/): 너무 적게도, 너무 많이도 문제래요. 오래 뛸수록 조심해요.
 - [줄넘기 3주, 바로 늘려도 될까 · 근육과 힘줄의 시간차](https://runrun.co.kr/p/jump-rope-tendon-3weeks/): 근육은 3~4주면 바뀌지만 힘줄은 한두 달 늦게 따라온대요.
 
+## 4060 운동
+
+- [의자 하나로 하는 엉덩이·하체 운동 4가지 · 헬스장 안 가도 집에서](https://runrun.co.kr/p/chair-glute-leg-strength-4-moves/): 손 안 짚고 일어서기 등 4가지, 주 2번 천천히 하래요.
+- [내려올 때 등산 스틱, 정말 도움 될까](https://runrun.co.kr/p/hike-pole-downhill/): 스틱을 쓰면 하산 뒤 근육 손상이 빨리 가라앉았대요.
+- [나이 들어 하는 운동, 몸과 반응이 바뀔까](https://runrun.co.kr/p/over60-reaction-stairs/): 건강한 나이 든 남성이 6개월 운동하자 반응이 빨라졌대요.
+- [근력운동 쉬면 힘이 금방 빠질까](https://runrun.co.kr/p/strength-break-keep/): 힘은 생각보다 오래 남아요. 다만 나이 들면 근육 크기는 조금 더 챙겨야 해요.
+- [60대 근력운동, 늦게 시작해도 근육은 늘었대요](https://runrun.co.kr/p/over60-muscle-start/): 붙어요. 나이 든 사람도 근력운동으로 근육이 늘었고, 많이 할수록 더 늘었대요.
+
+## 등산 이야기
+
+- [해 지기 전에 못 내려온 날 (3) · 12월 해는 오후 5시대에 져요](https://runrun.co.kr/p/toon-winter-sunset-3/): 겨울 해는 오후 5시대. 일몰 2시간 전엔 내려오기 시작.
+- [겨울 등산 주머니에 손 넣고 걸으면 · 팔 안 흔들면 12% 더 힘들대요](https://runrun.co.kr/p/winter-hiking-hands-in-pockets/): 팔을 안 흔들고 걸으면 에너지가 12% 더 들었대요.
+- [눈길 등산 얼마나 더 힘들까 · 눈밭에선 숨 쓰는 힘 65%까지](https://runrun.co.kr/p/snow-hiking-how-much-harder/): 발이 빠지는 눈길은 같은 속도라도 몇 배 힘들어요.
+- [아이젠 없이 내리막 만난 날 (2) · 눈은 그쳤는데 길은 얼음](https://runrun.co.kr/p/toon-winter-crampon-2/): 눈은 그쳤는데 그늘 길은 얼음. 아이젠은 배낭에 늘 하나.
+- [숲길 걷기 vs 러닝머신 걷기 · 같은 30분, 숲길이 덜 지루하대요](https://runrun.co.kr/p/forest-walk-vs-treadmill-boredom/): 힘든 정도는 같아도, 숲길은 걸을수록 덜 지루했대요.
+- [첫 겨울산, 후드티 입고 간 날 (1) · 오를 땐 땀, 정상에선 덜덜](https://runrun.co.kr/p/toon-winter-hoodie-1/): 오를 땐 땀, 정상에선 덜덜. 갈아입을 옷 하나가 답이었어요.
+- [등산 내려올 때 넘어지는 이유 · 넘어진 사람 60% 넘게 미끄러짐](https://runrun.co.kr/p/hiking-descent-falls-why/): 넘어짐은 미끄러짐이 많고, 신발과 피로가 위험을 키웠대요.
+- [겨울 등산 물 · 추우면 목이 덜 마른대요, 그래도 챙겨야 할 이유](https://runrun.co.kr/p/winter-hiking-water-thirst/): 추우면 목마른 느낌이 최대 40% 줄었대요. 안 말라도 물은 챙겨요.
+- [겨울 등산 자외선 · 눈은 자외선 80% 되쏘고, 높이 오를수록 세져요](https://runrun.co.kr/p/winter-mountain-snow-uv/): 새로 쌓인 눈은 자외선을 80%까지 되쏴요. 모자·선글라스 챙겨요.
+- [겨울 등산 하산 시간 · 해 지는 시각 보고 일몰 2시간 전에](https://runrun.co.kr/p/winter-hiking-sunset-descent-time/): 12월 서울은 오후 5시대에 해가 져요. 일몰 2시간 전엔 내려와요.
+- [새해 일출 산행 · 2027년 첫해 몇 시에 뜰까, 산 위에선 더 일찍](https://runrun.co.kr/p/new-year-sunrise-hike-time/): 2027년 첫해는 독도에서 7시 26분. 높은 산 위에선 몇 분 일찍 봐요.
+- [매일 등산하면 살 빠질까 · 등산 다이어트, 얼마나 해야](https://runrun.co.kr/p/hiking-every-day-diet/): 주 250분이 넘어야 감량이 의미 있었대요. 근육통 줄면 적응한 거예요.
+- [등산 전 스트레칭·준비운동 · 처음 20분은 천천히](https://runrun.co.kr/p/hiking-warmup-slow-start/): 처음 20분쯤은 평소 절반 속도로. 천천히 오르는 게 준비운동이래요.
+- [등산 효과 · 몸도 마음도, 연구로 확인된 것만](https://runrun.co.kr/p/hiking-benefits-body-mind/): 6일 산행에 심폐체력이 늘고, 숲길에선 맥박·혈압이 더 낮았대요.
+- [등산 전 식사와 물·간식, 얼마나 챙겨야 할까](https://runrun.co.kr/p/hiking-water-snack-how-much/): 물은 생각보다 넉넉히, 간식은 조금씩 나눠 먹어요.
+- [등산 초보 준비물 · 물만 챙기면 될까, 꼭 넣을 것](https://runrun.co.kr/p/hiking-beginner-checklist/): 낮은 산도 여벌 옷·불빛·하산 시간은 챙겨요. 일정은 누군가에게 알리기.
+- [맨발 걷기·맨발 등산 효과 · 어싱, 어디까지 확인됐을까](https://runrun.co.kr/p/barefoot-walking-earthing/): 걸음걸이가 바뀌는 건 확인됐지만, 어싱 효과는 근거가 아직 약해요.
+- [겨울 등산 복장 · 두꺼운 한 벌보다 얇게 여러 겹](https://runrun.co.kr/p/winter-hiking-layering/): 얇게 여러 겹 입고, 더우면 벗어요. 면 옷은 젖으면 잘 안 말라요.
+- [하산 요령 · 내리막에선 무릎 살짝 굽히고 사선으로](https://runrun.co.kr/p/downhill-walking-how/): 무릎을 살짝 굽혀 부드럽게, 가파르면 사선으로. 하산 땐 균형이 떨어져요.
+- [혼자 등산, 괜찮을까 · 산악 구조 3건 중 1건은 길 잃음](https://runrun.co.kr/p/hiking-alone-safety/): 119 산악 구조의 29.3%가 조난·길 잃음이었대요. 행선지는 꼭 알리기.
+- [등산 심박수 · 오르막에선 최대치 가까이 올라가요](https://runrun.co.kr/p/hiking-heart-rate/): 가파른 오르막 1km에서 최고 심박 평균 157, 최대치는 165였대요.
+- [등산 배낭 꾸리기 · 무게는 몸무게 10%, 무거운 건 등에 붙여서](https://runrun.co.kr/p/hiking-backpack-packing/): 배낭은 몸무게 10% 이하로, 무거운 짐은 등에 바짝 붙여 꾸려요.
+- [등산 다음 날 허벅지 근육통, 왜 내려올 때 탓일까](https://runrun.co.kr/p/downhill-hike-next-day-soreness/): 숨은 오를 때 차도, 다음 날 근육통은 내리막 쪽이 더 컸대요.
+- [등산하면 엉덩이 운동 될까 · 오르막에서 일하는 근육](https://runrun.co.kr/p/uphill-hiking-glute-muscles/): 9도 오르막에선 엉덩이 큰 근육이 평지보다 345% 더 일했대요.
+- [등산 시간 계산하는 법 · 나이스미스 규칙과 실제 산길](https://runrun.co.kr/p/hiking-time-calculation-naismith/): 1시간 5km에 100m 오를 때마다 10분 더. 바윗길은 더 걸려요.
+- [등산 1시간 칼로리 얼마나 쓸까 · 오르막·내리막·배낭](https://runrun.co.kr/p/hiking-calories-per-hour/): 산길 걷기는 앉아 있을 때의 6.0배래요. 오르막·배낭이면 더 커요.
+- [등산처럼 4시간 움직이면, 다리 연료 62%가 지방이래요](https://runrun.co.kr/p/hike-fuel-switch/): 오래 걸을수록 지방을 더 쓰고, 중간 간식이 오래 버티게 해 줘요.
+- [가파른 산길 숨찬 이유, 같은 거리에 평지 10배 힘이 든대요](https://runrun.co.kr/p/hike-steep-breath/): 경사가 세지면 같은 거리에 드는 힘이 몇 배로 커져요.
+- [계단 내려갈 때 무릎, 몸무게 3.5배를 받는대요 · 오를 땐 3.2배](https://runrun.co.kr/p/stairs-down-knee/): 숨은 오를 때가 차고, 무릎 힘은 내려올 때가 더 커요.
+
 ## 러너 근력
 
 - [러닝 무릎 운동 · 무릎 둘레 힘 기르는 동작 4가지 (뛰기 전후 5분)](https://runrun.co.kr/p/runner-knee-strength-4-moves-home/): 벽 스쿼트·허벅지 조이기·런지, 뛰기 전후 집에서 하래요.
 - [근육 키우려면 무겁게? 끝까지 하면 가벼워도 비슷했대요](https://runrun.co.kr/p/heavy-or-light-muscle/): 힘들 때까지 하면 근육 크기는 비슷해요. 최대 무게는 무거운 쪽이 더 늘어요.
 - [스쿼트 무릎이 발끝 넘으면? 막으면 힘이 허리로 간대요](https://runrun.co.kr/p/squat-knee-toe/): 무릎을 막으면 그 힘이 엉덩이·허리로 넘어가요. 깊게 앉으면 엉덩이가 더 커져요.
-
-## 헬스
-
-- [홈트 초보 루틴 · 기구 없이 맨몸 운동만으로도 근육 커질까](https://runrun.co.kr/p/home-workout-bodyweight-muscle/): 가벼워도 마지막 몇 개가 힘들 만큼 하면 근육은 커져요.
-- [달리기만 해도 근육 생길까 · 다리 근육은 달리기로 얼마나](https://runrun.co.kr/p/running-only-leg-muscle/): 달리기도 근육을 조금 키우지만, 키우려면 근력운동을 더해요.
-- [헬스 후 근육통 · 근육통 있을 때 또 운동해도 될까](https://runrun.co.kr/p/gym-muscle-soreness-train-again/): 아픈 부위는 1~2일 가볍게, 다른 부위는 평소대로 해도 돼요.
-- [헬스 하루 단백질 섭취량 · 몸무게 1kg당 얼마나 먹을까](https://runrun.co.kr/p/gym-protein-per-day-how-much/): 보통 어른은 1kg당 0.91g, 헬스하면 1.6g 안팎이면 충분해요.
-- [팔굽혀펴기 방법 · 손 위치부터 무릎 대고 하기까지](https://runrun.co.kr/p/pushup-how-to-start/): 몸무게의 3분의 2를 미는 운동, 단계만 잘 고르면 돼요.
-- [플랭크 몇 초 버텨야 할까 · 플랭크 하면 어디에 좋을까](https://runrun.co.kr/p/plank-how-long-seconds/): 한 번에 오래보다 1분씩 나눠 하는 게 덜 힘들어요.
-- [크레아틴 탈모 · 헬스장 소문, 어디서 왔을까](https://runrun.co.kr/p/creatine-hair-loss-myth/): 소문은 머리카락을 재지 않은 연구에서 시작됐어요. 재 보니 차이 없었대요.
-- [헬스 여드름 · 운동 때문일까, 땀 때문일까](https://runrun.co.kr/p/gym-acne-sweat-friction/): 운동 자체보다 갇힌 땀과 마찰이 문제래요. 끝나면 바로 씻기.
 
 ## 러닝 잡지식
 
@@ -274,11 +285,4 @@
 - [착한 남자가 더 매력 있을까 · 러닝크루에서](https://runrun.co.kr/p/kind-runner-attractive/): 뒤처진 사람을 챙기는 모습처럼, 남을 돕는 모습이 더 매력 있게 보였대요.
 - [같이 운동하면 설렌다? 심장 두근 효과](https://runrun.co.kr/p/heart-pounding-attraction/): 두근거린 직후엔 사람이 더 멋져 보였대요. 신나는 일을 같이 해요.
 - [커플 운동, 같이 하면 오래갈까](https://runrun.co.kr/p/couple-workout-together/): 짝이 운동을 시작하면 나도 따라 움직일 확률이 훨씬 높았대요.
-
-## 4060 운동
-
-- [내려올 때 등산 스틱, 정말 도움 될까](https://runrun.co.kr/p/hike-pole-downhill/): 스틱을 쓰면 하산 뒤 근육 손상이 빨리 가라앉았대요.
-- [나이 들어 하는 운동, 몸과 반응이 바뀔까](https://runrun.co.kr/p/over60-reaction-stairs/): 건강한 나이 든 남성이 6개월 운동하자 반응이 빨라졌대요.
-- [근력운동 쉬면 힘이 금방 빠질까](https://runrun.co.kr/p/strength-break-keep/): 힘은 생각보다 오래 남아요. 다만 나이 들면 근육 크기는 조금 더 챙겨야 해요.
-- [60대 근력운동, 늦게 시작해도 근육은 늘었대요](https://runrun.co.kr/p/over60-muscle-start/): 붙어요. 나이 든 사람도 근력운동으로 근육이 늘었고, 많이 할수록 더 늘었대요.
 
