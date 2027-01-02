@@ -90,10 +90,13 @@ html .tgtks>a.tgtk b{font-size:21px!important}
 html .tgs{margin-left:-14px!important;margin-right:-14px!important;padding-left:14px!important;padding-right:14px!important}
 @media (max-width:700px){html .hrl .tghs{margin-left:calc(50% - 50vw)!important;padding-left:14px!important}}
 /* 12-28 Ray 「푸터 배경 미색 회색」 — 화면 양끝까지 */
-html footer#about,html body>footer,html main footer{background:#f4f3ef!important;box-shadow:0 0 0 100vmax #f4f3ef;clip-path:inset(0 -100vmax);border-top:0!important;padding-bottom:120px!important}
+html footer#about,html body>footer,html main footer{background:#f4f3ef;box-shadow:0 0 0 100vmax #f4f3ef;clip-path:inset(0 -100vmax);border-top:0!important;padding-bottom:120px!important}
 /* 12-28 Ray 「깃발 탭 푸터도 동일 · 푸터와 바로 위 콘텐츠 사이 = 프로필과 같게」 — 위 96px 띄움 · 푸터 아래 흰 띠 없이 바닥까지 */
 html footer#about{clip-path:inset(0 -100vmax -100vmax)!important}
 html:has(.tg) footer#about{margin-top:96px!important}
+/* 2027-01-02 Ray 「푸터 블랙 다크 모드로」 — 다크(기본)에선 검정 · 라이트만 미색 */
+html:not(.lt) footer#about,html:not(.lt) body>footer,html:not(.lt) main footer{background:#0b0b0b!important;box-shadow:0 0 0 100vmax #0b0b0b!important;color:#8c8c8c!important}html:not(.lt) footer a{color:#a8a8a8!important}
+html.lt footer#about,html.lt body>footer,html.lt main footer{background:#f4f3ef!important}
 /* 12-29 Ray 「괜히 해서 버그 날 바에는 · 느려지는 것도 싫고」 — 12-28 하단 탭 알약 이동(View Transitions) 통째로 뺌 (아이폰에서 탭 바가 뿌옇게 뭉개지던 것) */
 /* 12-29 Ray 「코스 카드 제목(거리 현장 안내)과 장소 이름(해운대 동백섬) 다 큰 것 같아 줄여줘」 18cqw→11cqw · 10.8cqw→7.4cqw */
 html .rcard.rpost .rk b,html .ccard.rpost .rk b{font-size:11cqw!important;line-height:1.08!important}
